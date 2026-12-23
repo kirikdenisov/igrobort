@@ -1,13 +1,25 @@
 <!doctype html><html lang="ru"><meta charset=utf-8><title>Игроборт · Редактор</title>
 <meta name=viewport content="width=device-width, initial-scale=1">
-<style>@font-face{font-family:M;src:url(dist/font.ttf)}*{box-sizing:border-box}body{overflow-wrap:anywhere;max-width:820px;margin:auto;padding:20px;background:#f2f4fa;color:#191b2b;font:16px M,Arial}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #d6dae8;border-radius:10px;background:white;max-width:100%}button{background:#6344df;color:white;font-weight:700;cursor:pointer}form{background:white;border-radius:16px;padding:24px;margin-top:16px}label{display:block;font-weight:700;margin:12px 0}input,textarea{display:block;width:100%;margin-top:5px;font-weight:450}#pick{width:100%;margin-top:12px}summary{cursor:pointer;font-weight:bold}footer{position:sticky;bottom:0;background:#f2f4fa;padding:14px 0}#note{color:#3354b3}p{line-height:1.55}small{color:#575a70}a{color:#583dc5}img{max-width:150px;display:block;margin:10px 0;border-radius:7px}.tuner{background:#edf0fa;padding:14px;border-radius:12px;margin-top:12px}.tuner .sides{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sides>div{min-width:0}.tuner input{padding:0;accent-color:#6742de}.tuner label{font-size:13px}.tuner p{font-size:13px}.frame{position:relative;overflow:hidden;border-radius:12px;margin:10px auto;width:100%;max-width:350px;background:#1a2030}.topPhoto{position:absolute;inset:0;clip-path:inset(0 0 0 50%);overflow:hidden}.frame i{position:absolute;left:50%;top:0;bottom:0;width:2px;background:white}.tuner select{margin-left:6px}.frame img[src="dist/metro-ostankino.jpg"]{filter:brightness(1.7)}</style>
+<style>@font-face{font-family:M;src:url(font.ttf)}*{box-sizing:border-box}body{overflow-wrap:anywhere;max-width:820px;margin:auto;padding:20px;background:#f2f4fa;color:#191b2b;font:16px M,Arial}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #d6dae8;border-radius:10px;background:white;max-width:100%}button{background:#6344df;color:white;font-weight:700;cursor:pointer}form{background:white;border-radius:16px;padding:24px;margin-top:16px}label{display:block;font-weight:700;margin:12px 0}input,textarea{display:block;width:100%;margin-top:5px;font-weight:450}#pick{width:100%;margin-top:12px}summary{cursor:pointer;font-weight:bold}footer{position:sticky;bottom:0;background:#f2f4fa;padding:14px 0}#note{color:#3354b3}p{line-height:1.55}small{color:#575a70}a{color:#583dc5}img{max-width:150px;display:block;margin:10px 0;border-radius:7px}.tuner{background:#edf0fa;padding:14px;border-radius:12px;margin-top:12px}.tuner .sides{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sides>div{min-width:0}.tuner input{padding:0;accent-color:#6742de}.tuner label{font-size:13px}.tuner p{font-size:13px}.frame{position:relative;overflow:hidden;border-radius:12px;margin:10px auto;width:100%;max-width:350px;background:#1a2030}.topPhoto{position:absolute;inset:0;clip-path:inset(0 0 0 50%);overflow:hidden}.frame i{position:absolute;left:50%;top:0;bottom:0;width:2px;background:white}.tuner select{margin-left:6px}.frame img[src="metro-ostankino.jpg"]{filter:brightness(1.7)}</style>
 <h1>Игроборт · Редактор</h1>
-<p>Выбери запись или создай новую. Скачай обновлённый файл и замени им <b>dist/data.js</b>. Затем обнови <a href="dist/index.html" target="_blank">локальный сайт</a>. Пока файл не заменён, правки останутся только на этой вкладке.</p>
-<select id=kind><option>Локации</option><option>Викторины</option></select> <button id=add>Добавить</button>
+<p>Выбери запись или создай новую. Скачай обновлённый файл и замени им <b>data.js</b>. Затем обнови <a href="index.html" target="_blank">локальный сайт</a>. Пока файл не заменён, правки останутся только на этой вкладке.</p>
+<select id=kind><option>Локации</option><option>Викторины</option><option>Игры</option><option>Города</option></select> <button id=add>Добавить</button>
 <select id=pick></select><form id=f></form>
 <footer><button form=f>Скачать data.js</button> <span id=note></span></footer>
-<script src="dist/align.js"></script><script src="dist/data.js"></script><script>
-const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds]
+<script src="align.js"></script><script src="data.js"></script><script src="catalog-core.js"></script><script>
+const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
+function syncMeta(){
+ const now=catalogGroups(places,catalogMeta)
+ for(const kind of ['city','game']){
+  const rows=catalogMeta[kind]
+  for(const g of now[kind])if(!rows.some(t=>t.key===g.key)){
+   let id=g.id
+   while(rows.some(t=>t.id===id))id=makeId(kind)
+   rows.push({key:g.key,id,cover:g.cover,text:g.text,quiz:'guess-city'})
+  }
+ }
+}
+syncMeta()
 let mode=0,index=0,dirty=false
 function makeId(prefix){
  let k
@@ -17,7 +29,7 @@ function makeId(prefix){
 }
 function opts(){
  P.replaceChildren()
- lists[mode].forEach((a,i)=>P.add(new Option(mode?a[0]:a.game+' · '+a.title,i)))
+ lists[mode].forEach((a,i)=>P.add(new Option(mode>=2?a.key.replace("|"," · "):mode?a[0]:a.game+' · '+a.title,i)))
  P.value=index
 }
 function field(name,obj,key,props={}){
@@ -45,7 +57,7 @@ function tune(a,pic,real,mode){
  function refresh(){
   wrap.hidden=mode.value==='Отдельно'||!real.value||!pic.value
   if(wrap.hidden)return
-  g.src='dist/'+pic.value+'.jpg';r.src='dist/'+real.value+'.jpg'
+  g.src=''+pic.value+'.jpg';r.src=''+real.value+'.jpg'
   fitPair(frame,g,r,data)
  }
  function commit(){
@@ -80,8 +92,25 @@ function tune(a,pic,real,mode){
 function draw(){
  opts();F.replaceChildren()
  let a=lists[mode][index],req={required:true}
+ el('add').hidden=mode>=2
+ el('add').style.display=mode>=2?'none':''
+ if(mode>=2){
+  F.append('Новые разделы создаются из локаций. ID страницы — '+a.id+'.')
+  const cover=field('Обложка JPG без расширения',a,'cover',{pic:true})
+  const im=new Image();im.alt='Обложка из первой локации или файл не найден';F.append(im)
+  cover.onchange=()=>{if(cover.value)im.src=cover.value+'.jpg';else im.removeAttribute('src')};cover.onchange()
+  field('Описание',a,'text',{tag:'textarea'})
+  if(mode===2){
+   field('Разработчик',a,'developer')
+   field('Год',a,'year').pattern='[0-9]{4}'
+   field('Сайт игры или Steam',a,'url',{link:true})
+  }
+  const q=field('Викторина',a,'quiz',{tag:'select',choices:rounds.map(r=>r[4])})
+  rounds.forEach((r,i)=>q.options[i].textContent=r[0])
+  return
+ }
  const route=document.createElement('a')
- route.href='dist/index.html#'+(mode?'quiz/'+a[4]:'place/'+a.id)
+ route.href='index.html#'+(mode?'quiz/'+a[4]:'place/'+a.id)
  route.target='_blank';route.textContent=route.hash
  F.append('Постоянный адрес после сохранения • ',route)
  if(!mode){
@@ -89,14 +118,18 @@ function draw(){
  field('Тип',a,'type',{...req,tag:'select',choices:['Игра','Мод','Прототип']})
  field('Жанр',a,'genre',{...req,tag:'select',choices:['Симуляторы','Экшн','Шутеры','Гонки','RPG','Другое']})
  field('Широта',a,'lat',{...req,num:85});field('Долгота',a,'lng',{...req,num:180})
- field('Описание',a,'desc',{...req,tag:'textarea'})
+ field('Другие названия для поиска',a,'aliases')
+ field('Описание в игре',a,'desc',{...req,tag:'textarea'})
+ field('В реальности',a,'realStory',{tag:'textarea'})
+ field('Источник фактов',a,'infoSource',{link:true})
+ field('На что обратить внимание при сравнении',a,'lookFor',{tag:'textarea'})
  field('Ссылка на страницу игры или мода (https)',a,'url',{...req,link:true})
  field('Подпись и источник картинки',a,'credit')
  }else{field('Название',a,0,req);field('Описание',a,1,req)}
  const pic=field('Главное фото без .jpg',a,mode?2:'pic',{...req,pic:true})
- const hint=document.createElement('small');hint.textContent='Положи JPG в папку dist и введи имя без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
+ const hint=document.createElement('small');hint.textContent='Положи JPG рядом с index.html и введи имя без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
  let im=document.createElement('img');im.alt='Файл пока не найден';F.append(im)
- pic.onchange=()=>{im.src='dist/'+pic.value+'.jpg'};pic.onchange()
+ pic.onchange=()=>{im.src=''+pic.value+'.jpg'};pic.onchange()
  if(!mode){
   field('Дополнительные фото для галереи (через запятую, без .jpg)',a,'gallery',{pics:true})
   const real=field('Реальная фотография без .jpg',a,'realPic',{pic:true})
@@ -117,22 +150,23 @@ function draw(){
 }
 function valid(){if(!F.reportValidity())return false
  for(const keys of [places.map(p=>p.id),rounds.map(q=>q[4])]){
-  if(keys.some(k=>!/^[-a-z0-9_]+$/.test(k)) || new Set(keys).size!==keys.length){alert('Отсутствует ID или есть дубликат. Проверь dist/data.js.');return false}
+  if(keys.some(k=>!/^[-a-z0-9_]+$/.test(k)) || new Set(keys).size!==keys.length){alert('Отсутствует ID или есть дубликат. Проверь data.js.');return false}
  }
  if(!mode && (!/^https:\/\/[^\s"<>]+$/i.test(places[index].url)||!URL.canParse(places[index].url))){alert('Проверь HTTPS-ссылку');return false}
  for(let x of F.querySelectorAll('input,textarea')){
  if((x.required&&!x.value.trim())||/[<>"&]/.test(x.value)&&x.type!='url'){alert('Заполни поле. Используй кавычки «ёлочки» и текст без символов < > & и прямых двойных кавычек.');x.focus();return false}
  }
- if(mode&&rounds[index][3].some(q=>{let opts=q.slice(1,rounds[index][5]==="pair"?3:5).map(x=>x.trim().toLowerCase());return new Set(opts).size!==opts.length})){alert('Варианты ответа должны отличаться');return false}
+ if(mode===1&&rounds[index][3].some(q=>{let opts=q.slice(1,rounds[index][5]==="pair"?3:5).map(x=>x.trim().toLowerCase());return new Set(opts).size!==opts.length})){alert('Варианты ответа должны отличаться');return false}
  return true}
-K.onchange=()=>{if(!valid()){K.selectedIndex=mode;return}mode=K.selectedIndex;index=0;draw()}
+K.onchange=()=>{if(!valid()){K.selectedIndex=mode;return}syncMeta();mode=K.selectedIndex;index=0;draw()}
 P.onchange=()=>{if(!valid()){P.value=index;return}index=+P.value;draw()}
 el('add').onclick=()=>{if(!valid())return;index=lists[mode].length
  lists[mode].push(mode?['Новая викторина','','289650-2',Array.from({length:5},()=>['','','','','']),makeId('quiz'),'choice']:{id:makeId('place'),photoMode:'Отдельно',title:'Новое место',type:'Игра',genre:'Экшн',pic:'',gallery:'',realPic:'',credit:''})
  mark();draw()}
 F.onsubmit=e=>{e.preventDefault();if(!valid())return
- let body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\n'
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);dirty=false;N.textContent='Замени dist/data.js скачанным файлом.';opts()}
+ syncMeta()
+ let body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\nconst catalogMeta = '+JSON.stringify(catalogMeta,null,2)+';\n'
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);dirty=false;N.textContent='Замени data.js скачанным файлом.';opts()}
 window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
 draw()
 </script></html>

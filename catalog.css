@@ -1,0 +1,48 @@
+header nav{gap:20px;left:47%}
+header nav a,.reader header nav a{height:100%;border-bottom:3px solid transparent;padding:3px 4px 0;color:#aab8d2}
+header nav a:hover,.reader header nav a[aria-current]{color:white;border-color:var(--v)}
+.catTools,.catLinks,.progressGroup{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:20px 0}
+.catTools>* ,.scope,.metricBox button,.metricToggle{background:var(--bg2);color:white;border:1px solid #354367;padding:12px 15px;border-radius:12px;min-width:0}
+.catTools input{flex:1;min-width:190px}
+.catTools button[aria-pressed=true],.metricBox button:first-of-type{background:var(--v)}
+#cards .placeTile img{object-fit:cover}
+#cards .placeTile small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.catHero{position:relative;isolation:isolate;border-radius:22px;overflow:hidden;background:#10192d;border:1px solid #2c3952}
+.catHero>img,.catHero:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.catHero:before{content:'';background:linear-gradient(90deg,#0b1224 0%,#0b1224ed 34%,#0b122433 100%),linear-gradient(0deg,#0b122480,transparent);z-index:-1}
+.catHero>div{padding:clamp(22px,4vw,48px);max-width:740px}
+.catHero p{line-height:1.65;color:#dae4f6;max-width:550px}
+.catHero .actionRow{margin-top:22px;flex-wrap:wrap}
+.catHero .actionRow button{background:#1e2942}
+.catHero .outside{color:white;text-shadow:0 1px 5px #000}
+.catLinks a,.progressGroup a,.tagline a,.detail h3 a,#clearCat{color:#b6a6ff}
+.progressGroup,.catLinks{color:#b5c5df;font-size:14px;gap:12px 22px}
+.progressGroup{background:#141e31;border-radius:16px;padding:18px;justify-content:space-between}
+.progressGroup strong{color:white}
+#mini{height:320px;border-radius:18px;background:#101b31;isolation:isolate}
+.miniPin img{width:100%;height:100%;border-radius:11px;border:3px solid #987fff;object-fit:cover;box-shadow:0 3px 10px #0008}
+.miniPin:after{content:'';position:absolute;top:98%;left:23px;border:8px solid transparent;border-top-color:#987fff}
+.scope{padding:5px 9px;margin-bottom:6px;color:#c5b7ff}
+.metricBox,.metricToggle{position:fixed;bottom:12px;left:12px;z-index:5000;font-size:13px}
+.metricBox{background:#151e30;border:1px solid #3e5170;max-width:min(420px,94vw);padding:16px;border-radius:15px;box-shadow:0 8px 32px #0007}
+.metricToggle{padding:4px 7px;font-size:11px;bottom:3px;left:3px}
+.metricToggle[hidden],.metricBox[hidden]{display:none}
+@media(max-width:1120px){header nav{gap:9px}header{padding:0 15px}header nav svg{display:none}}
+@media(max-width:950px){
+ body header{height:98px;align-items:center;padding:0 12px 44px}
+ body header nav{left:0;transform:none;width:100%;bottom:0;height:44px;justify-content:space-evenly;gap:1px}
+ body header nav a,.reader header nav a,body header nav button{font-size:clamp(12px,3.55vw,16px);padding:0 3px}
+ body main,body #games{height:calc(100dvh - 98px)}
+ body header #logo{font-size:20px}
+ .catTools>*{flex:1 1 43%;font-size:14px}
+ .catTools input{flex-basis:100%}
+ .catHero>img{height:230px}
+ .catHero:before{background:linear-gradient(0deg,#10192d,transparent);top:90px;height:142px}
+ .catHero>div{padding-top:187px}
+ .catHero .tagline{text-shadow:0 1px 5px #000;color:white}
+ .catHero .actionRow{gap:14px}
+ .progressGroup{display:grid;grid-template-columns:repeat(2,1fr)}
+ .progressGroup a{grid-column:span 2;justify-self:start}
+ #mini{height:255px}
+}
+@media(max-width:400px){.progressGroup{font-size:12px;gap:9px;padding:10px}.catHero>div{padding-inline:15px}}
