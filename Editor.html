@@ -1,0 +1,66 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><title>Игроборт · Редактор</title>
+<meta name=viewport content="width=device-width, initial-scale=1">
+<style>@font-face{font-family:M;src:url(dist/font.ttf)}*{box-sizing:border-box}body{max-width:820px;margin:auto;padding:20px;background:#f2f4fa;color:#191b2b;font:16px M,Arial}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #d6dae8;border-radius:10px;background:white;max-width:100%}button{background:#6344df;color:white;font-weight:700;cursor:pointer}form{background:white;border-radius:16px;padding:24px;margin-top:16px}label{display:block;font-weight:700;margin:12px 0}input,textarea{display:block;width:100%;margin-top:5px;font-weight:450}#pick{width:100%;margin-top:12px}summary{cursor:pointer;font-weight:bold}footer{position:sticky;bottom:0;background:#f2f4fa;padding:14px 0}#note{color:#3354b3}p{line-height:1.55}small{color:#575a70}a{color:#583dc5}img{max-width:150px;display:block;margin:10px 0;border-radius:7px}</style>
+<h1>Игроборт · Редактор</h1>
+<p>Выбери запись или создай новую. Скачай обновлённый файл и замени им <b>dist/data.js</b>. Затем обнови <a href="dist/index.html" target="_blank">локальный сайт</a>. Пока файл не заменён, правки останутся только на этой вкладке.</p>
+<select id=kind><option>Локации</option><option>Викторины</option></select> <button id=add>Добавить</button>
+<select id=pick></select><form id=f></form>
+<footer><button form=f>Скачать data.js</button> <span id=note></span></footer>
+<script src="dist/data.js"></script><script>
+const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds]
+let mode=0,index=0,dirty=false
+function opts(){
+ P.replaceChildren()
+ lists[mode].forEach((a,i)=>P.add(new Option(mode?a[0]:a.game+' · '+a.title,i)))
+ P.value=index
+}
+function field(name,obj,key,props={}){
+ const label=document.createElement('label'),x=document.createElement(props.tag||'input')
+ label.textContent=name;label.append(x);F.append(label)
+ if(props.choices)for(let v of props.choices)x.add(new Option(v,v))
+ x.required=!!props.required;x.value=obj[key]??''
+ if(props.tag=='textarea')x.rows=4
+ if(props.num){x.type='number';x.step='any';x.min=-props.num;x.max=props.num}
+ if(props.link){x.type='url';x.pattern='https://.+'}
+ if(props.pic)x.pattern='[a-zA-Z0-9_\\-]+'
+ x.oninput=()=>{obj[key]=props.num?x.valueAsNumber:x.value;mark()}
+ return x
+}
+function mark(){dirty=true;N.textContent='Есть изменения'}
+function draw(){
+ opts();F.replaceChildren()
+ let a=lists[mode][index],req={required:true}
+ if(!mode){
+ for(let [k,t] of Object.entries({title:'Место',city:'Город',country:'Страна',game:'Игра'}))field(t,a,k,req)
+ field('Тип',a,'type',{...req,tag:'select',choices:['Игра','Мод','Прототип']})
+ field('Широта',a,'lat',{...req,num:85});field('Долгота',a,'lng',{...req,num:180})
+ field('Описание',a,'desc',{...req,tag:'textarea'})
+ field('Ссылка на страницу игры или мода (https)',a,'url',{...req,link:true})
+ field('Подпись и источник картинки',a,'credit')
+ }else{field('Название',a,0,req);field('Описание',a,1,req)}
+ const pic=field('Картинка из dist без .jpg',a,mode?2:'pic',{...req,pic:true})
+ const hint=document.createElement('small');hint.textContent='Положи JPG в dist и введи имя без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
+ let im=document.createElement('img');im.alt='Файл пока не найден';F.append(im)
+ pic.onchange=()=>{im.src='dist/'+pic.value+'.jpg'};pic.onchange()
+ if(mode)a[3].forEach((q,i)=>{
+ const h=document.createElement('h3');h.textContent='Вопрос '+(i+1);F.append(h)
+ q.forEach((v,j)=>field(j===0?'Текст вопроса':j===1?'Правильный ответ':index===2&&j===3?'Пояснение с датами':'Неверный вариант '+(j-1),q,j,req))
+ })
+}
+function valid(){if(!F.reportValidity())return false
+ for(let x of F.querySelectorAll('input,textarea')){
+ if((x.required&&!x.value.trim())||/[<>"&]/.test(x.value)&&x.type!='url'){alert('Заполни поле. Используй кавычки «ёлочки» и текст без символов < > & и прямых двойных кавычек.');x.focus();return false}
+ }
+ if(mode&&rounds[index][3].some(q=>{let opts=q.slice(1,index===2?3:5).map(x=>x.trim().toLowerCase());return new Set(opts).size!==opts.length})){alert('Варианты ответа должны отличаться');return false}
+ return true}
+K.onchange=()=>{if(!valid()){K.selectedIndex=mode;return}mode=K.selectedIndex;index=0;draw()}
+P.onchange=()=>{if(!valid()){P.value=index;return}index=+P.value;draw()}
+el('add').onclick=()=>{if(!valid())return;index=lists[mode].length
+ lists[mode].push(mode?['Новая викторина','','289650-2',Array.from({length:5},()=>['','','','',''])]:{id:index,title:'Новое место',type:'Игра',pic:'moscow',credit:'Изображение со страницы мода на 4Mods'})
+ mark();draw()}
+F.onsubmit=e=>{e.preventDefault();if(!valid())return
+ let body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\n'
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);dirty=false;N.textContent='Замени dist/data.js скачанным файлом.';opts()}
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+draw()
+</script></html>
