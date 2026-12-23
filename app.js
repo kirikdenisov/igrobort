@@ -28,12 +28,12 @@ map.on('resize',updateLimit).on('zoomend',syncZoom)
 updateLimit()
 function start(){map.setView([50,17],Math.max(3,Math.min(5,Math.log2(map.getSize().x/37))),{animate:false})}
 start()
-L.control.attribution({prefix:false}).addTo(map).addAttribution('Natural Earth · <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://carto.com/">CARTO</a>, OSM')
+L.control.attribution({prefix:false}).addTo(map).addAttribution('Natural Earth · <a href="https://openfreemap.org/">OpenFreeMap</a> · Esri, HERE, OSM')
 for(let [geo,color,fill,w] of [[land,'#26334d','#151d2e',1],[rivers,'#0f192b',null,.65],[lakes,'#0c1424','#0c1424',.5]])L.geoJSON(geo,{interactive:false,style:{color,weight:w,fill:!!fill,fillColor:fill,fillOpacity:1}}).addTo(map)
 map.createPane('shade').style.cssText+=';z-index:403;mix-blend-mode:soft-light;pointer-events:none'
 L.tileLayer('https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png',{pane:'shade',opacity:.28,maxNativeZoom:6,maxZoom:8,noWrap:true}).addTo(map)
 map.createPane('street').style.zIndex=410
-const street=L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{pane:'street',subdomains:'abcd',minZoom:7,maxZoom:17,noWrap:true}).addTo(map)
+const street=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'street',minZoom:7,maxZoom:17,noWrap:true}).addTo(map)
 const notice=document.createElement('span')
 notice.id='notice';notice.hidden=true;$('#map').append(notice)
 street.on('loading',()=>{notice.textContent='Загружаем улицы…';notice.hidden=map.getZoom()<6.5})
