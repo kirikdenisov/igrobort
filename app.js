@@ -4,9 +4,9 @@ function icon(k,n=20){return '<svg aria-hidden="true" width="'+n+'" height="'+n+
 for(let id of ['quiz','atlas','home','center','fav'])$('#'+id).insertAdjacentHTML('afterbegin',icon(id=='fav'?'save':id))
 function read(k,d){try{return JSON.parse(localStorage[k])??d}catch{return d}}
 function write(k,v){try{localStorage[k]=JSON.stringify(v)}catch{}}
-let saved=read('saved',[]),best=read('best',{}),filter='Все',term='',only=false,selected=null,items=places
+let saved=read('saved',[]),best=read('best',{}),filter='Все',genreFilter='Все жанры',term='',only=false,selected=null,items=places
+const genresList=['Все жанры','Симуляторы','Экшн','Шутеры','Гонки','RPG']
 const map=L.map('map',{zoomAnimation:false,zoomControl:false,zoomSnap:0,minZoom:0,bounceAtZoomLimits:false,maxZoom:17,preferCanvas:true,maxBounds:[[-85.05112878,-180],[85.05112878,180]],maxBoundsViscosity:1,attributionControl:false})
-// Match the projected world to the longer side of the visible map.
 function worldView(){
  const size=map.getSize()
  map.setView([size.x>size.y?22:0,0],map.getMinZoom(),{animate:false})
@@ -28,12 +28,12 @@ map.on('resize',updateLimit).on('zoomend',syncZoom)
 updateLimit()
 function start(){map.setView([50,17],Math.max(3,Math.min(5,Math.log2(map.getSize().x/37))),{animate:false})}
 start()
-L.control.attribution({prefix:false}).addTo(map).addAttribution('Natural Earth · <a href="https://openfreemap.org/">OpenFreeMap</a> · Esri, HERE, OSM')
-for(let [geo,color,fill,w] of [[land,'#bfc9bf','#f6f5ea',1],[rivers,'#9ccde2',null,.65],[lakes,'#acd7e9','#acd7e9',.5]])L.geoJSON(geo,{interactive:false,style:{color,weight:w,fill:!!fill,fillColor:fill,fillOpacity:1}}).addTo(map)
-map.createPane('shade').style.cssText+=';z-index:403;mix-blend-mode:multiply;pointer-events:none'
-L.tileLayer('https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png',{pane:'shade',opacity:.38,maxNativeZoom:6,maxZoom:8,noWrap:true}).addTo(map)
+L.control.attribution({prefix:false}).addTo(map).addAttribution('Natural Earth · <a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://carto.com/">CARTO</a>, OSM')
+for(let [geo,color,fill,w] of [[land,'#26334d','#151d2e',1],[rivers,'#0f192b',null,.65],[lakes,'#0c1424','#0c1424',.5]])L.geoJSON(geo,{interactive:false,style:{color,weight:w,fill:!!fill,fillColor:fill,fillOpacity:1}}).addTo(map)
+map.createPane('shade').style.cssText+=';z-index:403;mix-blend-mode:soft-light;pointer-events:none'
+L.tileLayer('https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png',{pane:'shade',opacity:.28,maxNativeZoom:6,maxZoom:8,noWrap:true}).addTo(map)
 map.createPane('street').style.zIndex=410
-const street=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'street',minZoom:7,maxZoom:17,noWrap:true}).addTo(map)
+const street=L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{pane:'street',subdomains:'abcd',minZoom:7,maxZoom:17,noWrap:true}).addTo(map)
 const notice=document.createElement('span')
 notice.id='notice';notice.hidden=true;$('#map').append(notice)
 street.on('loading',()=>{notice.textContent='Загружаем улицы…';notice.hidden=map.getZoom()<6.5})
@@ -72,17 +72,17 @@ function sheet(on){side.classList.toggle('up',on);$('#mobile').textContent=on?'�
 $('#mobile').onclick=()=>sheet(!side.classList.contains('up'))
 function bookmark(p){return '<button class="save '+(saved.includes(p.id)?'saved':'')+'" aria-label="Избранное — '+p.title+'" aria-pressed="'+saved.includes(p.id)+'" data-save="'+p.id+'">'+icon('save',19)+'</button>'}
 function loc(p){return '<span class="info">'+icon('pin',14)+p.city+', '+p.country+'</span>'}
-function kind(p){return '<span class="kind '+(p.type=='Мод'?'mod':'')+'">'+p.type+'</span>'}
-function match(){items=places.filter(p=>(!only||saved.includes(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&[p.title,p.city,p.country,p.game,p.desc].join(' ').toLowerCase().includes(term.trim().toLowerCase()))}
+function kind(p){return '<span class="kind '+(p.type=='Мод'?'mod':'')+'">'+p.type+'</span>'+(p.genre?' <span class="genre-tag">· '+p.genre+'</span>':'')}
+function match(){items=places.filter(p=>(!only||saved.includes(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&[p.title,p.city,p.country,p.game,p.genre,p.desc].join(' ').toLowerCase().includes(term.trim().toLowerCase()))}
 function results(move){
  match();$('#total').textContent=items.length;$('#count').textContent=saved.length
  $('.scroll').innerHTML=items.map(p=>'<div class="row" id="r'+p.id+'"><button style="text-align:left;justify-content:flex-start;gap:14px;flex:1" data-place="'+p.id+'"><img src="'+p.pic+'.jpg" alt=""><span class="txt">'+kind(p)+'<strong>'+p.game+'</strong>'+loc(p)+'<small>'+p.title+'</small></span></button>'+bookmark(p)+'</div>').join('')||'<div class="empty">'+(only&&!saved.length?'Здесь появятся локации, которые вы отметите закладкой.':'Ничего не найдено. Попробуйте другое название или снимите фильтр.')+'<p><button id="reset">Все локации</button></p></div>'
  for(let p of items){let r=$('#r'+p.id);r.onmouseenter=()=>$('.m'+p.id)?.classList.add('chosen');r.onmouseleave=()=>$('.m'+p.id)?.classList.remove('chosen')}
- if(move&&items.length){if(!term&&!only&&filter=='Все')start();else map.fitBounds(items.map(p=>[p.lat,p.lng]),{maxZoom:12,padding:[60,80],animate:false})}paint()
+ if(move&&items.length){if(!term&&!only&&filter=='Все'&&genreFilter=='Все жанры')start();else map.fitBounds(items.map(p=>[p.lat,p.lng]),{maxZoom:12,padding:[60,80],animate:false})}paint()
 }
 function list(move=false){
  selected=null
- panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1>'+(only?'<button id="reset">Все места</button>':'')+'</div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра или мод"></label><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div></div><div class="scroll"></div>'
+ panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1>'+(only?'<button id="reset">Все места</button>':'')+'</div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра, жанр или мод"></label><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div><div class="genres">'+genresList.map(g=>'<button data-genre="'+g+'" class="'+(genreFilter==g?'on':'')+'">'+g+'</button>').join('')+'</div></div><div class="scroll"></div>'
  $('input').value=term;$('input').oninput=e=>{term=e.target.value;results(true)}
  results(move)
 }
@@ -92,7 +92,6 @@ function backToList(){
  list(false)
  $('.scroll').scrollTop=beforeCard.scroll
  sheet(false)
- // Keep a useful city view. A global view or a distant list selection needs a new local overview.
  const {center,zoom,local}=beforeCard
  if(local && zoom>=10 && zoom<12){
    map.setView(center,zoom,{animate:false})
@@ -114,13 +113,14 @@ panel.onclick=e=>{
  if(b.id=='reset')return atlasPage(false)
  if(b.id=='back')return backToList()
  if(b.id=='geo'){quizPage();play(0);return}
- let {save,place,type}=b.dataset
+ let {save,place,type,genre}=b.dataset
  if(type){filter=type;list(true)}
+ if(genre){genreFilter=genre;list(true)}
  if(place)show(places[place])
  if(save){let id=+save;saved=saved.includes(id)?saved.filter(x=>x!=id):saved.concat(id);write('saved',saved);$('#count').textContent=saved.length;if(selected)b.outerHTML=bookmark(selected);else results(false)}
 }
 function switchPage(q){G.hidden=!q;$('main').hidden=q;$('#atlas').classList.toggle('active',!q);$('#quiz').classList.toggle('active',q)}
-function atlasPage(f){switchPage(false);only=f;filter='Все';term='';map.invalidateSize();list(true);sheet(f)}
+function atlasPage(f){switchPage(false);only=f;filter='Все';genreFilter='Все жанры';term='';map.invalidateSize();list(true);sheet(f)}
 $('#atlas').onclick=$('#logo').onclick=()=>atlasPage(false)
 $('#fav').onclick=()=>atlasPage(true)
 $('#quiz').onclick=quizPage
