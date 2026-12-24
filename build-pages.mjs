@@ -7,7 +7,16 @@ const collections=Function(read('data.js','utf8')+'\n'+read('catalog-core.js','u
 const keys=Object.values(collections).flat().map(x=>x.kind+'-'+x.id)
 if(keys.some(k=>!/^[-a-z0-9_]+$/.test(k))||new Set(keys).size!==keys.length)throw Error('Проверь ID подборок')
 const places=Function(read('data.js','utf8')+';return places')()
-const home=read('index.html','utf8')
+const home=read('index.html','utf8').replace(/<!-- SEO-BEGIN -->[\s\S]*?<!-- SEO-END -->/,`<!-- SEO-BEGIN -->
+<link rel="canonical" href="${base}">
+<meta name="description" content="Игроборт — интерактивная карта реальных мест из игр. Сравни игровые кадры с фотографиями, найди моды и пройди викторины.">
+<meta property="og:title" content="Игроборт — карта мест из видеоигр">
+<meta property="og:type" content="website"><meta property="og:url" content="${base}">
+<meta property="og:description" content="Открой локацию и сравни игру с реальным местом.">
+<meta property="og:image" content="${base}vice-city.jpg">
+<!-- SEO-END -->`)
+write('index.html',home)
+const styles=home.slice(home.indexOf('<link rel=stylesheet'),home.indexOf('<!-- SITE-CHECK'))
 const head=home.slice(home.indexOf('<header>'),home.indexOf('</header>')+9)
 .replace('<button id=logo>','<a id=logo href="index.html">').replace('Игроборт</button>','Игроборт</a>')
 .replace('<button id=atlas class=active>Атлас</button>','<a id=atlas href="index.html">Атлас</a>')
@@ -20,15 +29,15 @@ write('pages.js','const pageIds='+JSON.stringify(ids)+';\nconst collectionIds='+
 for(const p of [...places,null,'passport']){
  const pass=p==='passport',fixed=p&&!pass
  const name=pass?'passport.html':fixed?'place-'+p.id+'.html':'place.html'
- const title=pass?'Мой паспорт':fixed?p.title+' в '+p.game:'Место'
+ const title=pass?'Мой паспорт':fixed?p.title+(p.realName&&p.realName!==p.title?' — '+p.realName:'')+' в '+p.game:'Место'
  const meta=fixed?`<link rel="canonical" href="${base+name}"><meta name="description" content="${esc(p.desc)}">
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(title)} · Игроборт"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${base+name}"><meta property="og:image" content="${base+esc(p.pic)}.jpg">`:'<meta name="robots" content="noindex">'
  write(name,`<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)} · Игроборт</title>
 ${meta}
-<link rel="stylesheet" href="style.css?v=0.4.0f"><link rel="stylesheet" href="catalog.css?v=0.4.0f"></head><body class="reader" data-place="${fixed?p.id:''}" data-page="${pass?'passport':'place'}">
+<link rel="stylesheet" href="style.css?v=0.4.1-r"><link rel="stylesheet" href="catalog.css?v=0.4.1-r"><link rel="stylesheet" href="geo.css?v=0.4.1-r"></head><body class="reader" data-place="${fixed?p.id:''}" data-page="${pass?'passport':'place'}">
 ${head}
-<div id="reader" role="main">${fixed?`<h1>${esc(title)}</h1><p>${esc(p.city)} · ${esc(p.country)}</p><p>${esc(p.desc)}</p><p>${esc(p.realStory||'')}</p><p>${esc(p.lookFor||'')}</p><a href="index.html#place/${p.id}">Показать на карте</a>`:'<p>Для просмотра включите JavaScript.</p>'}</div>
-<script src="data.js?v=0.4.0f"></script><script src="config.js?v=0.4.0f"></script><script src="catalog-core.js?v=0.4.0f"></script><script src="metrics.js?v=0.4.0f"></script><script src="align.js?v=0.4.0f"></script><script src="pages.js?v=0.4.0f"></script><script src="shared.js?v=0.4.0f"></script><script src="reader.js?v=0.4.0f"></script></body></html>`)
+<div id="reader" role="main">${fixed?`<h1>${esc(title)}</h1><p>${esc(p.realName||p.title)} · ${esc(p.city)} · ${esc(p.country)}</p><p>${esc(p.desc)}</p><p>${esc(p.realStory||'')}</p><p>${esc(p.lookFor||'')}</p><a href="index.html#place/${p.id}">Показать на карте</a>`:'<p>Для просмотра включите JavaScript.</p>'}</div>
+<script src="data.js?v=0.4.1-r"></script><script src="config.js?v=0.4.1-r"></script><script src="catalog-core.js?v=0.4.1-r"></script><script src="geo.js?v=0.4.1-r"></script><script src="metrics.js?v=0.4.1-r"></script><script src="align.js?v=0.4.1-r"></script><script src="pages.js?v=0.4.1-r"></script><script src="shared.js?v=0.4.1-r"></script><script src="reader.js?v=0.4.1-r"></script></body></html>`)
 }
 const sections=[]
 for(const kind of ['city','game']){
@@ -41,7 +50,7 @@ for(const kind of ['city','game']){
   const body=list?groups.map(x=>'<p><a href="'+kind+'-'+x.id+'.html">'+esc(x.name)+'</a></p>').join(''):g?g.rows.map(t=>'<p><a href="place-'+t.id+'.html">'+esc(t.game+' • '+t.title)+'</a></p>').join(''):''
   if(g||list)sections.push(file)
   const meta=g||list?'<link rel="canonical" href="'+base+file+'"><meta name="description" content="'+esc(desc)+'"><meta property="og:url" content="'+base+file+'"><meta property="og:title" content="'+esc(title)+' · Игроборт"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:image" content="'+base+esc((g||groups[0]).cover)+'.jpg">':'<meta name="robots" content="noindex">'
-  write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+home.slice(home.indexOf('<link rel=stylesheet'),home.indexOf('<body>'))+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+home.slice(home.indexOf('<script src=leaflet')).replace('<script src="app.js','<script src="reader.js?v=0.4.0f"></script><script src="catalog.js'))
+  write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+styles+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+home.slice(home.indexOf('<script src=leaflet')).replace('<script src="app.js','<script src="reader.js?v=0.4.1-r"></script><script src="catalog.js'))
  }
 }
 

@@ -1,0 +1,56 @@
+body .spot{font:700 13px Manrope,Arial,sans-serif;color:white;text-align:center;overflow:visible}
+.dot41{margin:1px auto;width:32px;height:32px;border:2px solid #e6deff;background:#6543df;border-radius:50%;display:grid;place-items:center;box-shadow:0 2px 8px #0009;position:relative}
+.dot41:after{content:'';position:absolute;top:100%;border:7px solid transparent;border-top:9px solid #e6deff}
+.cluster .dot41{background:#1b2445;box-shadow:0 0 0 4px #9278ff77;border-color:#ac99ff}
+.spot:hover .dot41,.spot:focus .dot41,.chosen .dot41{background:#5434cc;box-shadow:0 0 0 6px #9f82ff66}
+.caption41{position:absolute;top:42px;width:max-content;max-width:144px;left:50%;transform:translateX(-50%);background:#10182bef;padding:4px 8px;border-radius:9px;border:1px solid #465277;box-shadow:0 2px 6px #0005}
+.caption41>*{white-space:nowrap;display:block;text-overflow:ellipsis;overflow:hidden;font-size:12px;line-height:16px}
+.caption41 span{color:#c3b4ff;font-size:11px}
+.above .caption41{top:-46px}.right .caption41,.left .caption41{top:0;transform:none;left:39px}.left .caption41{left:auto;right:39px}
+.compact .caption41{display:none}.compact:is(:hover,:focus,.chosen) .caption41{display:block}
+.leaflet-tooltip.placeTip{white-space:normal;width:max-content;max-width:215px;font:600 12px Manrope,Arial,sans-serif;background:#141d35;color:white;border:1px solid #726592;border-radius:10px;padding:8px 11px}
+.detail .pinTitle{font-size:23px;margin:12px 0 5px;line-height:1.2}.pinTitle a{text-align:left;justify-content:start}
+.detail .pinSub,.realLine{color:#baccdf;font-size:14px;line-height:1.55;margin-bottom:12px}
+.pinSub a,.realLine a,.areaNote a{color:#c2b5ff}
+.detail #fullPage{display:flex;width:100%;font-size:16px;justify-content:space-between;margin:12px 0;padding:14px 16px;border:1px solid #a692ff;background:#6845e8;color:#fff;border-radius:13px;box-shadow:0 5px 16px #38277355}
+.detail #fullPage:hover{background:#775afa}
+.detail #photos{display:flex;flex-direction:column}
+.detail #photos .photoLabel,.detail #photos .panoLink{order:6}
+.detail #photos #fullPage{order:0}
+.areaNote{background:#1d2944;padding:12px;border-radius:12px;font-size:13px;line-height:1.6;margin:10px 0;color:#d9e3fa}
+.areaNote strong{display:block;color:#b9aeff}.areaNote.approx strong{color:#ffd090}
+.realLine{font-size:17px;margin:10px 0 0}.reader .realLine b{color:#e9eaff}
+.visit41{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.visit41 a{color:#bfaeff}
+.reader .facts .primary{padding:12px}
+#mini .spot img{display:none}
+@media(max-width:700px){.detail .pinTitle{font-size:20px}.detail #fullPage{font-size:15px;margin:8px 0;padding:11px 12px}.detail .pinSub{font-size:13px}}
+
+.detail #fullPage{position:sticky;bottom:0;z-index:10;box-shadow:0 6px 0 6px #111726,0 -4px 12px #1117264d}
+.detail #photos{--compare-height:44dvh}
+#map .leaflet-popup-content button{margin:6px;color:#4332ba}
+@media(max-width:700px){.detail #photos{--compare-height:34dvh}.detail #fullPage{bottom:1px}}
+
+.railPanel{border:1px solid #384565;background:#19233b;padding:12px 14px;border-radius:14px;margin:12px 0;font-size:14px}
+.railPanel strong{display:flex;align-items:center;gap:8px;font-size:15px}
+.railPanel strong:before{content:"";width:21px;height:6px;border-radius:6px;background:var(--rail);flex:none}
+.railPanel details{margin:8px 0}
+.railPanel summary{cursor:pointer;color:#f2efff;font-weight:650;line-height:1.55}
+.railPanel small{display:block;color:#b6c4df;line-height:1.45;margin:7px 0;font-size:12px}
+.railPanel button,.railPanel a,.reader .facts .railPanel a{color:#c6bbff;font-size:13px;text-align:left}
+.railPanel select{width:100%;margin-bottom:10px;padding:8px;background:#101a30;color:white;border:1px solid #485b7e;border-radius:8px}
+.railPanel [data-rail]+[data-rail]:not([hidden]){margin-top:14px}
+.stops{display:grid;margin:10px 0 10px 9px;border-left:4px solid var(--rail)}
+.stops>:is(button,a){position:relative;justify-content:start;padding:7px 0 7px 18px;font-weight:600}
+.stops>:before{content:'';position:absolute;left:-9px;width:10px;height:10px;background:white;border:2px solid #131828;border-radius:50%}
+.stops>[aria-pressed=true]:before{background:var(--rail);box-shadow:0 0 0 3px #ffffff55}
+.stops>[aria-pressed=true],.railPanel button:hover{color:white}
+.stationDot{display:grid!important;place-items:center}
+.stationDot span{display:block;width:15px;height:15px;border-radius:50%;background:white;border:3px solid #1d2032;box-shadow:0 0 0 2px var(--rail)}
+.stationDot:is(.picked,:hover) span{background:var(--rail);box-shadow:0 0 0 4px white}
+.leaflet-tooltip.stationTip{font:700 13px Manrope,Arial;color:white;background:#151932;border:none;border-radius:8px}
+.railPanel [data-fitarea]{margin-top:8px}
+.railPanel [data-rail][hidden]{display:none}
+
+
+.msubtransit-kalininskaya .dot41{background:#ffcd1c;color:#201b13;border-color:#fff3ca}

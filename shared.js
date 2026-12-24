@@ -166,3 +166,8 @@ async function shareLink(path,text,challenge=false){
   warn(local?'Локальная ссылка скопирована. Работает только с этой папкой на этом компьютере.':challenge?'Вызов скопирован':'Ссылка скопирована')
  }catch{prompt(local?'Скопируй локальную ссылку для этого компьютера':'Скопируй ссылку',content)}
 }
+
+function areaInfo(p){
+ if(!hasArea(p))return ''
+ return `<div class="areaNote ${p.approx?'approx':''}"><strong>${areaName(p)} · ${p.approx?'пунктир':'сплошная линия'}</strong>${geoEscape(p.areaText)} ${p.areaSource?.startsWith('https://')?`<a href="${geoEscape(p.areaSource)}" target="_blank" rel="noopener">Источник →</a>`:''}</div>`
+}

@@ -19,7 +19,7 @@
   <button id="mods" aria-pressed="false">С модами</button></div><div id="cards" class="tileGrid"></div>`
   function render(){
    const term=$('#query').value.toLowerCase().trim(),sort=$('#order').value
-   const rows=all.filter(g=>(!$('#category').value||$('#category').value===g.subtitle)&&($('#mods').ariaPressed!=='true'||g.mods.length)&&[g.name,g.subtitle,g.info.developer,g.text,...g.rows.flatMap(t=>[t.city,t.country,t.game,t.title,t.aliases,t.desc])].join(' ').toLowerCase().includes(term))
+   const rows=all.filter(g=>(!$('#category').value||$('#category').value===g.subtitle)&&($('#mods').ariaPressed!=='true'||g.mods.length)&&[g.name,g.subtitle,g.info.developer,g.text,...g.rows.flatMap(t=>[t.city,t.country,t.game,t.title,routeText(t),t.realName,t.originalName,t.shortGame,t.aliases,t.desc])].join(' ').toLowerCase().includes(term))
    rows.sort((a,b)=>(sort==='popular'?b.rows.length-a.rows.length:sort==='year'?(+b.info.year||0)-(+a.info.year||0):0)||a.name.localeCompare(b.name,'ru'))
    $('#amount').textContent=rows.length
    missing(term,rows.length)
@@ -69,6 +69,15 @@
  L.geoJSON(land,{interactive:false,style:{color:'#496282',fillColor:'#243754',fillOpacity:1,weight:1}}).addTo(map)
  map.createPane('streets').style.zIndex=410
  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'streets',noWrap:true}).addTo(map)
- rows.forEach(t=>L.marker(t,{title:t.title,alt:t.title,icon:L.divIcon({className:'miniPin',html:`<img src="${esc(t.pic)}.jpg" alt="">`,iconSize:[62,46],iconAnchor:[31,46]})}).addTo(map).bindTooltip(esc(t.title)).on('click',()=>location.href=pageLink(t.id)))
- map.fitBounds(rows,{padding:[46,60],maxZoom:12})
+ const groupPins=rows.map(t=>L.marker(t,{title:t.game+' · '+t.title,alt:t.title,icon:geoIcon(t),riseOnHover:true}).addTo(map).bindTooltip(esc(t.game+' · '+t.title)).on('click',()=>location.href=pageLink(t.id)))
+ function arrange(){
+  const pts=rows.map(t=>map.latLngToContainerPoint(t)),occupied=pts.map(pt=>[pt.x-19,pt.y-40,pt.x+19,pt.y])
+  groupPins.forEach((m,i)=>m.setIcon(geoIcon(rows[i],[rows[i]],labelSide(pts[i],map.getSize(),occupied))))
+ }
+ map.on('moveend',arrange)
+ const paths41=[]
+ if(rows.length===1)for(const r of routesOf(rows[0])){
+  paths41.push(...pathCoords(r));paintLine(map,L.layerGroup().addTo(map),r,i=>location.href='index.html#place/'+rows[0].id+'?line='+rows[0].routes.indexOf(r)+'&stop='+i)
+ }
+ map.fitBounds([...rows,...paths41],{padding:[46,60],maxZoom:12})
 })()

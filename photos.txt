@@ -164,3 +164,25 @@ cover-377160.jpg — Fallout 4 · https://store.steampowered.com/app/377160/
 22380.jpg — Fallout New Vegas · https://store.steampowered.com/app/22490/
 cover-270880.jpg — American Truck Simulator · https://store.steampowered.com/app/270880/
 cover-gta6.jpg — Grand Theft Auto VI · https://www.rockstargames.com/VI
+
+Границы версии 0.4.1
+Припять — © OpenStreetMap contributors, ODbL 1.0, relation 2313444.
+https://www.openstreetmap.org/relation/2313444
+https://www.openstreetmap.org/copyright
+Координаты перенесены из GeoJSON в пары широта, долгота без дублирования начальной вершины. Исходные данные контура доступны в data.js (stalker-pripyat, boundary).
+Москва, Север — приблизительный эскиз области, основанный на описании https://omsidop.mybb.ru/viewtopic.php?id=133 . Покрытие отдельных дорог не подтверждено.
+
+Упрощённые внешние границы, без внутренних вырезов · © OpenStreetMap contributors · ODbL 1.0 https://www.openstreetmap.org/copyright
+omsi2-spandau — https://www.openstreetmap.org/relation/16343
+beamng-red-square — https://www.openstreetmap.org/relation/1577673
+ac-odyssey-acropolis — https://www.openstreetmap.org/relation/4423249
+arma3-lemnos — https://www.openstreetmap.org/relation/537221
+gta5-los-angeles — https://www.openstreetmap.org/relation/207359
+gta4-manhattan — https://www.openstreetmap.org/relation/3954665
+fallout4-boston — https://www.openstreetmap.org/relation/2315704
+new-vegas-las-vegas — https://www.openstreetmap.org/relation/170117
+gta6-vice-city — https://www.openstreetmap.org/relation/1216769
+Схема Paris · https://www.assettohub.com/track/paris/
+Subtransit Drive © WAGON SOFTWARE LLP · https://store.steampowered.com/app/720830/Subtransit_Drive/
+Антураж станции · Antares 610 · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Марксистская_09.jpg
+Координаты станций · https://api.hh.ru/metro/1 · https://nashemetro.ru/lines/8/

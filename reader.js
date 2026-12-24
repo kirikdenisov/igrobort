@@ -21,8 +21,15 @@ function tiles(rows,from){
 function related(){
  const others=places.filter(t=>t.id!==p.id).sort((a,b)=>distance(a,p)-distance(b,p))
  const near=others.filter(t=>distance(p,t)<=100).slice(0,3)
- const rest=others.filter(t=>!near.includes(t)).sort((a,b)=>Number(b.game===p.game)-Number(a.game===p.game)||Number(b.genre===p.genre)-Number(a.genre===p.genre))
- return (near.length?'<h2>Места рядом</h2><p class="dim">Расстояние по прямой от метки</p>'+tiles(near,p):'')+(rest.length?'<h2>Ещё в атласе</h2>'+tiles(rest.slice(0,3)):'')
+ const sameGame=others.filter(t=>t.game===p.game).slice(0,3)
+ const sameCity=others.filter(t=>t.city===p.city&&t.country===p.country&&t.game!==p.game).slice(0,3)
+ const nearby=near.filter(t=>!sameCity.includes(t)&&!sameGame.includes(t))
+ const extra=others.filter(t=>t.genre===p.genre&&!nearby.includes(t)&&!sameGame.includes(t)&&!sameCity.includes(t)).slice(0,3)
+ return (sameGame.length?'<h2>Ещё в '+esc(p.game)+'</h2>'+tiles(sameGame,p):'')+
+ (sameCity.length?'<h2>Другие игры · '+esc(p.city)+'</h2>'+tiles(sameCity,p):'')+
+ (nearby.length?'<h2>Места рядом</h2>'+tiles(nearby,p):'')+
+ (!nearby.length&&!sameCity.length&&!sameGame.length&&extra.length?'<h2>Ещё в атласе · '+esc(p.genre)+'</h2>'+tiles(extra):'')
+
 }
 function actions(){
  const note=journal[p.id]||{}
@@ -45,13 +52,14 @@ function page(){
  const osm='https://www.openstreetmap.org/?mlat='+p.lat+'&mlon='+p.lng+'#map=16/'+p.lat+'/'+p.lng
  content.innerHTML=`
  <div class="trail"><a href="${mapLink(p)}">← К карте</a><span>/</span>${esc(p.country)}<span>/</span><a href="${catalogHref(groupFor(p,"city"))}">${esc(p.city)} →</a></div>
- <div class="readerTitle"><div><div class="tagline"><a href="${catalogHref(groupFor(p,"game"))}">${esc(p.game)} →</a> <em>·</em> ${esc(p.type)} <em>·</em> ${esc(p.genre)}</div><h1>${esc(p.title)}</h1></div>
+ <div class="readerTitle"><div><div class="tagline"><a href="${catalogHref(groupFor(p,"game"))}">${esc(p.game)} →</a> <em>·</em> ${esc(p.type)} <em>·</em> ${esc(p.genre)}</div><h1>${esc(p.title)}</h1><div class="realLine">${p.originalName?esc(p.originalName)+'<br>':''}${p.type==='Прототип'?'Реальный прототип':'В реальности'} · <b>${esc(p.realName||p.title)}</b>, ${esc(p.country)}</div></div>
  <div class="actionRow"><button id="remember"></button><button id="send">Поделиться</button></div></div>
  <div class="feature"><section id="photos"></section>
- <div class="facts">
- <section><h2>В игре</h2><p>${esc(p.desc)}</p>${external}</section>
+ <div class="facts">${routePanel(p,true)}
+ <section><h2>В игре</h2><p>${esc(p.desc)}</p>${external}${p.findInGame?'<h2 style="margin-top:16px">Как найти в игре</h2><p>'+esc(p.findInGame)+'</p>':''}</section>
  <section><h2>В реальности</h2><p>${esc(p.realStory||p.realCaption||p.city+', '+p.country)}</p>
- ${p.infoSource?.startsWith('https://')?'<a class="outside" target="_blank" rel="noopener noreferrer" href="'+esc(p.infoSource)+'">Источник</a> · ':''}<a class="coords"  target="_blank" rel="noopener noreferrer" href="${osm}">${icon('pin',16)} ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</a></section>
+ ${p.infoSource?.startsWith('https://')?'<a class="outside" target="_blank" rel="noopener noreferrer" href="'+esc(p.infoSource)+'">Источник</a> · ':''}<a class="coords"  target="_blank" rel="noopener noreferrer" href="${osm}">${icon('pin',16)} ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</a>
+ <div class="visit41"><a target="_blank" rel="noopener" href="https://yandex.ru/maps/?pt=${p.lng},${p.lat}&amp;z=15">Яндекс Карты →</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=${p.lat},${p.lng}">Google Maps →</a></div>${areaInfo(p)}</section>
  ${p.lookFor?'<section class="focusNote"><h2>На что обратить внимание</h2><p>'+esc(p.lookFor)+'</p></section>':''}
  <a class="primary" href="${mapLink(p)}">${icon('atlas')} Показать на карте</a></div></div>
  <div class="logBox"><section><a class="journalHeading" href="passport.html">Мой паспорт</a><div id="marks"></div></section><section><strong id="myScore"></strong><div id="rating"></div></section><small>Отметки и оценка хранятся в этом браузере. Повторное нажатие снимает выбор.</small></div>
