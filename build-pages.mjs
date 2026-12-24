@@ -1,5 +1,5 @@
 // Run from the site folder with Node.js. Uses only this project's own trusted data.js.
-import {readFileSync as read, writeFileSync as write, existsSync as exists, unlinkSync as remove} from 'node:fs'
+import {readFileSync as read, writeFileSync as write, existsSync as exists, unlinkSync as remove, readdirSync as ls} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('.',import.meta.url)))
 const base=Function(read('config.js','utf8')+';return CONFIG.siteUrl')()
@@ -30,6 +30,12 @@ if(exists('pages.js')){
  for(const id of previous[0])if(/^[a-z0-9_-]+$/.test(id)&&!ids.includes(id)&&exists('place-'+id+'.html'))remove('place-'+id+'.html')
  for(const id of previous[1])if(/^(city|game)-[a-z0-9_-]+$/.test(id)&&!keys.includes(id)&&exists(id+'.html'))remove(id+'.html')
 }
+const expectedGenerated=new Set([...ids.map(id=>'place-'+id+'.html'),...keys.map(k=>k+'.html')])
+for(const file of ls('.')){
+ if(!/^(place|game|city)-[a-z0-9_-]+\.html$/.test(file)||expectedGenerated.has(file))continue
+ const html=read(file,'utf8')
+ if(/<body class="reader" data-(?:place|kind)="/.test(html))remove(file)
+}
 write('pages.js','const pageIds='+JSON.stringify(ids)+';\nconst collectionIds='+JSON.stringify(keys)+';\n')
 for(const p of [...places,null,'passport']){
  const pass=p==='passport',fixed=p&&!pass
@@ -39,10 +45,10 @@ for(const p of [...places,null,'passport']){
 <meta property="og:type" content="article"><meta property="og:title" content="${esc(title)} · Игроборт"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${base+name}"><meta property="og:image" content="${base}assets/media/full/${esc(p.pic)}.webp">`:'<meta name="robots" content="noindex">'
  write(name,`<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)} · Игроборт</title>
 ${meta}
-<link rel="stylesheet" href="style.css?v=0.4.2"><link rel="stylesheet" href="catalog.css?v=0.4.2"><link rel="stylesheet" href="geo.css?v=0.4.2"></head><body class="reader" data-place="${fixed?p.id:''}" data-page="${pass?'passport':'place'}">
+<link rel="stylesheet" href="style.css?v=0.4.2.1"><link rel="stylesheet" href="catalog.css?v=0.4.2.1"><link rel="stylesheet" href="geo.css?v=0.4.2.1"></head><body class="reader" data-place="${fixed?p.id:''}" data-page="${pass?'passport':'place'}">
 ${head}
 <div id="reader" role="main">${fixed?`<h1>${esc(title)}</h1><p>${esc(p.realName||p.title)} · ${esc(p.city)} · ${esc(p.country)}</p><p>${esc(p.desc)}</p><p>${esc(p.realStory||'')}</p><p>${esc(p.lookFor||'')}</p><a href="index.html#place/${p.id}">Показать на карте</a>`:'<p>Для просмотра включите JavaScript.</p>'}</div>
-<script src="media.js?v=0.4.2"></script><script src="data.js?v=0.4.2"></script><script src="config.js?v=0.4.2"></script><script src="catalog-core.js?v=0.4.2"></script><script src="geo.js?v=0.4.2"></script><script src="metrics.js?v=0.4.2"></script><script src="align.js?v=0.4.2"></script><script src="pages.js?v=0.4.2"></script><script src="shared.js?v=0.4.2"></script><script src="reader.js?v=0.4.2"></script></body></html>`)
+<script src="media.js?v=0.4.2.1"></script><script src="data.js?v=0.4.2.1"></script><script src="config.js?v=0.4.2.1"></script><script src="catalog-core.js?v=0.4.2.1"></script><script src="geo.js?v=0.4.2.1"></script><script src="metrics.js?v=0.4.2.1"></script><script src="align.js?v=0.4.2.1"></script><script src="pages.js?v=0.4.2.1"></script><script src="shared.js?v=0.4.2.1"></script><script src="reader.js?v=0.4.2.1"></script></body></html>`)
 }
 const sections=[]
 for(const kind of ['city','game']){
@@ -55,7 +61,7 @@ for(const kind of ['city','game']){
   const body=list?groups.map(x=>'<p><a href="'+kind+'-'+x.id+'.html">'+esc(x.name)+'</a></p>').join(''):g?g.rows.map(t=>'<p><a href="place-'+t.id+'.html">'+esc(t.game+' • '+t.title)+'</a></p>').join(''):''
   if(g||list)sections.push(file)
   const meta=g||list?'<link rel="canonical" href="'+base+file+'"><meta name="description" content="'+esc(desc)+'"><meta property="og:url" content="'+base+file+'"><meta property="og:title" content="'+esc(title)+' · Игроборт"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:image" content="'+base+'assets/media/full/'+esc((g||groups[0]).cover)+'.webp">':'<meta name="robots" content="noindex">'
-  write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+styles+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+home.slice(home.indexOf('<script src=leaflet')).replace(list?'<script src=leaflet.js></script><script src=world.js></script>':'__never__','').replace('<script src="app.js','<script src="reader.js?v=0.4.2"></script><script src="catalog.js'))
+  write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+styles+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+home.slice(home.indexOf('<script src=leaflet')).replace(list?'<script src=leaflet.js></script><script src=world.js></script>':'__never__','').replace('<script src="app.js','<script src="reader.js?v=0.4.2.1"></script><script src="catalog.js'))
  }
 }
 

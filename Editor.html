@@ -22,13 +22,54 @@
 #routeTools select{max-width:100%}
 .draw41 [hidden]{display:none!important}
 @media(max-width:540px){body{padding:5px}form{padding:9px}.draw41{padding:8px}#editStops button{min-width:23px;padding:4px}}
+[hidden]{display:none!important}
+.editor-menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.editor-menu button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:8px;min-height:110px;background:white;color:#27233d;border:1px solid #d6dae8;padding:18px}
+.editor-menu button:hover,.editor-menu button:focus-visible{border-color:#6344df;box-shadow:0 2px 8px #6344df20}
+.editor-menu button small{font-weight:400}
+.editor-menu button[data-action=delete]{color:#a72437}
+.editor-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0}
+.editor-top h2{margin:0;font-size:21px}
+.editor-secondary{background:white;color:#49426b}
+.editor-danger{background:#a72437;color:white}
+.editor-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.editor-filters label{margin:8px 0;font-size:14px}
+.editor-filters select{display:block;width:100%;margin-top:5px}
+.editor-summary{background:white;border-radius:14px;padding:18px;margin-top:12px}
+.editor-summary ul{padding-left:22px;font-size:14px}
+.editor-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#editorStatus{margin-top:6px;min-height:22px}
+#note{display:block;margin-top:5px}
+#undoBox{background:#fff5e3;border:1px solid #e8cf99;border-radius:12px;padding:12px;margin:12px 0}
+#undoBox button{margin:4px 0}
+@media(max-width:540px){.editor-menu,.editor-filters{grid-template-columns:1fr}.editor-menu button{min-height:85px}}
 </style>
 <h1>Игроборт · Редактор</h1>
-<p>Выбери запись или создай новую. Скачай обновлённый файл и замени им <b>data.js</b>. Затем обнови <a href="index.html" target="_blank">локальный сайт</a>. Пока файл не заменён, правки останутся только на этой вкладке.</p>
-<select id=kind><option>Локации</option><option>Викторины</option><option>Игры</option><option>Города</option></select> <button id=add>Добавить</button>
-<select id=pick></select><form id=f></form>
-<footer><button form=f>Скачать data.js</button> <span id=note></span></footer>
-<script src="media.js?v=0.4.2"></script><script src="editor-media.js?v=0.4.2"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2"></script><script src="draw.js?v=0.4.2"></script><script src="align.js"></script><script src="data.js?v=0.4.2"></script><script src="catalog-core.js?v=0.4.2"></script><script>
+<p>Изменения вступят в силу после скачивания и замены <b>data.js</b>. <a href="index.html" target="_blank" rel="noopener">Открыть сайт</a>.</p>
+<section id="start">
+<h2>Выберите действие</h2>
+<div class="editor-menu">
+<button type="button" data-action="add">Добавить локацию<small>Создать новый пин</small></button>
+<button type="button" data-action="edit">Редактировать локацию<small>Найти и изменить существующий пин</small></button>
+<button type="button" data-action="delete">Удалить локацию<small>Выбрать пин и подтвердить удаление</small></button>
+<button type="button" data-action="manage">Игры, города и викторины<small>Управление подборками и викторинами</small></button>
+</div></section>
+<section id="workspace" hidden>
+<div class="editor-top"><button type="button" id="backHome" class="editor-secondary">← К выбору действия</button><h2 id="editorHeading"></h2></div>
+<div id="manageTools" hidden><label>Раздел <select id="kind"><option>Локации</option><option>Викторины</option><option>Игры</option><option>Города</option></select></label><button type="button" id="add" hidden>Добавить викторину</button></div>
+<div id="searchTools" hidden>
+<label>Поиск <input id="query" type="search" placeholder="Например: OMSI Москва" autocomplete="off"></label>
+<div class="editor-filters" id="placeFilters"><label>Игра<select id="gameFilter"></select></label><label>Страна<select id="countryFilter"></select></label><label>Город<select id="cityFilter"></select></label></div>
+<div id="editorStatus" role="status"></div>
+<label>Запись<select id="pick"></select></label>
+</div>
+<section id="deleteSummary" class="editor-summary" hidden></section>
+<div id="formTools" class="editor-actions" hidden><button type="button" id="finishForm">Готово</button><button type="button" id="cancelForm" class="editor-secondary">Отменить правки</button></div>
+<form id="f" hidden></form>
+</section>
+<section id="undoBox" hidden aria-live="polite"></section>
+<footer><button type="button" id="saveData" disabled>Скачать data.js</button><span id="note" role="status">Нет несохранённых изменений</span></footer>
+<script src="editor-state.js?v=0.4.2.1"></script><script src="media.js?v=0.4.2.1"></script><script src="editor-media.js?v=0.4.2.1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2.1"></script><script src="draw.js?v=0.4.2.1"></script><script src="align.js"></script><script src="data.js?v=0.4.2.1"></script><script src="catalog-core.js?v=0.4.2.1"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -41,8 +82,84 @@ function syncMeta(){
   }
  }
 }
-syncMeta()
-let mode=0,index=0,dirty=false
+let mode=0,index=-1,dirty=false,action='',snapshot=null,isNew=false
+const deleted=[]
+let baseline=JSON.stringify(lists)
+function updateDirty(value){
+ dirty=value;el('saveData').disabled=!dirty
+ N.textContent=dirty?'Есть несохранённые изменения':'Нет несохранённых изменений'
+}
+function mark(){updateDirty(true)}
+function reconcile(){updateDirty(JSON.stringify(lists)!==baseline)}
+function labelOf(a){return mode>=2?a.key.replace('|',' · '):mode?a[0]:a.game+' · '+a.title+' — '+a.city+', '+a.country}
+function closeForm(){
+ if(editMap){editMap.remove();editMap=null}
+ F.replaceChildren();F.hidden=true;el('formTools').hidden=true
+ snapshot=null;isNew=false;index=-1
+}
+function fillFilters(){
+ for(const [id,key] of [['gameFilter','game'],['countryFilter','country'],['cityFilter','city']]){
+  const select=el(id),old=select.value
+  select.replaceChildren(new Option('Все',''))
+  for(const name of [...new Set(places.map(p=>p[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ru')))select.add(new Option(name,name))
+  if([...select.options].some(o=>o.value===old))select.value=old
+ }
+}
+function undoView(){
+ const box=el('undoBox');box.replaceChildren();box.hidden=!deleted.length
+ if(!deleted.length)return
+ const h=document.createElement('strong');h.textContent='Удалено до сохранения: '+deleted.length;box.append(h)
+ // Undo last-first so the original position is retained.
+ const entry=deleted[deleted.length-1],line=document.createElement('p'),b=document.createElement('button')
+ line.textContent=entry.row.game+' · '+entry.row.title;b.type='button';b.textContent='Вернуть последнюю локацию'
+ b.onclick=()=>{if(!leaveForm())return;try{editorRestorePlace(places,entry);deleted.pop();el('deleteSummary').hidden=true;fillFilters();opts();reconcile();undoView()}catch(e){alert(e.message)}}
+ box.append(line,b)
+}
+function leaveForm(){
+ if(F.hidden)return true
+ if(!valid())return false
+ closeForm();reconcile();return true
+}
+function home(){
+ if(!leaveForm())return
+ action='';el('workspace').hidden=true;el('start').hidden=false;el('deleteSummary').hidden=true;reconcile()
+}
+function enter(next){
+ if(!leaveForm())return
+ action=next;mode=next==='manage'?1:0;K.selectedIndex=mode
+ el('start').hidden=true;el('workspace').hidden=false
+ el('editorHeading').textContent=({add:'Добавить локацию',edit:'Редактировать локацию',delete:'Удалить локацию',manage:'Игры, города и викторины'})[next]
+ el('manageTools').hidden=next!=='manage';el('searchTools').hidden=next==='add'
+ el('deleteSummary').hidden=true;el('placeFilters').hidden=mode!==0;el('add').hidden=mode!==1
+ el('query').value='';for(const id of ['gameFilter','countryFilter','cityFilter'])el(id).value=''
+ fillFilters()
+ if(next==='add')createNew();else{syncMeta();opts()}
+ reconcile()
+}
+function createNew(){
+ if(!leaveForm())return
+ const row=mode?['Новая викторина','','289650-2',Array.from({length:5},()=>['','','','','']),makeId('quiz'),'choice']:{id:makeId('place'),shape:'point',photoMode:'Отдельно',title:'Новое место',type:'Игра',genre:'Экшн',pic:'',gallery:'',realPic:'',credit:''}
+ index=lists[mode].length;lists[mode].push(row);isNew=true;snapshot=null
+ draw();mark()
+}
+function deleteView(i){
+ index=i;const p=places[i],box=el('deleteSummary');box.replaceChildren();box.hidden=false
+ const title=document.createElement('h3');title.textContent=p.game+' · '+p.title;box.append(title)
+ const where=document.createElement('p');where.textContent=p.city+', '+p.country+' · '+p.id;box.append(where)
+ const message=document.createElement('p');message.textContent='После замены data.js и сборки пин, его страница и адрес в sitemap исчезнут. Все изображения останутся на диске.';box.append(message)
+ const refs=editorMediaReferences(places,rounds,catalogMeta,p.id),ids=editorImageIds(p)
+ if(ids.length){
+  const ul=document.createElement('ul')
+  for(const id of ids){const li=document.createElement('li'),uses=refs.get(id);li.textContent=id+' — '+(uses?.length?'используется также: '+uses.join('; '):'возможный неиспользуемый файл; оставляем для безопасности');ul.append(li)}
+  box.append(ul)
+ }
+ const b=document.createElement('button');b.type='button';b.className='editor-danger';b.textContent='Удалить этот пин';b.disabled=places.length<=1
+ if(b.disabled){const info=document.createElement('p');info.textContent='Последнюю локацию удалить нельзя.';box.append(info)}
+ b.onclick=()=>{if(!confirm('Удалить «'+p.title+'» ('+p.game+')? До скачивания data.js удаление можно отменить.'))return
+  try{deleted.push(editorRemovePlace(places,p.id));index=-1;box.hidden=true;fillFilters();opts();undoView();mark()}catch(e){alert(e.message)}
+ }
+ box.append(b)
+}
 function makeId(prefix){
  let k
  do{k=prefix+'-'+Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>n.toString(16).padStart(2,'0')).join('')}
@@ -50,9 +167,13 @@ function makeId(prefix){
  return k
 }
 function opts(){
- P.replaceChildren()
- lists[mode].forEach((a,i)=>P.add(new Option(mode>=2?a.key.replace("|"," · "):mode?a[0]:a.game+' · '+a.title,i)))
- P.value=index
+ const current=F.hidden?-1:index,query=el('query').value,filters=Object.fromEntries(['game','country','city'].map(k=>[k,el(k+'Filter').value]))
+ const results=lists[mode].map((row,i)=>({row,i})).filter(({row})=>mode===0?editorMatches(row,query,filters):editorNormalize(labelOf(row)).includes(editorNormalize(query)))
+ P.replaceChildren(new Option('Выберите запись',''))
+ for(const {row,i} of results.slice(0,100))P.add(new Option(labelOf(row),i))
+ if(current>=0&&!Array.from(P.options).some(o=>o.value===String(current)))P.add(new Option(labelOf(lists[mode][current]),current))
+ P.value=current>=0?String(current):''
+ el('editorStatus').textContent='Найдено: '+results.length+' из '+lists[mode].length+(results.length>100?' · первые 100; уточните поиск':'')
 }
 function field(name,obj,key,props={}){
  const label=document.createElement('label'),x=document.createElement(props.tag||'input')
@@ -68,7 +189,6 @@ function field(name,obj,key,props={}){
  if(props.pic||props.pics)photoUpload(x,props.pics)
  return x
 }
-function mark(){dirty=true;N.textContent='Есть изменения'}
 function tune(a,pic,real,mode){
  const wrap=document.createElement('section')
  wrap.className='tuner'
@@ -114,10 +234,8 @@ function tune(a,pic,real,mode){
 
 function draw(){
  if(editMap){editMap.remove();editMap=null}
- opts();F.replaceChildren()
+ F.hidden=false;el('formTools').hidden=false;F.replaceChildren();opts()
  let a=lists[mode][index],req={required:true}
- el('add').hidden=mode>=2
- el('add').style.display=mode>=2?'none':''
  if(mode>=2){
   F.append('Новые разделы создаются из локаций. ID страницы — '+a.id+'.')
   const cover=field('Обложка без расширения',a,'cover',{pic:true})
@@ -177,7 +295,7 @@ function draw(){
  q.forEach((v,j)=>field(j===0?'Текст вопроса':j===1?'Правильный ответ':a[5]==="pair"&&j===3?'Пояснение с датами':'Неверный вариант '+(j-1),q,j,req))
  })
 }
-function valid(){if(!mode&&zoneError(places[index])){alert(zoneError(places[index]));return false}
+function valid(){if(F.hidden)return true;if(!mode&&zoneError(places[index])){alert(zoneError(places[index]));return false}
 if(!F.reportValidity())return false
  for(const keys of [places.map(p=>p.id),rounds.map(q=>q[4])]){
   if(keys.some(k=>!/^[-a-z0-9_]+$/.test(k)) || new Set(keys).size!==keys.length){alert('Отсутствует ID или есть дубликат. Проверь data.js.');return false}
@@ -188,15 +306,33 @@ if(!F.reportValidity())return false
  }
  if(mode===1&&rounds[index][3].some(q=>{let opts=q.slice(1,rounds[index][5]==="pair"?3:5).map(x=>x.trim().toLowerCase());return new Set(opts).size!==opts.length})){alert('Варианты ответа должны отличаться');return false}
  return true}
-K.onchange=()=>{if(!valid()){K.selectedIndex=mode;return}syncMeta();mode=K.selectedIndex;index=0;draw()}
-P.onchange=()=>{if(!valid()){P.value=index;return}index=+P.value;draw()}
-el('add').onclick=()=>{if(!valid())return;index=lists[mode].length
- lists[mode].push(mode?['Новая викторина','','289650-2',Array.from({length:5},()=>['','','','','']),makeId('quiz'),'choice']:{id:makeId('place'),shape:'point',photoMode:'Отдельно',title:'Новое место',type:'Игра',genre:'Экшн',pic:'',gallery:'',realPic:'',credit:''})
- mark();draw()}
-F.onsubmit=e=>{e.preventDefault();if(!valid())return
+document.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>enter(b.dataset.action))
+el('backHome').onclick=home
+K.onchange=()=>{if(!leaveForm()){K.selectedIndex=mode;return}syncMeta();mode=K.selectedIndex;index=-1;el('placeFilters').hidden=mode!==0;el('add').hidden=mode!==1;el('query').value='';fillFilters();opts()}
+P.onchange=()=>{const value=P.value;if(!leaveForm()){P.value=index;return}el('deleteSummary').hidden=true;if(value===''){index=-1;return}
+ index=Number(value)
+ if(action==='delete'){deleteView(index);return}
+ snapshot=structuredClone(lists[mode][index]);isNew=false;draw()
+}
+for(const id of ['query','gameFilter','countryFilter','cityFilter'])el(id).addEventListener(id==='query'?'input':'change',()=>{el('deleteSummary').hidden=true;opts()})
+el('add').onclick=createNew
+el('finishForm').onclick=()=>{if(!leaveForm())return;if(action==='add')home();else{fillFilters();opts()}}
+el('cancelForm').onclick=()=>{
+ if(!confirm(isNew?'Отменить создание этой записи?':'Отменить правки текущей записи?'))return
+ if(isNew)lists[mode].splice(index,1);else if(snapshot)lists[mode][index]=snapshot
+ closeForm();reconcile();if(action==='add')home();else{fillFilters();opts()}
+}
+function save(){
+ if(!dirty||!leaveForm())return
+ if(deleted.length&&!confirm('Скачать data.js с удалёнными локациями ('+deleted.length+')? После скачивания отмена в этой сессии будет недоступна.'))return
  syncMeta()
- let body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\nconst catalogMeta = '+JSON.stringify(catalogMeta,null,2)+';\n'
- let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);dirty=false;N.textContent='Замени data.js скачанным файлом.';opts()}
+ for(const ids of [places.map(p=>p.id),rounds.map(q=>q[4])])if(ids.some(id=>!/^[-a-z0-9_]+$/.test(id))||new Set(ids).size!==ids.length){alert('Проверь ID записей.');return}
+ for(const p of places){const err=zoneError(p);if(err||!p.title||!p.game||!p.city||!p.country||!p.realName||!p.pic||!Number.isFinite(p.lat)||!Number.isFinite(p.lng)||!/^https:\/\//.test(p.url)){alert('Проверь локацию «'+p.title+'»: '+(err||'не заполнены обязательные поля'));return}}
+ const body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\nconst catalogMeta = '+JSON.stringify(catalogMeta,null,2)+';\n'
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
+ baseline=JSON.stringify(lists);deleted.length=0;reconcile();undoView();home();N.textContent='Файл скачан. Замени data.js и запусти сборку.'
+}
+el('saveData').onclick=save
+F.onsubmit=e=>{e.preventDefault();save()}
 window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
-draw()
 </script></html>

@@ -18,7 +18,7 @@ const geo=Function(txt('world.js')+';return [land,lakes,rivers,labels]')();check
 check(base.startsWith('https://')&&base.endsWith('/'),'siteUrl')
 const urls=[...txt('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1])
 check(urls.length===expected.length&&new Set(urls).size===expected.length,'Количество адресов sitemap')
-check(pageIds.length===ids.length&&ids.every(id=>pageIds.includes(id))&&keys.every(k=>collectionIds.includes(k)),'Пересобери pages.js')
+check(pageIds.length===ids.length&&ids.every(id=>pageIds.includes(id))&&collectionIds.length===keys.length&&keys.every(k=>collectionIds.includes(k)),'Пересобери pages.js')
 for(const a of [ids,keys,rounds.map(r=>r[4])])check(new Set(a).size===a.length&&a.every(k=>/^[a-z0-9_-]+$/.test(k)),'Проверь идентификаторы')
 for(const p of places){
  check(Number.isFinite(p.lat)&&Math.abs(p.lat)<=85&&Number.isFinite(p.lng)&&Math.abs(p.lng)<=180,p.id+' · координаты')
@@ -32,6 +32,7 @@ for(const g of groups){
 }
 for(const r of rounds)check(imageOk(r[2]),r[0])
 for(const f of ls('.').filter(n=>n.endsWith('.html'))){
+ if(/^(place|city|game)-[a-z0-9_-]+\.html$/.test(f)&&/<body class="reader" data-(?:place|kind)="/.test(txt(f)))check(expected.includes(f),f+' · устаревшая сгенерированная страница')
  for(const m of txt(f).matchAll(/(?:src|href)=["']?([a-z0-9_./-]+\.(?:js|css|html|jpg|webp))(?=["'?# >])/gi))check(exists(m[1]),f+' → '+m[1])
 }
 for(const f of expected){
