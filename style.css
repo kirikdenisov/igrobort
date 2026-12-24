@@ -80,7 +80,7 @@ main,#games{height:calc(100dvh - 74px);position:relative;overflow:hidden}#map{po
 #photos .compare{margin-inline:auto;max-width:100%;border:0;outline:1px solid var(--line)}
 #photos .compare:focus-visible{outline:2px solid #b9a2ff}
 #photos .compare .handle{box-shadow:0 1px 5px #0005}
-#cmp img[src="metro-ostankino.jpg"],.frame img[src="dist/metro-ostankino.jpg"]{filter:brightness(1.7)}
+#cmp img[src$="/metro-ostankino.webp"],.frame img[src$="/metro-ostankino.webp"]{filter:brightness(1.7)}
 @media(max-width:700px){#photos{--compare-height:42dvh}}
 
 /* 0.4 • place pages */
@@ -168,3 +168,5 @@ main,#games{height:calc(100dvh - 74px);position:relative;overflow:hidden}#map{po
 }
 @media(max-width:360px){header nav{left:42%;gap:4px}.reader nav a{font-size:12px}.rightNav{gap:6px}#reader .photoModes button{font-size:12px}}
 
+
+#morePlaces{margin:12px auto;display:block;padding:12px 20px}

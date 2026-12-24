@@ -2,11 +2,11 @@
 function catalogGroups(rows,meta){
  const result={game:[],city:[]}
  for(const kind of ['game','city']){
-  const groups=new Map()
+  const groups=new Map(), metadata=new Map(meta[kind].map(t=>[t.key,t]))
   for(const p of rows){
    const key=kind==='game'?p.game:p.city+'|'+p.country
    if(!groups.has(key)){
-    const info=meta[kind].find(t=>t.key===key)||{}
+    const info=metadata.get(key)||{}
     groups.set(key,{kind,key,name:p[kind],id:info.id||'auto-'+kind+'-'+p.id,info,rows:[]})
    }
    groups.get(key).rows.push(p)
@@ -28,5 +28,6 @@ function catalogGroups(rows,meta){
 function catalogHref(g){
  return typeof collectionIds!=='undefined'&&collectionIds.includes(g.kind+'-'+g.id)?g.kind+'-'+g.id+'.html':g.kind+'.html?id='+encodeURIComponent(g.id)
 }
-function groupFor(t,kind){return collections[kind].find(g=>g.rows.includes(t))}
+function groupFor(t,kind){return groupIndex[kind].get(t.id)}
 const collections=catalogGroups(places,catalogMeta)
+const groupIndex=Object.fromEntries(Object.entries(collections).map(([k,gs])=>[k,new Map(gs.flatMap(g=>g.rows.map(p=>[p.id,g])))]))

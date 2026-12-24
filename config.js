@@ -1,5 +1,5 @@
 const CONFIG = {
- version: '0.4.1',
+ version: '0.4.2',
  siteUrl: 'https://kirikdenisov.github.io/igrobort/',
  analytics: {
   enabled: false,

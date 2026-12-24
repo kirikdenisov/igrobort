@@ -17,16 +17,19 @@
   <select id="category" aria-label="${city?'Страна':'Жанр'}"><option value="">${city?'Все страны':'Все жанры'}</option>${options.map(v=>`<option>${esc(v)}</option>`).join('')}</select>
   <select id="order" aria-label="Сортировка"><option value="popular">Больше локаций</option><option value="name">По алфавиту</option>${city?'':'<option value="year">По году выпуска</option>'}</select>
   <button id="mods" aria-pressed="false">С модами</button></div><div id="cards" class="tileGrid"></div>`
+  const searchIndex=new Map(all.map(g=>[g,[g.name,g.subtitle,g.info.developer,g.text,...g.rows.flatMap(t=>[t.city,t.country,t.game,t.title,routeText(t),t.realName,t.originalName,t.shortGame,t.aliases,t.desc])].join(' ').toLowerCase()]))
+  let limit=48
   function render(){
    const term=$('#query').value.toLowerCase().trim(),sort=$('#order').value
-   const rows=all.filter(g=>(!$('#category').value||$('#category').value===g.subtitle)&&($('#mods').ariaPressed!=='true'||g.mods.length)&&[g.name,g.subtitle,g.info.developer,g.text,...g.rows.flatMap(t=>[t.city,t.country,t.game,t.title,routeText(t),t.realName,t.originalName,t.shortGame,t.aliases,t.desc])].join(' ').toLowerCase().includes(term))
+   const rows=all.filter(g=>(!$('#category').value||$('#category').value===g.subtitle)&&($('#mods').ariaPressed!=='true'||g.mods.length)&&searchIndex.get(g).includes(term))
    rows.sort((a,b)=>(sort==='popular'?b.rows.length-a.rows.length:sort==='year'?(+b.info.year||0)-(+a.info.year||0):0)||a.name.localeCompare(b.name,'ru'))
    $('#amount').textContent=rows.length
    missing(term,rows.length)
-   $('#cards').innerHTML=rows.map(g=>`<a class="placeTile" href="${catalogHref(g)}"><div><img loading="lazy" src="${esc(g.cover)}.jpg" alt=""><b>${esc(region(g)+g.subtitle)}</b></div><section><small>${esc(city?g.rows.map(t=>t.game).filter((v,i,a)=>a.indexOf(v)===i).join(' · '):[g.info.developer,g.info.year].filter(Boolean).join(' · '))}</small><h3>${esc(g.name)}</h3><span>${stats(g)}</span></section></a>`).join('')||'<div>Совпадений нет. <button id="clearCat">Сбросить фильтры</button></div>'
+   $('#cards').innerHTML=rows.slice(0,limit).map(g=>`<a class="placeTile" href="${catalogHref(g)}"><div><img loading="lazy" decoding="async" src="${mediaSrc(g.cover,true)}" alt=""><b>${esc(region(g)+g.subtitle)}</b></div><section><small>${esc(city?g.rows.map(t=>t.game).filter((v,i,a)=>a.indexOf(v)===i).join(' · '):[g.info.developer,g.info.year].filter(Boolean).join(' · '))}</small><h3>${esc(g.name)}</h3><span>${stats(g)}</span></section></a>`).join('')||'<div>Совпадений нет. <button id="clearCat">Сбросить фильтры</button></div>'
+   if(rows.length>limit){const more=document.createElement('button');more.textContent='Показать ещё';more.onclick=()=>{limit+=48;render()};$('#cards').append(more)}
    if($('#clearCat'))$('#clearCat').onclick=directory
   }
-  $('#query').oninput=$('#order').onchange=render
+  $('#query').oninput=$('#order').onchange=()=>{limit=48;render()}
   $('#category').onchange=e=>{if(!city)track('genre_filter',{genre:e.target.value||'all'});render()}
   $('#mods').onclick=e=>{e.currentTarget.ariaPressed=String(e.currentTarget.ariaPressed!=='true');render()}
   render()
@@ -41,7 +44,7 @@
  const cross=[...new Set(rows.map(t=>groupFor(t,other)))]
  const credit=city?rows.find(t=>t.realPic===g.cover):null
  content.innerHTML=`<div class="trail"><a href="${index}">← ${label}</a><span>/</span>${esc(g.name)}</div>
- <div class="catHero"><img src="${esc(g.cover)}.jpg" alt=""><div>
+ <div class="catHero"><img src="${mediaSrc(g.cover)}" decoding="async" alt=""><div>
  <div class="tagline">${esc([region(g)+g.subtitle,info.developer,info.year?info.year+(g.id==='beamng'?' · ранний доступ':''):''].filter(Boolean).join('  ·  '))}</div>
  <h1>${esc(g.name)}</h1><p>${esc(g.text)}</p>
  <strong>${stats(g)}</strong>

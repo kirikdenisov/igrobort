@@ -46,3 +46,6 @@ header nav a:hover,.reader header nav a[aria-current]{color:white;border-color:v
  #mini{height:255px}
 }
 @media(max-width:400px){.progressGroup{font-size:12px;gap:9px;padding:10px}.catHero>div{padding-inline:15px}}
+
+/* Allow off-screen catalog cards to skip layout and painting. */
+.tileGrid .placeTile{content-visibility:auto;contain-intrinsic-size:auto 270px}

@@ -15,7 +15,7 @@ function tiles(rows,from){
  return '<div class="tileGrid">'+rows.map(t=>{
   const km=from?distance(from,t):0
   const badge=from?(km<1?Math.round(km*1000)+' м':km.toLocaleString('ru',{maximumFractionDigits:1})+' км'):t.type
-  return `<a class="placeTile" href="${pageLink(t.id)}"><div><img loading="lazy" src="${esc(t.pic)}.jpg" alt=""><b>${esc(badge)}</b></div><section><small>${esc(t.city)} · ${esc(t.game)}</small><h3>${esc(t.title)}</h3>${from?'':'<span>'+Object.entries(marks).filter(([k])=>journal[t.id]?.[k]).map(([,v])=>v).concat(journal[t.id]?.rating?[journal[t.id].rating+' / 5']:[]).join(' · ')+'</span>'}</section></a>`
+  return `<a class="placeTile" href="${pageLink(t.id)}"><div><img loading="lazy" decoding="async" src="${mediaSrc(t.pic,true)}" alt=""><b>${esc(badge)}</b></div><section><small>${esc(t.city)} · ${esc(t.game)}</small><h3>${esc(t.title)}</h3>${from?'':'<span>'+Object.entries(marks).filter(([k])=>journal[t.id]?.[k]).map(([,v])=>v).concat(journal[t.id]?.rating?[journal[t.id].rating+' / 5']:[]).join(' · ')+'</span>'}</section></a>`
  }).join('')+'</div>'
 }
 function related(){

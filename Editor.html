@@ -11,7 +11,7 @@
 .drawPin,.drawDot{background:#6943eb;border:2px solid white;box-shadow:0 1px 5px #17234577;border-radius:50%}
 .drawPin{border-radius:50% 50% 0 50%;rotate:45deg}
 .drawDot{background:white;border:3px solid #5835e3}
-@font-face{font-family:M;src:url(font.ttf)}*{box-sizing:border-box}body{overflow-wrap:anywhere;max-width:820px;margin:auto;padding:20px;background:#f2f4fa;color:#191b2b;font:16px M,Arial}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #d6dae8;border-radius:10px;background:white;max-width:100%}button{background:#6344df;color:white;font-weight:700;cursor:pointer}form{background:white;border-radius:16px;padding:24px;margin-top:16px}label{display:block;font-weight:700;margin:12px 0}input,textarea{display:block;width:100%;margin-top:5px;font-weight:450}#pick{width:100%;margin-top:12px}summary{cursor:pointer;font-weight:bold}footer{position:sticky;bottom:0;background:#f2f4fa;padding:14px 0}#note{color:#3354b3}p{line-height:1.55}small{color:#575a70}a{color:#583dc5}img{max-width:150px;display:block;margin:10px 0;border-radius:7px}.tuner{background:#edf0fa;padding:14px;border-radius:12px;margin-top:12px}.tuner .sides{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sides>div{min-width:0}.tuner input{padding:0;accent-color:#6742de}.tuner label{font-size:13px}.tuner p{font-size:13px}.frame{position:relative;overflow:hidden;border-radius:12px;margin:10px auto;width:100%;max-width:350px;background:#1a2030}.topPhoto{position:absolute;inset:0;clip-path:inset(0 0 0 50%);overflow:hidden}.frame i{position:absolute;left:50%;top:0;bottom:0;width:2px;background:white}.tuner select{margin-left:6px}.frame img[src="metro-ostankino.jpg"]{filter:brightness(1.7)}
+@font-face{font-family:M;src:url(font.ttf)}*{box-sizing:border-box}body{overflow-wrap:anywhere;max-width:820px;margin:auto;padding:20px;background:#f2f4fa;color:#191b2b;font:16px M,Arial}button,select,input,textarea{font:inherit;padding:10px;border:1px solid #d6dae8;border-radius:10px;background:white;max-width:100%}button{background:#6344df;color:white;font-weight:700;cursor:pointer}form{background:white;border-radius:16px;padding:24px;margin-top:16px}label{display:block;font-weight:700;margin:12px 0}input,textarea{display:block;width:100%;margin-top:5px;font-weight:450}#pick{width:100%;margin-top:12px}summary{cursor:pointer;font-weight:bold}footer{position:sticky;bottom:0;background:#f2f4fa;padding:14px 0}#note{color:#3354b3}p{line-height:1.55}small{color:#575a70}a{color:#583dc5}img{max-width:150px;display:block;margin:10px 0;border-radius:7px}.tuner{background:#edf0fa;padding:14px;border-radius:12px;margin-top:12px}.tuner .sides{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sides>div{min-width:0}.tuner input{padding:0;accent-color:#6742de}.tuner label{font-size:13px}.tuner p{font-size:13px}.frame{position:relative;overflow:hidden;border-radius:12px;margin:10px auto;width:100%;max-width:350px;background:#1a2030}.topPhoto{position:absolute;inset:0;clip-path:inset(0 0 0 50%);overflow:hidden}.frame i{position:absolute;left:50%;top:0;bottom:0;width:2px;background:white}.tuner select{margin-left:6px}.frame img[src$="/metro-ostankino.webp"]{filter:brightness(1.7)}
 #editStops>div{display:flex;align-items:center;gap:4px}
 #editStops input{min-width:0;flex:1}
 #editStops button{min-width:30px;padding:7px}
@@ -28,7 +28,7 @@
 <select id=kind><option>Локации</option><option>Викторины</option><option>Игры</option><option>Города</option></select> <button id=add>Добавить</button>
 <select id=pick></select><form id=f></form>
 <footer><button form=f>Скачать data.js</button> <span id=note></span></footer>
-<script src="leaflet.js"></script><script src="geo.js?v=0.4.1-r"></script><script src="draw.js?v=0.4.1-r"></script><script src="align.js"></script><script src="data.js?v=0.4.1-r"></script><script src="catalog-core.js?v=0.4.1-r"></script><script>
+<script src="media.js?v=0.4.2"></script><script src="editor-media.js?v=0.4.2"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2"></script><script src="draw.js?v=0.4.2"></script><script src="align.js"></script><script src="data.js?v=0.4.2"></script><script src="catalog-core.js?v=0.4.2"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -65,6 +65,7 @@ function field(name,obj,key,props={}){
  if(props.pic)x.pattern='[a-zA-Z0-9_\\-]+'
  if(props.pics)x.pattern='[a-zA-Z0-9_\\-]+(?: *, *[a-zA-Z0-9_\\-]+)*'
  x.oninput=()=>{obj[key]=props.num?x.valueAsNumber:x.value;mark()}
+ if(props.pic||props.pics)photoUpload(x,props.pics)
  return x
 }
 function mark(){dirty=true;N.textContent='Есть изменения'}
@@ -79,7 +80,7 @@ function tune(a,pic,real,mode){
  function refresh(){
   wrap.hidden=mode.value==='Отдельно'||!real.value||!pic.value
   if(wrap.hidden)return
-  g.src=''+pic.value+'.jpg';r.src=''+real.value+'.jpg'
+  g.src=editorPhoto(pic.value);r.src=editorPhoto(real.value)
   fitPair(frame,g,r,data)
  }
  function commit(){
@@ -119,9 +120,9 @@ function draw(){
  el('add').style.display=mode>=2?'none':''
  if(mode>=2){
   F.append('Новые разделы создаются из локаций. ID страницы — '+a.id+'.')
-  const cover=field('Обложка JPG без расширения',a,'cover',{pic:true})
+  const cover=field('Обложка без расширения',a,'cover',{pic:true})
   const im=new Image();im.alt='Обложка из первой локации или файл не найден';F.append(im)
-  cover.onchange=()=>{if(cover.value)im.src=cover.value+'.jpg';else im.removeAttribute('src')};cover.onchange()
+  cover.onchange=()=>{if(cover.value)im.src=editorPhoto(cover.value);else im.removeAttribute('src')};cover.onchange()
   field('Описание',a,'text',{tag:'textarea'})
   if(mode===2){
    field('Разработчик',a,'developer')
@@ -154,13 +155,13 @@ function draw(){
  field('Ссылка на страницу игры или мода (https)',a,'url',{...req,link:true})
  field('Подпись и источник картинки',a,'credit')
  }else{field('Название',a,0,req);field('Описание',a,1,req)}
- const pic=field('Главное фото без .jpg',a,mode?2:'pic',{...req,pic:true})
- const hint=document.createElement('small');hint.textContent='Положи JPG рядом с index.html и введи имя без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
+ const pic=field('Главное фото без расширения',a,mode?2:'pic',{...req,pic:true})
+ const hint=document.createElement('small');hint.textContent='Выбери фото и скачай сжатый WebP в assets/media/full/; или введи имя существующего файла без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
  let im=document.createElement('img');im.alt='Файл пока не найден';F.append(im)
- pic.onchange=()=>{im.src=''+pic.value+'.jpg'};pic.onchange()
+ pic.onchange=()=>{im.src=editorPhoto(pic.value)};pic.onchange()
  if(!mode){
-  field('Дополнительные фото для галереи (через запятую, без .jpg)',a,'gallery',{pics:true})
-  const real=field('Реальная фотография без .jpg',a,'realPic',{pic:true})
+  field('Дополнительные фото для галереи (через запятую, без расширения)',a,'gallery',{pics:true})
+  const real=field('Реальная фотография без расширения',a,'realPic',{pic:true})
   const modeSelect=field('Режим просмотра',a,'photoMode',{tag:'select',choices:['Отдельно','Шторка']})
   tune(a,pic,real,modeSelect)
   field('Что показано на фото',a,'realCaption')

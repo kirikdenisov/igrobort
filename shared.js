@@ -85,9 +85,9 @@ function photoPanel(p,pictures){
   a.href=url;a.textContent=name;a.target='_blank';a.rel='noopener noreferrer'
   target.append(' · ',a)
  }
- const photo=(id,alt)=>{
+ const photo=(id,alt,small=false)=>{
   const img=new Image()
-  img.src=id+'.jpg';img.alt=alt;img.draggable=false
+  img.src=mediaSrc(id,small);img.alt=alt;img.draggable=false;img.decoding='async';if(small)img.loading='lazy'
   return img
  }
  const available=p.realPic?['Игра','Реальность']:['Игра']
@@ -101,9 +101,9 @@ function photoPanel(p,pictures){
   thumbs.hidden=mode===1||pictures.length<2
   Array.from(modes.children).forEach((el,i)=>el.setAttribute('aria-pressed',mode===i))
   Array.from(thumbs.children).forEach((el,i)=>el.classList.toggle('on',active===i))
-  const game=photo(pictures[active],p.game+' • '+p.title)
-  game.id='mainPic'
-  const real=p.realPic?photo(p.realPic,p.realCaption||p.title):null
+  const game=mode!==1?photo(pictures[active],p.game+' • '+p.title):null
+  if(game)game.id='mainPic'
+  const real=mode!==0&&p.realPic?photo(p.realPic,p.realCaption||p.title):null
   if(mode===2){
    stage.innerHTML='<div class="compare-head"><span>В игре</span><span>В реальности</span></div><div class="compare" id="cmp" role="slider" tabindex="0" aria-label="Сравнить игру и реальность" aria-valuenow="50"><div class="real-layer"></div><div class="divider"></div><div class="handle">↔</div></div>'
    const cmp=stage.querySelector('#cmp')
@@ -139,7 +139,7 @@ function photoPanel(p,pictures){
   btn.onclick=()=>render(i);modes.append(btn)
  })
  pictures.forEach((name,i)=>{
-  const btn=document.createElement('button');btn.append(photo(name,'Кадр '+(i+1)))
+  const btn=document.createElement('button');btn.append(photo(name,'Кадр '+(i+1),true))
   btn.onclick=()=>{active=i;render(0)};thumbs.append(btn)
  })
  if(p.realPic)box.append(modes)
