@@ -43,9 +43,22 @@
 #undoBox{background:#fff5e3;border:1px solid #e8cf99;border-radius:12px;padding:12px;margin:12px 0}
 #undoBox button{margin:4px 0}
 @media(max-width:540px){.editor-menu,.editor-filters{grid-template-columns:1fr}.editor-menu button{min-height:85px}}
+#githubBox{background:white;border:1px solid #d6dae8;border-radius:14px;padding:14px;margin:12px 0}
+#githubBox input{font-family:monospace}#githubBox p{margin:8px 0}
+#githubStatus{display:block;color:#3354b3;margin-top:8px;white-space:pre-wrap}
+button:disabled{opacity:.55;cursor:not-allowed}
 </style>
 <h1>Игроборт · Редактор</h1>
-<p>Изменения вступят в силу после скачивания и замены <b>data.js</b>. <a href="index.html" target="_blank" rel="noopener">Открыть сайт</a>.</p>
+<p>Временный режим владельца: сохраняй карточки и новые фотографии прямо в GitHub. <a href="index.html" target="_blank" rel="noopener">Открыть сайт</a>.</p>
+<section id="githubBox">
+ <strong>Сохранение на GitHub</strong>
+ <p><small>Репозиторий kirikdenisov/igrobort. Токен хранится только до закрытия страницы и отправляется только API GitHub. Не вводи его на чужом или недоверенном компьютере.</small></p>
+ <div id="githubLogin"><label>Fine-grained токен <input id="githubToken" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false" autocapitalize="off"></label>
+ <button type="button" id="githubConnect">Подключить GitHub</button>
+ <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Создать токен</a></div>
+ <button type="button" id="githubDisconnect" class="editor-secondary" hidden>Отключить GitHub</button>
+ <span id="githubStatus" role="status" aria-live="polite">Не подключён. Без токена изменить репозиторий нельзя.</span>
+</section>
 <section id="start">
 <h2>Выберите действие</h2>
 <div class="editor-menu">
@@ -68,8 +81,8 @@
 <form id="f" hidden></form>
 </section>
 <section id="undoBox" hidden aria-live="polite"></section>
-<footer><button type="button" id="saveData" disabled>Скачать data.js</button><span id="note" role="status">Нет несохранённых изменений</span></footer>
-<script src="editor-state.js?v=0.4.2.3"></script><script src="media.js?v=0.4.2.3"></script><script src="editor-media.js?v=0.4.2.3"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2.3"></script><script src="draw.js?v=0.4.2.3"></script><script src="align.js"></script><script src="data.js?v=0.4.2.3"></script><script src="catalog-core.js?v=0.4.2.3"></script><script src="review-data.js?v=0.4.2.3"></script><script>
+<footer><button type="button" id="publishData" disabled>Сохранить на GitHub</button> <button type="button" id="saveData" class="editor-secondary" disabled>Скачать data.js (резервная копия)</button><span id="note" role="status">Нет несохранённых изменений</span> <a id="latestCommit" hidden target="_blank" rel="noopener noreferrer">Коммит</a> <a id="actionsLink" href="https://github.com/kirikdenisov/igrobort/actions" hidden target="_blank" rel="noopener noreferrer">Статус сборки</a></footer>
+<script src="editor-state.js?v=0.4.2.3"></script><script src="media.js?v=0.4.2.3"></script><script src="editor-media.js?v=0.4.2.3-online-1"></script><script src="editor-github.js?v=0.4.2.3-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2.3"></script><script src="draw.js?v=0.4.2.3"></script><script src="align.js"></script><script src="data.js?v=0.4.2.3"></script><script src="catalog-core.js?v=0.4.2.3"></script><script src="review-data.js?v=0.4.2.3"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -84,10 +97,14 @@ function syncMeta(){
 }
 let mode=0,index=-1,dirty=false,action='',snapshot=null,isNew=false
 const deleted=[]
-let baseline=JSON.stringify(lists)
+let baseline=JSON.stringify(lists),githubBusy=false
 function updateDirty(value){
- dirty=value;el('saveData').disabled=!dirty
+ dirty=value;refreshSaveButtons()
  N.textContent=dirty?'Есть несохранённые изменения':'Нет несохранённых изменений'
+}
+function refreshSaveButtons(){
+ el('saveData').disabled=!dirty||githubBusy||editorPhotoBusy>0
+ el('publishData').disabled=!dirty||githubBusy||editorPhotoBusy>0||!editorGitHub.connected()
 }
 function mark(){updateDirty(true)}
 function reconcile(){updateDirty(JSON.stringify(lists)!==baseline)}
@@ -116,6 +133,7 @@ function undoView(){
  box.append(line,b)
 }
 function leaveForm(){
+ if(editorPhotoBusy>0){alert("Дождись завершения обработки фотографий.");return false}
  if(F.hidden)return true
  if(!valid())return false
  closeForm();reconcile();return true
@@ -146,7 +164,7 @@ function deleteView(i){
  index=i;const p=places[i],box=el('deleteSummary');box.replaceChildren();box.hidden=false
  const title=document.createElement('h3');title.textContent=p.game+' · '+p.title;box.append(title)
  const where=document.createElement('p');where.textContent=p.city+', '+p.country+' · '+p.id;box.append(where)
- const message=document.createElement('p');message.textContent='После замены data.js и сборки пин, его страница и адрес в sitemap исчезнут. Все изображения останутся на диске.';box.append(message)
+ const message=document.createElement('p');message.textContent='После сохранения data.js и успешной сборки пин, его страница и адрес в sitemap исчезнут. Все изображения останутся на диске.';box.append(message)
  const refs=editorMediaReferences(places,rounds,catalogMeta,p.id),ids=editorImageIds(p)
  if(ids.length){
   const ul=document.createElement('ul')
@@ -155,7 +173,7 @@ function deleteView(i){
  }
  const b=document.createElement('button');b.type='button';b.className='editor-danger';b.textContent='Удалить этот пин';b.disabled=places.length<=1
  if(b.disabled){const info=document.createElement('p');info.textContent='Последнюю локацию удалить нельзя.';box.append(info)}
- b.onclick=()=>{if(!confirm('Удалить «'+p.title+'» ('+p.game+')? До скачивания data.js удаление можно отменить.'))return
+ b.onclick=()=>{if(!confirm('Удалить «'+p.title+'» ('+p.game+')? До публикации удаление можно отменить.'))return
   try{deleted.push(editorRemovePlace(places,p.id));index=-1;box.hidden=true;fillFilters();opts();undoView();mark()}catch(e){alert(e.message)}
  }
  box.append(b)
@@ -280,7 +298,7 @@ function draw(){
  field('Подпись и источник картинки',a,'credit')
  }else{field('Название',a,0,req);field('Описание',a,1,req)}
  const pic=field('Главное фото без расширения',a,mode?2:'pic',{...req,pic:true})
- const hint=document.createElement('small');hint.textContent='Выбери фото и скачай сжатый WebP в assets/media/full/; или введи имя существующего файла без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
+ const hint=document.createElement('small');hint.textContent='Выбери фото: при сохранении на GitHub оно загрузится автоматически. Или введи имя существующего файла без расширения. Допустимы латинские буквы, цифры, дефис и подчёркивание.';F.append(hint)
  let im=document.createElement('img');im.alt='Файл пока не найден';F.append(im)
  pic.onchange=()=>{im.src=editorPhoto(pic.value)};pic.onchange()
  if(!mode){
@@ -331,19 +349,68 @@ el('cancelForm').onclick=()=>{
  if(isNew)lists[mode].splice(index,1);else if(snapshot)lists[mode][index]=snapshot
  closeForm();reconcile();if(action==='add')home();else{fillFilters();opts()}
 }
-function save(){
- if(!dirty||!leaveForm())return
- if(deleted.length&&!confirm('Скачать data.js с удалёнными локациями ('+deleted.length+')? После скачивания отмена в этой сессии будет недоступна.'))return
+function prepareSave(){
+ if(!dirty||githubBusy||editorPhotoBusy>0||!leaveForm())return null
  syncMeta()
- for(const ids of [places.map(p=>p.id),rounds.map(q=>q[4])])if(ids.some(id=>!/^[-a-z0-9_]+$/.test(id))||new Set(ids).size!==ids.length){alert('Проверь ID записей.');return}
- for(const p of places){const err=zoneError(p);if(err||!editorialReady(p)||!p.title||!p.game||!p.city||!p.country||!p.realName||!p.pic||(!p.draft&&(p.pic==='pending-photo'||(p.originalShape&&!p.realPic)))||!Number.isFinite(p.lat)||!Number.isFinite(p.lng)||!/^https:\/\//.test(p.url)){alert('Проверь локацию «'+p.title+'»: '+(err||'не заполнены обязательные поля'));return}}
- const body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\nconst catalogMeta = '+JSON.stringify(catalogMeta,null,2)+';\n'
+ for(const ids of [places.map(p=>p.id),rounds.map(q=>q[4])])if(ids.some(id=>!/^[-a-z0-9_]+$/.test(id))||new Set(ids).size!==ids.length){alert('Проверь ID записей.');return null}
+ for(const p of places){const err=zoneError(p);if(err||!editorialReady(p)||!p.title||!p.game||!p.city||!p.country||!p.realName||!p.pic||(!p.draft&&(p.pic==='pending-photo'||(p.originalShape&&!p.realPic)))||!Number.isFinite(p.lat)||!Number.isFinite(p.lng)||!/^https:\/\//.test(p.url)){alert('Проверь локацию «'+p.title+'»: '+(err||'не заполнены обязательные поля'));return null}}
+ return 'const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\nconst catalogMeta = '+JSON.stringify(catalogMeta,null,2)+';\n'
+}
+function githubUI(){
+ const connected=editorGitHub.connected()
+ el('githubLogin').hidden=connected;el('githubDisconnect').hidden=!connected
+ el('githubConnect').disabled=githubBusy;el('githubDisconnect').disabled=githubBusy
+ el('githubToken').disabled=githubBusy
+ refreshSaveButtons()
+}
+function githubLock(value){
+ githubBusy=value
+ for(const x of [el('workspace'),el('start'),el('undoBox')])x.inert=value
+ githubUI()
+}
+el('githubConnect').onclick=async()=>{
+ if(githubBusy)return
+ const token=el('githubToken').value.trim();el('githubToken').value=''
+ if(!token){el('githubStatus').textContent='Введи токен GitHub.';return}
+ githubLock(true);el('githubStatus').textContent='Проверяю доступ и актуальность сайта…'
+ try{const c=await editorGitHub.connect(token,baseline);el('githubStatus').textContent='Подключён: '+c.login+' · ветка '+c.branch+'. Можно сохранять изменения.'}
+ catch(e){el('githubStatus').textContent=e.message}
+ finally{githubLock(false)}
+}
+el('githubDisconnect').onclick=()=>{
+ if(githubBusy)return
+ editorGitHub.disconnect();el('githubToken').value='';githubUI()
+ el('githubStatus').textContent='Токен удалён из памяти страницы. Несохранённые правки остались в редакторе.'
+}
+function save(){
+ const body=prepareSave();if(!body)return
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
- baseline=JSON.stringify(lists);deleted.length=0;reconcile();undoView();home();N.textContent='Файл скачан. Замени data.js и запусти сборку.'
+ N.textContent='Резервная копия data.js скачана. На GitHub ничего не отправлено. Новые фото можно скачать отдельно из карточки.'
+}
+async function publishData(){
+ if(!editorGitHub.connected())return
+ const body=prepareSave();if(!body)return
+ const ids=editorGitHub.imageIds(places,rounds,catalogMeta)
+ const count=[...ids].filter(id=>editorPhotos.has(id)).length
+ if(!confirm('Сохранить изменения в GitHub и запустить сборку сайта? Новых фото: '+count+(deleted.length?' · удалённых локаций: '+deleted.length:'')+'.'))return
+ githubLock(true)
+ el('latestCommit').hidden=true;el('actionsLink').hidden=true
+ const savedSnapshot=JSON.stringify(lists)
+ try{
+  const result=await editorGitHub.publish({base:baseline,body,photos:editorPhotos,ids,onProgress:message=>{N.textContent=message}})
+  baseline=savedSnapshot;deleted.length=0
+  for(const id of ids)if(editorPhotos.has(id)){editorPublishedPhotos.set(id,editorPhotos.get(id));editorPhotos.delete(id)}
+  reconcile();undoView();home()
+  el('latestCommit').href=result.url;el('latestCommit').hidden=false;el('actionsLink').hidden=false
+  N.textContent='Коммит '+result.sha.slice(0,7)+' сохранён в GitHub. Сайт обновится после успешной сборки; проверь GitHub Actions.'
+ }catch(e){N.textContent='Сохранение не подтверждено: '+e.message;el('githubStatus').textContent=editorGitHub.connected()?'Подключение активно. Правки остались в памяти.':'Подключись заново. Правки остались в памяти.'}
+ finally{githubLock(false)}
 }
 el('saveData').onclick=save
-F.onsubmit=e=>{e.preventDefault();save()}
-window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+el('publishData').onclick=publishData
+F.onsubmit=e=>{e.preventDefault();if(editorGitHub.connected())publishData();else save()}
+githubUI()
+window.onbeforeunload=e=>{if(dirty||githubBusy){e.preventDefault();e.returnValue=''}}
 const candidateId=new URLSearchParams(location.search).get('candidate')
 if(candidateId){
  const existing=places.findIndex(p=>p.id===candidateId)
