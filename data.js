@@ -55518,7 +55518,7 @@ const places = [
     "pic": "ig-c1374-metro-game",
     "gallery": "ig-c1374-metro-gallery-1,ig-c1374-metro-gallery-2",
     "realPic": "ref-real-dd27ddadadedad",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Тёплый Стан» воспроизведена на Калужско-Рижской линии. В игровом зале видны светлые прямоугольные колонны и тёмно-красные путевые стены.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%A2%D1%91%D0%BF%D0%BB%D1%8B%D0%B9_%D0%A1%D1%82%D0%B0%D0%BD_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -86539,5 +86539,11544 @@ const places = [
     "catalogEvidence": "https://multiplayer.it/articoli/78276-crysis-2-new-york-new-york.html"
   }
 ];
-const rounds = [["Игровая география","Узнай реальные города и места, которые попали в игры.","289650-2",[["Какой город стал прототипом Лос-Сантоса?","Лос-Анджелес","Майами","Нью-Йорк","Сан-Диего"],["Где находится район Шпандау из OMSI 2?","Берлин","Гамбург","Мюнхен","Вена"],["На какой станции живёт Артём в начале «Метро 2033»?","ВДНХ","Полис","Киевская","Рижская"],["В каком городе происходит действие Assassin’s Creed Unity?","Париж","Лондон","Рим","Флоренция"],["Какой остров вдохновил создателей Алтиса в Arma 3?","Лемнос","Крит","Кипр","Родос"]],"guess-city","choice"],["Игровая механика","От порталов до ручной коробки передач. Вспомни, как всё работает.","227300-1",[["Что делают оранжевый и синий порталы в Portal?","Соединяют две точки пространства","Замедляют время","Меняют массу предмета","Перезапускают уровень"],["Что блокирует дифференциал в грузовике при включении блокировки?","Разницу в скорости вращения связанных колёс","Работу двигателя","Поворот руля","Переключение передач"],["Что в Minecraft позволяет менять место возрождения в обычном мире?","Кровать","Сундук","Печь","Верстак"],["Какой знак в «Ведьмаке 3» создаёт защитный щит?","Квен","Игни","Аард","Аксий"],["Что в большинстве гонок называют апексом?","Точку у внутреннего края поворота","Стартовую решётку","Смену шин","Максимальные обороты двигателя"]],"game-mechanics","choice"],["Что вышло раньше?","Пять пар известных игр. Выбери ту, чей первый релиз состоялся раньше.","286690-1",[["Какая игра вышла раньше?","Half-Life 2","Portal","2004 и 2007 годы"],["Какая игра вышла раньше?","Euro Truck Simulator 2","OMSI 2","2012 и 2013 годы"],["Какая игра вышла раньше?","GTA V","The Witcher 3","2013 и 2015 годы"],["Какая игра вышла раньше?","Fallout New Vegas","The Elder Scrolls V Skyrim","2010 и 2011 годы"],["Какая игра вышла раньше?","Cyberpunk 2077","Elden Ring","2020 и 2022 годы"]],"what-came-first","pair"],["Города GTA","От Либерти-Сити до Леониды. Узнаешь реальные прототипы?","vice-city",[["Какой город вдохновил создателей Вайс-Сити?","Майами","Лос-Анджелес","Хьюстон","Сан-Диего"],["Как называется штат, в котором расположен Вайс-Сити в GTA VI?","Леонида","Сан-Андреас","Либерти","Олдерни"],["Как в GTA IV называется игровой аналог Манхэттена?","Алгонквин","Брокер","Дюкс","Бохан"],["Какой город послужил прообразом Лос-Сантоса?","Лос-Анджелес","Сан-Франциско","Лас-Вегас","Финикс"],["Как называется аналог Лас-Вегаса в GTA San Andreas?","Лас-Вентурас","Сан-Фиерро","Вайс-Сити","Лос-Сантос"]],"gta-cities","choice"]];
-const catalogMeta = {"game":[{"key":"OMSI 2","id":"omsi-2","developer":"MR-Software GbR","year":"2013","cover":"cover-252530","url":"https://store.steampowered.com/app/252530/","text":"За рулём рейсового автобуса от берлинского Шпандау до севера Москвы. Сравни улицы базовой игры и маршруты на пользовательской карте.","quiz":"guess-city"},{"key":"Assassin’s Creed Unity","id":"ac-unity","developer":"Ubisoft Montréal","year":"2014","cover":"cover-289650","url":"https://store.steampowered.com/app/289650/","text":"Собор на острове Сите можно исследовать в Париже времён Великой французской революции. Архитектуру адаптировали для паркура.","quiz":"guess-city"},{"key":"S.T.A.L.K.E.R. 2","id":"stalker-2","developer":"GSC Game World","year":"2024","cover":"cover-1643320","url":"https://store.steampowered.com/app/1643320/","text":"Город в Зоне отчуждения стал одной из локаций «Сердца Чернобыля». Точка обозначает центр реального города.","quiz":"guess-city"},{"key":"Assassin’s Creed Syndicate","id":"ac-syndicate","developer":"Ubisoft Québec","year":"2015","cover":"cover-368500","url":"https://store.steampowered.com/app/368500/","text":"Башня Елизаветы на берегу Темзы — одна из самых узнаваемых высотных точек викторианского Лондона.","quiz":"guess-city"},{"key":"Метро 2033 Redux","id":"metro-2033-redux","developer":"4A Games","year":"2014","cover":"cover-286690","url":"https://store.steampowered.com/app/286690/","text":"В финале «Метро 2033» Артём и Мельник поднимаются на Останкинскую телебашню. В игре её силуэт виден над заснеженной Москвой.","quiz":"guess-city"},{"key":"BeamNG.drive","id":"beamng","developer":"BeamNG","year":"2015","cover":"cover-284160","url":"https://store.steampowered.com/app/284160/","text":"Пользовательская карта Moscow Red Square для автомобильного симулятора. Перед установкой проверьте версию игры на странице мода.","quiz":"guess-city"},{"key":"Assassin’s Creed Brotherhood","id":"ac-brotherhood","developer":"Ubisoft Montréal","year":"2010","cover":"cover-48190","url":"https://store.steampowered.com/app/48190/","text":"Римский амфитеатр в истории Эцио Аудиторе. В игре можно забраться на верхние ярусы его развалин.","quiz":"guess-city"},{"key":"Assassin’s Creed Odyssey","id":"ac-odyssey","developer":"Ubisoft Québec","year":"2018","cover":"cover-812140","url":"https://store.steampowered.com/app/812140/","text":"Виртуальная реконструкция афинского Акрополя времён Пелопоннесской войны.","quiz":"guess-city"},{"key":"Assetto Corsa","id":"assetto-corsa","developer":"Kunos Simulazioni","year":"2014","cover":"cover-244210","url":"https://store.steampowered.com/app/244210/","text":"Городская кольцевая трасса Paris. Координаты ориентировочные. Для запуска автор страницы указывает Custom Shaders Patch.","quiz":"guess-city"},{"key":"Call of Duty WWII","id":"cod-wwii","developer":"Sledgehammer Games / Raven Software","year":"2017","cover":"cover-476600","url":"https://store.steampowered.com/app/476600/","text":"Высадка на Омаха-Бич открывает кампанию игры. Точка указывает участок побережья Нормандии.","quiz":"guess-city"},{"key":"Arma 3","id":"arma-3","developer":"Bohemia Interactive","year":"2013","cover":"cover-107410","url":"https://store.steampowered.com/app/107410/","text":"Рельеф греческого Лемноса лёг в основу острова Алтис. Названия и масштаб местности в игре изменены.","quiz":"guess-city"},{"key":"Euro Truck Simulator 2","id":"ets2","developer":"SCS Software","year":"2012","cover":"cover-227300","url":"https://store.steampowered.com/app/227300/","text":"Порт на побережье Северного моря. В симуляторе дорожная сеть и расстояния между городами сокращены.","quiz":"guess-city"},{"key":"Grand Theft Auto V","id":"gta5","developer":"Rockstar North","year":"2013","cover":"cover-271590","url":"https://store.steampowered.com/app/271590/","text":"Прототип Лос-Сантоса. Районы, улицы и названия переработаны для вымышленного города.","quiz":"gta-cities"},{"key":"Grand Theft Auto IV","id":"gta4","developer":"Rockstar North","year":"2008","cover":"cover-12210","url":"https://store.steampowered.com/app/12210/","text":"Манхэттен вдохновил создателей Алгонквина, центрального района Либерти-Сити.","quiz":"gta-cities"},{"key":"Fallout 4","id":"fallout-4","developer":"Bethesda Game Studios","year":"2015","cover":"cover-377160","url":"https://store.steampowered.com/app/377160/","text":"В постапокалиптическом Бостоне сохранились знакомые ориентиры, включая стадион Фенуэй-Парк.","quiz":"guess-city"},{"key":"Fallout New Vegas","id":"new-vegas","developer":"Obsidian Entertainment","year":"2010","cover":"22380","url":"https://store.steampowered.com/app/22490/","text":"Лас-Вегас и пустыня Мохаве стали основой мира Нью-Вегаса.","quiz":"guess-city"},{"key":"American Truck Simulator","id":"ats","developer":"SCS Software","year":"2016","cover":"cover-270880","url":"https://store.steampowered.com/app/270880/","text":"Калифорнийские дороги и мост Золотые Ворота на масштабированной карте США.","quiz":"guess-city"},{"key":"Grand Theft Auto VI","id":"gta6","developer":"Rockstar Games","year":"2026","cover":"cover-gta6","url":"https://www.rockstargames.com/VI","text":"Легендарная Леонида — вымышленный штат на юго-востоке США. Начни знакомство с ним в Вайс-Сити и сравни панораму города с Майами.","quiz":"gta-cities"},{"key":"Subtransit Drive","id":"subtransit-drive","developer":"WAGON SOFTWARE LLP","cover":"cover-720830","year":"2026","url":"https://store.steampowered.com/app/720830/Subtransit_Drive/","text":"Москва из кабины машиниста. Пройди восемь станций Калининской линии, сравни интерьер «Марксистской» и найди каждую остановку на карте.","quiz":"guess-city"}],"city":[{"key":"Москва|Россия","id":"moscow","cover":"real-beamng-red-square","text":"Пройди Калининскую линию в Subtransit Drive, посмотри на север Москвы из автобуса OMSI 2, найди телебашню в «Метро» и выезжай на Красную площадь в BeamNG.drive.","quiz":"guess-city"},{"key":"Париж|Франция","id":"paris","cover":"view-ac-unity-notre-dame","text":"От собора Парижской Богоматери в эпоху революции до улиц гоночного симулятора. Сравни, как меняется столица Франции в двух играх.","quiz":"guess-city"},{"key":"Припять|Украина","id":"pripyat","cover":"view-stalker-pripyat","text":"Припять расположена на севере Украины, рядом с Чернобыльской АЭС. Метка показывает город в целом, поэтому отдельный дом по ней найти нельзя.","quiz":"guess-city"},{"key":"Лондон|Великобритания","id":"london","cover":"real-ac-syndicate-big-ben","text":"Биг-Беном называют большой колокол внутри башни Елизаветы. Часы видны с четырёх сторон башни Вестминстерского дворца.","quiz":"guess-city"},{"key":"Берлин|Германия","id":"berlin","cover":"view-omsi2-spandau","text":"Шпандау расположен на западе Берлина. Здесь отмечена ратуша с высокой башней — заметный ориентир на пути к старому городу.","quiz":"guess-city"},{"key":"Рим|Италия","id":"rome","cover":"real-ac-brotherhood-colosseum","text":"В центре римского амфитеатра хорошо видны остатки подземных коридоров, прежде скрытых под настилом арены.","quiz":"guess-city"},{"key":"Афины|Греция","id":"athens","cover":"real-ac-odyssey-acropolis","text":"Акрополь возвышается над Афинами на скалистом холме. Прямоугольное здание с колоннами на вершине — Парфенон.","quiz":"guess-city"},{"key":"Нормандия|Франция","id":"normandy","cover":"real-cod-wwii-normandy","text":"Омаха — участок побережья Нормандии, где 6 июня 1944 года высаживались американские войска. На фотографии запечатлён день высадки.","quiz":"guess-city"},{"key":"Лемнос|Греция","id":"lemnos","cover":"real-arma3-lemnos","text":"Мирина расположена на западном берегу греческого острова Лемнос. Город спускается по склонам к бухтам Эгейского моря.","quiz":"guess-city"},{"key":"Роттердам|Нидерланды","id":"rotterdam","cover":"real-ets2-rotterdam","text":"Роттердамский порт тянется от города к Северному морю. Метка обозначает портовый район, а отдельные терминалы могут находиться далеко друг от друга.","quiz":"guess-city"},{"key":"Лос-Анджелес|США","id":"los-angeles","cover":"real-gta5-los-angeles","text":"Центр Лос-Анджелеса выделяется группой высотных зданий. За ними в ясную погоду видны горные хребты, окружающие город.","quiz":"gta-cities"},{"key":"Нью-Йорк|США","id":"new-york","cover":"real-gta4-manhattan","text":"Манхэттен вытянут между Гудзоном и Ист-Ривер. На фотографии виден Эмпайр-стейт-билдинг со стороны Рокфеллер-центра.","quiz":"gta-cities"},{"key":"Бостон|США","id":"boston","cover":"real-fallout4-boston","text":"Бостон расположен на побережье Массачусетса. Если смотреть со стороны гавани, за невысокими зданиями набережной видны офисные башни.","quiz":"guess-city"},{"key":"Лас-Вегас|США","id":"las-vegas","cover":"view-new-vegas-las-vegas","text":"Стрип — участок бульвара Лас-Вегас с отелями и казино. На снимке отель New York-New York воспроизводит силуэт другого американского города.","quiz":"guess-city"},{"key":"Сан-Франциско|США","id":"san-francisco","cover":"real-ats-san-francisco","text":"Мост назван в честь пролива Золотые Ворота у входа в залив Сан-Франциско. Движение автомобилей по мосту открыли 29 мая 1937 года.","quiz":"guess-city"},{"key":"Майами|США","id":"miami","cover":"real-miami","text":"В заливе Бискейн сходятся два мира. Посмотри на высотки Майами из порта и сравни их с панорамой Вайс-Сити из GTA VI.","quiz":"gta-cities"}]};
+const rounds = [
+  [
+    "Игровая география",
+    "Узнай реальные города и места, которые попали в игры.",
+    "289650-2",
+    [
+      [
+        "Какой город стал прототипом Лос-Сантоса?",
+        "Лос-Анджелес",
+        "Майами",
+        "Нью-Йорк",
+        "Сан-Диего"
+      ],
+      [
+        "Где находится район Шпандау из OMSI 2?",
+        "Берлин",
+        "Гамбург",
+        "Мюнхен",
+        "Вена"
+      ],
+      [
+        "На какой станции живёт Артём в начале «Метро 2033»?",
+        "ВДНХ",
+        "Полис",
+        "Киевская",
+        "Рижская"
+      ],
+      [
+        "В каком городе происходит действие Assassin’s Creed Unity?",
+        "Париж",
+        "Лондон",
+        "Рим",
+        "Флоренция"
+      ],
+      [
+        "Какой остров вдохновил создателей Алтиса в Arma 3?",
+        "Лемнос",
+        "Крит",
+        "Кипр",
+        "Родос"
+      ]
+    ],
+    "guess-city",
+    "choice"
+  ],
+  [
+    "Игровая механика",
+    "От порталов до ручной коробки передач. Вспомни, как всё работает.",
+    "227300-1",
+    [
+      [
+        "Что делают оранжевый и синий порталы в Portal?",
+        "Соединяют две точки пространства",
+        "Замедляют время",
+        "Меняют массу предмета",
+        "Перезапускают уровень"
+      ],
+      [
+        "Что блокирует дифференциал в грузовике при включении блокировки?",
+        "Разницу в скорости вращения связанных колёс",
+        "Работу двигателя",
+        "Поворот руля",
+        "Переключение передач"
+      ],
+      [
+        "Что в Minecraft позволяет менять место возрождения в обычном мире?",
+        "Кровать",
+        "Сундук",
+        "Печь",
+        "Верстак"
+      ],
+      [
+        "Какой знак в «Ведьмаке 3» создаёт защитный щит?",
+        "Квен",
+        "Игни",
+        "Аард",
+        "Аксий"
+      ],
+      [
+        "Что в большинстве гонок называют апексом?",
+        "Точку у внутреннего края поворота",
+        "Стартовую решётку",
+        "Смену шин",
+        "Максимальные обороты двигателя"
+      ]
+    ],
+    "game-mechanics",
+    "choice"
+  ],
+  [
+    "Что вышло раньше?",
+    "Пять пар известных игр. Выбери ту, чей первый релиз состоялся раньше.",
+    "286690-1",
+    [
+      [
+        "Какая игра вышла раньше?",
+        "Half-Life 2",
+        "Portal",
+        "2004 и 2007 годы"
+      ],
+      [
+        "Какая игра вышла раньше?",
+        "Euro Truck Simulator 2",
+        "OMSI 2",
+        "2012 и 2013 годы"
+      ],
+      [
+        "Какая игра вышла раньше?",
+        "GTA V",
+        "The Witcher 3",
+        "2013 и 2015 годы"
+      ],
+      [
+        "Какая игра вышла раньше?",
+        "Fallout New Vegas",
+        "The Elder Scrolls V Skyrim",
+        "2010 и 2011 годы"
+      ],
+      [
+        "Какая игра вышла раньше?",
+        "Cyberpunk 2077",
+        "Elden Ring",
+        "2020 и 2022 годы"
+      ]
+    ],
+    "what-came-first",
+    "pair"
+  ],
+  [
+    "Города GTA",
+    "От Либерти-Сити до Леониды. Узнаешь реальные прототипы?",
+    "vice-city",
+    [
+      [
+        "Какой город вдохновил создателей Вайс-Сити?",
+        "Майами",
+        "Лос-Анджелес",
+        "Хьюстон",
+        "Сан-Диего"
+      ],
+      [
+        "Как называется штат, в котором расположен Вайс-Сити в GTA VI?",
+        "Леонида",
+        "Сан-Андреас",
+        "Либерти",
+        "Олдерни"
+      ],
+      [
+        "Как в GTA IV называется игровой аналог Манхэттена?",
+        "Алгонквин",
+        "Брокер",
+        "Дюкс",
+        "Бохан"
+      ],
+      [
+        "Какой город послужил прообразом Лос-Сантоса?",
+        "Лос-Анджелес",
+        "Сан-Франциско",
+        "Лас-Вегас",
+        "Финикс"
+      ],
+      [
+        "Как называется аналог Лас-Вегаса в GTA San Andreas?",
+        "Лас-Вентурас",
+        "Сан-Фиерро",
+        "Вайс-Сити",
+        "Лос-Сантос"
+      ]
+    ],
+    "gta-cities",
+    "choice"
+  ]
+];
+const catalogMeta = {
+  "game": [
+    {
+      "key": "OMSI 2",
+      "id": "omsi-2",
+      "developer": "MR-Software GbR",
+      "year": "2013",
+      "cover": "cover-252530",
+      "url": "https://store.steampowered.com/app/252530/",
+      "text": "За рулём рейсового автобуса от берлинского Шпандау до севера Москвы. Сравни улицы базовой игры и маршруты на пользовательской карте.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Unity",
+      "id": "ac-unity",
+      "developer": "Ubisoft Montréal",
+      "year": "2014",
+      "cover": "cover-289650",
+      "url": "https://store.steampowered.com/app/289650/",
+      "text": "Собор на острове Сите можно исследовать в Париже времён Великой французской революции. Архитектуру адаптировали для паркура.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "S.T.A.L.K.E.R. 2",
+      "id": "stalker-2",
+      "developer": "GSC Game World",
+      "year": "2024",
+      "cover": "cover-1643320",
+      "url": "https://store.steampowered.com/app/1643320/",
+      "text": "Город в Зоне отчуждения стал одной из локаций «Сердца Чернобыля». Точка обозначает центр реального города.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Syndicate",
+      "id": "ac-syndicate",
+      "developer": "Ubisoft Québec",
+      "year": "2015",
+      "cover": "cover-368500",
+      "url": "https://store.steampowered.com/app/368500/",
+      "text": "Башня Елизаветы на берегу Темзы — одна из самых узнаваемых высотных точек викторианского Лондона.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Метро 2033 Redux",
+      "id": "metro-2033-redux",
+      "developer": "4A Games",
+      "year": "2014",
+      "cover": "cover-286690",
+      "url": "https://store.steampowered.com/app/286690/",
+      "text": "В финале «Метро 2033» Артём и Мельник поднимаются на Останкинскую телебашню. В игре её силуэт виден над заснеженной Москвой.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "BeamNG.drive",
+      "id": "beamng",
+      "developer": "BeamNG",
+      "year": "2015",
+      "cover": "cover-284160",
+      "url": "https://store.steampowered.com/app/284160/",
+      "text": "Пользовательская карта Moscow Red Square для автомобильного симулятора. Перед установкой проверьте версию игры на странице мода.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Brotherhood",
+      "id": "ac-brotherhood",
+      "developer": "Ubisoft Montréal",
+      "year": "2010",
+      "cover": "cover-48190",
+      "url": "https://store.steampowered.com/app/48190/",
+      "text": "Римский амфитеатр в истории Эцио Аудиторе. В игре можно забраться на верхние ярусы его развалин.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Odyssey",
+      "id": "ac-odyssey",
+      "developer": "Ubisoft Québec",
+      "year": "2018",
+      "cover": "cover-812140",
+      "url": "https://store.steampowered.com/app/812140/",
+      "text": "Виртуальная реконструкция афинского Акрополя времён Пелопоннесской войны.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assetto Corsa",
+      "id": "assetto-corsa",
+      "developer": "Kunos Simulazioni",
+      "year": "2014",
+      "cover": "cover-244210",
+      "url": "https://store.steampowered.com/app/244210/",
+      "text": "Городская кольцевая трасса Paris. Координаты ориентировочные. Для запуска автор страницы указывает Custom Shaders Patch.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty WWII",
+      "id": "cod-wwii",
+      "developer": "Sledgehammer Games / Raven Software",
+      "year": "2017",
+      "cover": "cover-476600",
+      "url": "https://store.steampowered.com/app/476600/",
+      "text": "Высадка на Омаха-Бич открывает кампанию игры. Точка указывает участок побережья Нормандии.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Arma 3",
+      "id": "arma-3",
+      "developer": "Bohemia Interactive",
+      "year": "2013",
+      "cover": "cover-107410",
+      "url": "https://store.steampowered.com/app/107410/",
+      "text": "Рельеф греческого Лемноса лёг в основу острова Алтис. Названия и масштаб местности в игре изменены.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Euro Truck Simulator 2",
+      "id": "ets2",
+      "developer": "SCS Software",
+      "year": "2012",
+      "cover": "cover-227300",
+      "url": "https://store.steampowered.com/app/227300/",
+      "text": "Порт на побережье Северного моря. В симуляторе дорожная сеть и расстояния между городами сокращены.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto V",
+      "id": "gta5",
+      "developer": "Rockstar North",
+      "year": "2013",
+      "cover": "cover-271590",
+      "url": "https://store.steampowered.com/app/271590/",
+      "text": "Прототип Лос-Сантоса. Районы, улицы и названия переработаны для вымышленного города.",
+      "quiz": "gta-cities"
+    },
+    {
+      "key": "Grand Theft Auto IV",
+      "id": "gta4",
+      "developer": "Rockstar North",
+      "year": "2008",
+      "cover": "cover-12210",
+      "url": "https://store.steampowered.com/app/12210/",
+      "text": "Манхэттен вдохновил создателей Алгонквина, центрального района Либерти-Сити.",
+      "quiz": "gta-cities"
+    },
+    {
+      "key": "Fallout 4",
+      "id": "fallout-4",
+      "developer": "Bethesda Game Studios",
+      "year": "2015",
+      "cover": "cover-377160",
+      "url": "https://store.steampowered.com/app/377160/",
+      "text": "В постапокалиптическом Бостоне сохранились знакомые ориентиры, включая стадион Фенуэй-Парк.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout New Vegas",
+      "id": "new-vegas",
+      "developer": "Obsidian Entertainment",
+      "year": "2010",
+      "cover": "22380",
+      "url": "https://store.steampowered.com/app/22490/",
+      "text": "Лас-Вегас и пустыня Мохаве стали основой мира Нью-Вегаса.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "American Truck Simulator",
+      "id": "ats",
+      "developer": "SCS Software",
+      "year": "2016",
+      "cover": "cover-270880",
+      "url": "https://store.steampowered.com/app/270880/",
+      "text": "Калифорнийские дороги и мост Золотые Ворота на масштабированной карте США.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto VI",
+      "id": "gta6",
+      "developer": "Rockstar Games",
+      "year": "2026",
+      "cover": "cover-gta6",
+      "url": "https://www.rockstargames.com/VI",
+      "text": "Легендарная Леонида — вымышленный штат на юго-востоке США. Начни знакомство с ним в Вайс-Сити и сравни панораму города с Майами.",
+      "quiz": "gta-cities"
+    },
+    {
+      "key": "Subtransit Drive",
+      "id": "subtransit-drive",
+      "developer": "WAGON SOFTWARE LLP",
+      "cover": "cover-720830",
+      "year": "2026",
+      "url": "https://store.steampowered.com/app/720830/Subtransit_Drive/",
+      "text": "Москва из кабины машиниста. Пройди восемь станций Калининской линии, сравни интерьер «Марксистской» и найди каждую остановку на карте.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Bus",
+      "id": "auto-game-1iwcofm",
+      "cover": "ig-c0003-official-game",
+      "text": "В The Bus маршрут TXL приводит к терминалам бывшего берлинского аэропорта. В официальном кадре разработчиков воспроизведены въездная эстакада, многоэтажный корпус с надписью Berlin-Tegel и диспетчерская башня.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "F1 24",
+      "id": "auto-game-fb38oe",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Steins;Gate",
+      "id": "auto-game-64wls3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Horizon 4",
+      "id": "auto-game-rbvffi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Horizon 5",
+      "id": "auto-game-rlv14h",
+      "cover": "ig-c0010-official-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Train Sim World 5",
+      "id": "auto-game-ocxrih",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed II",
+      "id": "auto-game-a9fuf7",
+      "cover": "ig-c0017-wiki-game",
+      "text": "В Assassin’s Creed II Эцио может пройти по знаменитому мосту во Флоренции или подняться на крыши его лавок. Игровой силуэт состоит из нависающих над рекой построек и арочных пролётов.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Metro Simulator 2",
+      "id": "auto-game-lmhrv2",
+      "cover": "ig-c0020-metro-game",
+      "text": "В Metro Simulator 2 станция «Ботанический сад» воспроизведена на Калужско-Рижской линии. В игровом зале видны геометрические кессоны на потолке, каменные колонны и прямоугольные узоры пола.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "SubwaySim Hamburg",
+      "id": "auto-game-hy8hp3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tom Clancy's The Division",
+      "id": "auto-game-1ogyxmf",
+      "cover": "ig-c0028-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "EA SPORTS FC 25",
+      "id": "auto-game-ht9osm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "TramSim Vienna",
+      "id": "auto-game-t0r917",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty 4: Modern Warfare",
+      "id": "auto-game-14o7fax",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: Modern Warfare (2019)",
+      "id": "auto-game-1ns9o8o",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Watch Dogs",
+      "id": "auto-game-a4rcj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Watch Dogs 2",
+      "id": "auto-game-1jza9s1",
+      "cover": "ig-c1664-wiki-game",
+      "text": "В Watch Dogs 2 вход в Чайна-таун Сан-Франциско воспроизведён как красно-зелёные ворота с многоярусными крышами над улицей.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Watch Dogs: Legion",
+      "id": "auto-game-x0l5t3",
+      "cover": "ig-c1672-wiki-game",
+      "text": "В игре Admiralty Arch показана как изогнутое монументальное здание с несколькими арочными проездами.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza Kiwami",
+      "id": "auto-game-m96lns",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Like a Dragon: Infinite Wealth",
+      "id": "auto-game-11c1vvv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Persona 5 Royal",
+      "id": "auto-game-1s46phb",
+      "cover": "ig-c0049-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza: Like a Dragon",
+      "id": "auto-game-4bprtj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Black Myth: Wukong",
+      "id": "auto-game-182esmh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout",
+      "id": "auto-game-19jotvo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout 2",
+      "id": "auto-game-1mxwv7e",
+      "cover": "ig-c0070-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout 3",
+      "id": "auto-game-1n7wgwd",
+      "cover": "ig-c0077-wiki-game",
+      "text": "Капитолий в Fallout 3 — разрушенный после катастрофы исторический комплекс на восточном конце Национальной аллеи. Игровой кадр показывает центральный купол и протяжённые крылья.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Horizon Forbidden West",
+      "id": "auto-game-xmwjtg",
+      "cover": "ig-c0125-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Horizon Zero Dawn",
+      "id": "auto-game-18pcl74",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kingdom Come: Deliverance",
+      "id": "auto-game-w5rqye",
+      "cover": "ig-c0145-wiki-game",
+      "text": "В Kingdom Come: Deliverance Сазавский монастырь — крупный средневековый ансамбль над рекой, с каменными корпусами, церковью и красными кровлями.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kingdom Come: Deliverance II",
+      "id": "auto-game-8b14mg",
+      "cover": "ig-c0148-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rise of the Ronin",
+      "id": "auto-game-14f1ee2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Microsoft Flight Simulator 2020",
+      "id": "auto-game-hkjr7n",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Microsoft Flight Simulator 2024",
+      "id": "auto-game-ioi5zj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "X-Plane 12",
+      "id": "auto-game-vgd0jn",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bus Driver Simulator",
+      "id": "auto-game-13o23sr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bus Simulator 21 Next Stop",
+      "id": "auto-game-19bw2g3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fernbus Simulator",
+      "id": "auto-game-1t0smhs",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tourist Bus Simulator",
+      "id": "auto-game-18nund5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assetto Corsa Competizione",
+      "id": "auto-game-t34any",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Automobilista 2",
+      "id": "auto-game-dx85ug",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Le Mans Ultimate",
+      "id": "auto-game-1fc2ega",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Project CARS 2",
+      "id": "auto-game-16vbg0n",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "RaceRoom Racing Experience",
+      "id": "auto-game-x96fip",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "iRacing",
+      "id": "auto-game-1at036q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "rFactor 2",
+      "id": "auto-game-1utchw0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mario Kart 8 Deluxe",
+      "id": "auto-game-1eq7w4i",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Days Gone",
+      "id": "auto-game-1nxkhft",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Last of Us",
+      "id": "auto-game-mox87z",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Last of Us Part II",
+      "id": "auto-game-1v94mp6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Driver: San Francisco",
+      "id": "auto-game-21q0az",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Horizon 3",
+      "id": "auto-game-s5u8if",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Horizon 6",
+      "id": "auto-game-qrw81k",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gran Turismo 7",
+      "id": "auto-game-1jd5pu9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Test Drive Unlimited Solar Crown",
+      "id": "auto-game-1vbpa8g",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Crew Motorfest",
+      "id": "auto-game-dq2f4m",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "18 Wheels of Steel: Haulin’",
+      "id": "auto-game-skhdjg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Euro Truck Simulator",
+      "id": "auto-game-seuky1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "German Truck Simulator",
+      "id": "auto-game-1hmnyrq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "UK Truck Simulator",
+      "id": "auto-game-7mjvng",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "L.A. Noire",
+      "id": "auto-game-aqg2df",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "JR EAST Train Simulator",
+      "id": "auto-game-139bkni",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "SimRail — The Railway Simulator",
+      "id": "auto-game-j7v22e",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Train Life: A Railway Simulator",
+      "id": "auto-game-9xh6jj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Train Sim World 2",
+      "id": "auto-game-omxd7g",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Train Sim World 3",
+      "id": "auto-game-owwywf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Train Sim World 4",
+      "id": "auto-game-o2y5ti",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Train Simulator Classic",
+      "id": "auto-game-1bhr1f3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Trainz Railroad Simulator 2022",
+      "id": "auto-game-wgyyaj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Life is Strange",
+      "id": "auto-game-h4jy71",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed",
+      "id": "auto-game-1ogl0hn",
+      "cover": "ig-c1165-wiki-game",
+      "text": "В Assassin's Creed воспроизведён исторический объект: храм Гроба Господня в историческом Иерусалиме. Изображение относится к указанному памятнику.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed III",
+      "id": "auto-game-1i69um6",
+      "cover": "ig-c1211-wiki-game",
+      "text": "Assassin’s Creed III показывает Лексингтон времён Американской революции; на кадре с реконструкцией исторической сцены видны открытая зелёная площадь и окружающие дома.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed IV Black Flag",
+      "id": "auto-game-gyf2th",
+      "cover": "ig-c1217-wiki-game",
+      "text": "В Assassin's Creed IV Black Flag воспроизведён исторический объект: кафедральный собор Гаваны. Изображение относится к указанному памятнику.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Mirage",
+      "id": "auto-game-r0vneu",
+      "cover": "ig-c1224-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Origins",
+      "id": "auto-game-uev2jk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Revelations",
+      "id": "auto-game-1xfhd79",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Rogue",
+      "id": "auto-game-1vp7zch",
+      "cover": "ig-c1282-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Shadows",
+      "id": "auto-game-86euhu",
+      "cover": "ig-c1292-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Valhalla",
+      "id": "auto-game-17bylby",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Metro Simulator",
+      "id": "auto-game-nbaqd4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "SubwaySim 2",
+      "id": "auto-game-1el1hcp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "World of Subways 3 – London Underground Circle Line",
+      "id": "auto-game-9fk1ev",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "World of Subways 4 – New York Line 7",
+      "id": "auto-game-txljk7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout: London",
+      "id": "auto-game-8y7gks",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "MotoGP 24",
+      "id": "auto-game-n8v18n",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "RIDE 5",
+      "id": "auto-game-15vj13s",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "TT Isle of Man: Ride on the Edge 3",
+      "id": "auto-game-r6sr87",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout 76",
+      "id": "auto-game-azrtjp",
+      "cover": "ig-c1433-wiki-game",
+      "text": "Charleston Capitol Building в Fallout 76 изображён как монументальный комплекс с золотистым куполом на фоне разрушенного города.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tom Clancy's The Division 2",
+      "id": "auto-game-rtfd6t",
+      "cover": "ig-c1466-wiki-game",
+      "text": "В The Division 2 Капитолий США расположен в Вашингтоне; на игровом кадре его купол и лестница служат фоном для персонажей.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin's Creed Chronicles: India",
+      "id": "auto-game-9wpgp0",
+      "cover": "ig-c1473-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ghost of Tsushima",
+      "id": "auto-game-gnyxpn",
+      "cover": "ig-c1477-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ghost of Yōtei",
+      "id": "auto-game-b24qtp",
+      "cover": "ig-c1484-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ghostwire: Tokyo",
+      "id": "auto-game-17hlncr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Indiana Jones and the Great Circle",
+      "id": "auto-game-15ujwg3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Senua's Saga: Hellblade II",
+      "id": "auto-game-1rhi5q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shadow of the Tomb Raider",
+      "id": "auto-game-1lit95k",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shenmue",
+      "id": "auto-game-1ouv2ha",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shenmue II",
+      "id": "auto-game-fvk78w",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Uncharted 3: Drake's Deception",
+      "id": "auto-game-1s8sbtg",
+      "cover": "ig-c1501-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Uncharted: The Lost Legacy",
+      "id": "auto-game-46x1gt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Football Manager 2024",
+      "id": "auto-game-1uba4mh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "NBA 2K25",
+      "id": "auto-game-1f5x47a",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Olympic Games Tokyo 2020",
+      "id": "auto-game-1841uv3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Riders Republic",
+      "id": "auto-game-1fcm2pc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Session: Skate Sim",
+      "id": "auto-game-ohbe0y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Steep",
+      "id": "auto-game-1fe2vhs",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tony Hawk's Pro Skater 1 + 2",
+      "id": "auto-game-3n813p",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tony Hawk’s Pro Skater 3 + 4",
+      "id": "auto-game-1jpzaa3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "eFootball",
+      "id": "auto-game-1rrwe15",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hitman World of Assassination",
+      "id": "auto-game-11jl3xx",
+      "cover": "ig-c1525-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Metal Gear Solid V: The Phantom Pain",
+      "id": "auto-game-1dafere",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallout Tactics: Brotherhood of Steel",
+      "id": "auto-game-120yifl",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sniper Elite 5",
+      "id": "auto-game-uexa0q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Squad",
+      "id": "auto-game-1xryudt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tom Clancy's Ghost Recon Wildlands",
+      "id": "auto-game-19jjead",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "LOTUS-Simulator",
+      "id": "auto-game-168gmlv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "TramSim Munich",
+      "id": "auto-game-10nddd4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Silent Hill f",
+      "id": "auto-game-1tgk00h",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield 1",
+      "id": "auto-game-59fxzi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield 2042",
+      "id": "auto-game-ev9v3r",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield 6",
+      "id": "auto-game-63er2f",
+      "cover": "ig-c1574-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield V",
+      "id": "auto-game-ez219j",
+      "cover": "ig-c1578-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: Black Ops",
+      "id": "auto-game-cnojf7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: Modern Warfare 2",
+      "id": "auto-game-vrbgdb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gallipoli",
+      "id": "auto-game-11f2yq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Metro 2033 & Metro: Last Light",
+      "id": "auto-game-p6gboj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Metro Exodus",
+      "id": "auto-game-1v5ovvg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mafia: The Old Country",
+      "id": "auto-game-1chsvux",
+      "cover": "ig-c1635-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marvel's Spider-Man",
+      "id": "auto-game-h9ke0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marvel's Spider-Man 2",
+      "id": "auto-game-1ob0qtq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sleeping Dogs",
+      "id": "auto-game-ho8b0r",
+      "cover": "ig-c1649-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza 0",
+      "id": "auto-game-15nj7yu",
+      "cover": "ig-c1682-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "inFAMOUS Second Son",
+      "id": "auto-game-ucc5zh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "NEO: The World Ends with You",
+      "id": "auto-game-10lnzbz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Persona 5 Strikers",
+      "id": "auto-game-x2x4kd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The World Ends with You",
+      "id": "auto-game-18kxlx5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cyberpunk 2077",
+      "id": "auto-game-aqs1mq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Witcher 3: Wild Hunt",
+      "id": "auto-game-43esrs",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vampire: The Masquerade – Bloodlines",
+      "id": "auto-game-1l0cwjc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vampire: The Masquerade – Bloodlines 2",
+      "id": "auto-game-y3c9vy",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Anne Frank House VR",
+      "id": "auto-game-1aebbcp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Half-Life: Alyx",
+      "id": "auto-game-il3tn3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "National Geographic Explore VR",
+      "id": "auto-game-yduk7v",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "DCS World Steam Edition",
+      "id": "auto-game-zvyf8z",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "IL-2 Sturmovik: Battle of Stalingrad",
+      "id": "auto-game-1901ybv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Microsoft Flight Simulator X",
+      "id": "auto-game-108bzxd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mario Kart Tour",
+      "id": "auto-game-mhlyrb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Midnight Club 3: DUB Edition",
+      "id": "auto-game-18ft1b5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Midnight Club: Los Angeles",
+      "id": "auto-game-1onodbc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Need for Speed (2015)",
+      "id": "auto-game-1n0hfcg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Need for Speed Heat",
+      "id": "auto-game-qwmcc1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Need for Speed Payback",
+      "id": "auto-game-1ruoi10",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Need for Speed Unbound",
+      "id": "auto-game-b5h0ak",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Need for Speed: The Run",
+      "id": "auto-game-uu2vx7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Expeditions: A MudRunner Game",
+      "id": "auto-game-ktzeq2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "SnowRunner",
+      "id": "auto-game-1rsfvz0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "GeoGuessr",
+      "id": "auto-game-6jd8rb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "War Thunder",
+      "id": "auto-game-1igiwxb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "World of Tanks",
+      "id": "auto-game-1k482lx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "World of Warships",
+      "id": "auto-game-1hrn3cl",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chernobylite",
+      "id": "auto-game-1sne537",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Escape from Chernobyl",
+      "id": "auto-game-1rpvysc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Crusader Kings III",
+      "id": "auto-game-ocv5iz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hearts of Iron IV",
+      "id": "auto-game-dmo6mc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mini Metro",
+      "id": "auto-game-1ua83dn",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mini Motorways",
+      "id": "auto-game-1v3ywnj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Horizon",
+      "id": "auto-game-vtddxm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Horizon 2",
+      "id": "auto-game-rvumtg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forza Motorsport",
+      "id": "auto-game-b0p392",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Test Drive Unlimited",
+      "id": "auto-game-7sbs1e",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Test Drive Unlimited 2",
+      "id": "auto-game-3ezeuk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Crew 2",
+      "id": "auto-game-za247b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cities: Skylines",
+      "id": "auto-game-kgkit8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cities: Skylines II",
+      "id": "auto-game-1ysnxpm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Judgment",
+      "id": "auto-game-1llx6b5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lost Judgment",
+      "id": "auto-game-1tuf46t",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Murdered: Soul Suspect",
+      "id": "auto-game-g1o7m7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sherlock Holmes: Crimes and Punishments",
+      "id": "auto-game-13kkfza",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Vanishing of Ethan Carter",
+      "id": "auto-game-qmpqbz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Detroit: Become Human",
+      "id": "auto-game-r368n2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Heavy Rain",
+      "id": "auto-game-1kdgnji",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Life is Strange 2",
+      "id": "auto-game-1fgcs33",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "80 Days",
+      "id": "auto-game-f01d1k",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Freedom Cry",
+      "id": "auto-game-1cki3f7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed III Remastered",
+      "id": "auto-game-14c2hnu",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed III: Liberation",
+      "id": "auto-game-olvnov",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed: The Ezio Collection",
+      "id": "auto-game-10zaaj7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Where in the World Is Carmen Sandiego?",
+      "id": "auto-game-1fmnt3l",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "ARC Raiders",
+      "id": "auto-game-zvt0xr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Way of the Hunter",
+      "id": "auto-game-1k4jg0s",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "theHunter: Call of the Wild",
+      "id": "auto-game-1y5or8q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Chronicles: China",
+      "id": "auto-game-181xo2y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Assassin’s Creed Chronicles: Russia",
+      "id": "auto-game-170r26e",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Civilization VI",
+      "id": "auto-game-1jut11t",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Civilization VII",
+      "id": "auto-game-1gzu9s8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "A Plague Tale: Innocence",
+      "id": "auto-game-1wmfqwi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "A Plague Tale: Requiem",
+      "id": "auto-game-12zz87c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Death Stranding",
+      "id": "auto-game-1vspge9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Firewatch",
+      "id": "auto-game-wrxn9w",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shenmue III",
+      "id": "auto-game-3l3nqz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Stray",
+      "id": "auto-game-16nxxn2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tomb Raider (2013)",
+      "id": "auto-game-4gtwq7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Uncharted 2: Among Thieves",
+      "id": "auto-game-1b1ifc1",
+      "cover": "ig-c1923-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Uncharted 4: A Thief's End",
+      "id": "auto-game-vsnh8j",
+      "cover": "ig-c1927-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "DiRT Rally 2.0",
+      "id": "auto-game-ga3fhg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "EA SPORTS WRC",
+      "id": "auto-game-idjp1g",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "WRC Generations",
+      "id": "auto-game-1np0b22",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Euro Fishing",
+      "id": "auto-game-u4pxq6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fishing Planet",
+      "id": "auto-game-am3s0p",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Russian Fishing 4",
+      "id": "auto-game-1c9oe14",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "HITMAN: Absolution",
+      "id": "auto-game-14vceeg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "HITMAN: Blood Money",
+      "id": "auto-game-1qjkfdk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tom Clancy’s Splinter Cell: Conviction",
+      "id": "auto-game-rsc1e8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Age of Empires II: Definitive Edition",
+      "id": "auto-game-17569cz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Age of Empires IV",
+      "id": "auto-game-1rz6267",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Company of Heroes",
+      "id": "auto-game-13zegmz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Company of Heroes 2",
+      "id": "auto-game-tuaamh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Company of Heroes 3",
+      "id": "auto-game-tkaoxi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Napoleon: Total War",
+      "id": "auto-game-he1uev",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Stronghold Crusader HD",
+      "id": "auto-game-1tbzggu",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Total War: ROME II",
+      "id": "auto-game-134udta",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Total War: SHOGUN 2",
+      "id": "auto-game-18cesnd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Escape from Tarkov",
+      "id": "auto-game-1pps25b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hell Let Loose",
+      "id": "auto-game-1qmjc1x",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Red Orchestra 2: Heroes of Stalingrad",
+      "id": "auto-game-43bmg1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rising Storm 2: Vietnam",
+      "id": "auto-game-clmrry",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sniper Elite 4",
+      "id": "auto-game-uowvpp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sniper Elite V2 Remastered",
+      "id": "auto-game-1ne7rxb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Transport Fever 2",
+      "id": "auto-game-vx0kmm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alan Wake",
+      "id": "auto-game-1cg46h9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alan Wake 2",
+      "id": "auto-game-1bpuxj3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Resident Evil Village",
+      "id": "auto-game-1do0w5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Until Dawn",
+      "id": "auto-game-1wkwrtb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Atomic Heart",
+      "id": "auto-game-chg8zg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield 3",
+      "id": "auto-game-4pgqlk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield 4",
+      "id": "auto-game-6ndygd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Battlefield Hardline",
+      "id": "auto-game-jpncfo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty 2",
+      "id": "auto-game-1hax234",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: Black Ops Cold War",
+      "id": "auto-game-1c6iq9d",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: Modern Warfare 3 (2011)",
+      "id": "auto-game-uqjc4v",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: Modern Warfare II (2022)",
+      "id": "auto-game-1e14lgu",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Call of Duty: World at War",
+      "id": "auto-game-74uu0j",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Counter-Strike 2",
+      "id": "auto-game-14awlye",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Far Cry 4",
+      "id": "auto-game-f852cy",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Far Cry 5",
+      "id": "auto-game-fi4o1x",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Far Cry 6",
+      "id": "auto-game-eo5uz0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Half-Life 2",
+      "id": "auto-game-1imagq3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Left 4 Dead 2",
+      "id": "auto-game-1omzrec",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Max Payne 3",
+      "id": "auto-game-1k103sr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Medal of Honor: Allied Assault",
+      "id": "auto-game-1dczbcf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Metro: Last Light Redux",
+      "id": "auto-game-2l7xkm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "S.T.A.L.K.E.R.: Call of Pripyat",
+      "id": "auto-game-13q058b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "S.T.A.L.K.E.R.: Clear Sky",
+      "id": "auto-game-vkd7f5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "id": "auto-game-37fzhi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Warface",
+      "id": "auto-game-mfbigs",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tropico 6",
+      "id": "auto-game-rvz9db",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto III",
+      "id": "auto-game-1mo334i",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto: Liberty City Stories",
+      "id": "auto-game-13hxuna",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto: San Andreas",
+      "id": "auto-game-1e8pi8h",
+      "cover": "ig-c2224-wiki-game",
+      "text": "Big Pointy Building — небоскрёб Сан-Фиерро в GTA: San Andreas. Его острый треугольный шпиль хорошо заметен среди прямоугольных высоток делового центра.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto: Vice City",
+      "id": "auto-game-1sfbd5n",
+      "cover": "ig-c2266-wiki-game",
+      "text": "Colon Hotel в GTA Vice City — гостиница на набережной Vice Beach, стилизованная под ар-деко, с вертикальной неоновой вывеской.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grand Theft Auto: Vice City Stories",
+      "id": "auto-game-14i5u3y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mafia II: Definitive Edition",
+      "id": "auto-game-e8bl7g",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mafia III: Definitive Edition",
+      "id": "auto-game-oseh8x",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mafia: Definitive Edition",
+      "id": "auto-game-1a47aqg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marvel’s Spider-Man: Miles Morales",
+      "id": "auto-game-1cos5yx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Red Dead Redemption",
+      "id": "auto-game-1etifyf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Red Dead Redemption 2",
+      "id": "auto-game-t6kks5",
+      "cover": "ig-c2296-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Saboteur",
+      "id": "auto-game-1n65dmj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza 3 Remastered",
+      "id": "auto-game-1h1nn3f",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza 5 Remastered",
+      "id": "auto-game-oiwni5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza 6: The Song of Life",
+      "id": "auto-game-t7q5kb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yakuza Kiwami 2",
+      "id": "auto-game-123a8bi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "428: Shibuya Scramble",
+      "id": "auto-game-7x8wvz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Getaway",
+      "id": "auto-game-lrqs0q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Minecraft",
+      "id": "auto-game-7l689k",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Crysis 2",
+      "id": "auto-game-shiiee",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    }
+  ],
+  "city": [
+    {
+      "key": "Москва|Россия",
+      "id": "moscow",
+      "cover": "real-beamng-red-square",
+      "text": "Пройди Калининскую линию в Subtransit Drive, посмотри на север Москвы из автобуса OMSI 2, найди телебашню в «Метро» и выезжай на Красную площадь в BeamNG.drive.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Париж|Франция",
+      "id": "paris",
+      "cover": "view-ac-unity-notre-dame",
+      "text": "От собора Парижской Богоматери в эпоху революции до улиц гоночного симулятора. Сравни, как меняется столица Франции в двух играх.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Припять|Украина",
+      "id": "pripyat",
+      "cover": "view-stalker-pripyat",
+      "text": "Припять расположена на севере Украины, рядом с Чернобыльской АЭС. Метка показывает город в целом, поэтому отдельный дом по ней найти нельзя.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лондон|Великобритания",
+      "id": "london",
+      "cover": "real-ac-syndicate-big-ben",
+      "text": "Биг-Беном называют большой колокол внутри башни Елизаветы. Часы видны с четырёх сторон башни Вестминстерского дворца.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Берлин|Германия",
+      "id": "berlin",
+      "cover": "view-omsi2-spandau",
+      "text": "Шпандау расположен на западе Берлина. Здесь отмечена ратуша с высокой башней — заметный ориентир на пути к старому городу.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рим|Италия",
+      "id": "rome",
+      "cover": "real-ac-brotherhood-colosseum",
+      "text": "В центре римского амфитеатра хорошо видны остатки подземных коридоров, прежде скрытых под настилом арены.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Афины|Греция",
+      "id": "athens",
+      "cover": "real-ac-odyssey-acropolis",
+      "text": "Акрополь возвышается над Афинами на скалистом холме. Прямоугольное здание с колоннами на вершине — Парфенон.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нормандия|Франция",
+      "id": "normandy",
+      "cover": "real-cod-wwii-normandy",
+      "text": "Омаха — участок побережья Нормандии, где 6 июня 1944 года высаживались американские войска. На фотографии запечатлён день высадки.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лемнос|Греция",
+      "id": "lemnos",
+      "cover": "real-arma3-lemnos",
+      "text": "Мирина расположена на западном берегу греческого острова Лемнос. Город спускается по склонам к бухтам Эгейского моря.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Роттердам|Нидерланды",
+      "id": "rotterdam",
+      "cover": "real-ets2-rotterdam",
+      "text": "Роттердамский порт тянется от города к Северному морю. Метка обозначает портовый район, а отдельные терминалы могут находиться далеко друг от друга.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лос-Анджелес|США",
+      "id": "los-angeles",
+      "cover": "real-gta5-los-angeles",
+      "text": "Центр Лос-Анджелеса выделяется группой высотных зданий. За ними в ясную погоду видны горные хребты, окружающие город.",
+      "quiz": "gta-cities"
+    },
+    {
+      "key": "Нью-Йорк|США",
+      "id": "new-york",
+      "cover": "real-gta4-manhattan",
+      "text": "Манхэттен вытянут между Гудзоном и Ист-Ривер. На фотографии виден Эмпайр-стейт-билдинг со стороны Рокфеллер-центра.",
+      "quiz": "gta-cities"
+    },
+    {
+      "key": "Бостон|США",
+      "id": "boston",
+      "cover": "real-fallout4-boston",
+      "text": "Бостон расположен на побережье Массачусетса. Если смотреть со стороны гавани, за невысокими зданиями набережной видны офисные башни.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лас-Вегас|США",
+      "id": "las-vegas",
+      "cover": "view-new-vegas-las-vegas",
+      "text": "Стрип — участок бульвара Лас-Вегас с отелями и казино. На снимке отель New York-New York воспроизводит силуэт другого американского города.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан-Франциско|США",
+      "id": "san-francisco",
+      "cover": "real-ats-san-francisco",
+      "text": "Мост назван в честь пролива Золотые Ворота у входа в залив Сан-Франциско. Движение автомобилей по мосту открыли 29 мая 1937 года.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Майами|США",
+      "id": "miami",
+      "cover": "real-miami",
+      "text": "В заливе Бискейн сходятся два мира. Посмотри на высотки Майами из порта и сравни их с панорамой Вайс-Сити из GTA VI.",
+      "quiz": "gta-cities"
+    },
+    {
+      "key": "Boulder City|США",
+      "id": "auto-city-1elmix6",
+      "cover": "ref-real-3840f74046f417",
+      "text": "Плотина находится в Чёрном каньоне на реке Колорадо, между Невадой и Аризоной. Её дугообразная бетонная стена удерживает водохранилище Мид.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монца|Италия",
+      "id": "auto-city-1jbw53q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Monte Carlo|Монако",
+      "id": "auto-city-5j121g",
+      "cover": "ref-real-188f06d60ea0af",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Spa|Бельгия",
+      "id": "auto-city-1cfzqwe",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Suzuka|Япония",
+      "id": "auto-city-z9uahu",
+      "cover": "ref-real-6b9fc3840d92cf",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Акихабара|Япония",
+      "id": "auto-city-1v0h7f5",
+      "cover": "ref-real-2dc0bda10493e2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эдинбург|Великобритания",
+      "id": "auto-city-118drd1",
+      "cover": "ref-real-096fd3c6ecc2d5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "San Juan Teotihuacán|Мексика",
+      "id": "auto-city-9ni0s2",
+      "cover": "ref-real-ea753ea3c2413b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сиэтл|США",
+      "id": "auto-city-1uce7mv",
+      "cover": "ref-real-0e8d9899c28c87",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гамбург|Германия",
+      "id": "auto-city-1wifd5r",
+      "cover": "ref-real-15d5c6eb2df806",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хельсинки|Финляндия",
+      "id": "auto-city-jp9j2f",
+      "cover": "ref-real-e35829b99edb9c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Санкт-Петербург|Россия",
+      "id": "auto-city-3yfkux",
+      "cover": "ref-real-a083702377c33f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Флоренция|Италия",
+      "id": "auto-city-1i0uqvb",
+      "cover": "ref-real-19c7a8b7c22ee6",
+      "text": "Понте-Веккьо пересекает Арно. Каменный мост известен непрерывным рядом торговых помещений по обеим сторонам проезда; над ними проходит коридор Вазари.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ливерпуль|Великобритания",
+      "id": "auto-city-1y2cdgr",
+      "cover": "ig-c0029-real",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вена|Австрия",
+      "id": "auto-city-12w6vkr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chornobyl-2|Украина",
+      "id": "auto-city-kxvnsq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Santa Monica|США",
+      "id": "auto-city-63175o",
+      "cover": "ref-real-1d2ec2c9b99ff0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Майами-Бич|США",
+      "id": "auto-city-1wmy9rc",
+      "cover": "ref-real-f063ad56c6a586",
+      "text": "Реальная гостиница Colony Hotel находится на Ocean Drive в Майами-Бич и известна ступенчатым фасадом и вертикальной вывеской.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Чикаго|США",
+      "id": "auto-city-1e3mdhi",
+      "cover": "ref-real-b1bf7ed5007890",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Токио|Япония",
+      "id": "auto-city-179erer",
+      "cover": "ref-real-fe66af47c33401",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Honolulu|США",
+      "id": "auto-city-7ag80",
+      "cover": "ref-real-5bf9cc83c0853f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Taitō|Япония",
+      "id": "auto-city-gw928o",
+      "cover": "ref-real-bd5dd9fcae89a3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chiyoda|Япония",
+      "id": "auto-city-30p0ao",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Musashino|Япония",
+      "id": "auto-city-fce4ra",
+      "cover": "ref-real-179f841a26303e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shibuya|Япония",
+      "id": "auto-city-ajhuj0",
+      "cover": "ref-real-ffa49c7cbe317c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Minato|Япония",
+      "id": "auto-city-1unez17",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yokohama|Япония",
+      "id": "auto-city-729y2g",
+      "cover": "ref-real-e2fdbc3f34cccb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Datong|Китай",
+      "id": "auto-city-m1dndb",
+      "cover": "ref-real-b65598729b8ca0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Xi County|Китай",
+      "id": "auto-city-1ot3v23",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wutai County|Китай",
+      "id": "auto-city-1ke1t56",
+      "cover": "ref-real-b398a8f1fa5b4c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hunyuan County|Китай",
+      "id": "auto-city-1c52wsu",
+      "cover": "ref-real-0eee1f2793beea",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ying County|Китай",
+      "id": "auto-city-1jqjq99",
+      "cover": "ref-real-abe88572ae263d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bakersfield|США",
+      "id": "auto-city-w32p5m",
+      "cover": "ref-real-75e68d02724a19",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Klamath Falls|США",
+      "id": "auto-city-1duuoce",
+      "cover": "ref-real-4a44c0e53773a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Reno|США",
+      "id": "auto-city-x02lpc",
+      "cover": "ref-real-6f4f61b13e01ff",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Redding|США",
+      "id": "auto-city-14c8jqn",
+      "cover": "ref-real-27a987bc7ab1a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Herlong|США",
+      "id": "auto-city-c5mpl5",
+      "cover": "ig-c0074-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Arlington|США",
+      "id": "auto-city-1mua3u0",
+      "cover": "ig-c0075-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bethesda|США",
+      "id": "auto-city-1uuukzk",
+      "cover": "ref-real-24a73afd70b574",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вашингтон|США",
+      "id": "auto-city-e39ggp",
+      "cover": "ref-real-374d563f15dedc",
+      "text": "Капитолий США в Вашингтоне — здание Конгресса на Капитолийском холме. Купол над центральным корпусом формирует узнаваемый силуэт столицы.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Scotland|США",
+      "id": "auto-city-1rrf2hy",
+      "cover": "ref-real-3e5e5c4736623d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Blue Ridge Summit|США",
+      "id": "auto-city-zb3qkm",
+      "cover": "ig-c0084-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Pittsburgh|США",
+      "id": "auto-city-qiqm60",
+      "cover": "ref-real-214a075d9f0f6a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Boston (East Boston)|США",
+      "id": "auto-city-13ej3by",
+      "cover": "ref-real-752c08a4c08780",
+      "text": "Международный аэропорт Логан находится в восточной части Бостона. Его взлётные полосы расположены на участке, выступающем в залив Массачусетс.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Boston (Charlestown)|США",
+      "id": "auto-city-qeo8bs",
+      "cover": "ref-real-18736910217282",
+      "text": "Bunker Hill Monument — гранитный обелиск в районе Чарлстаун, Бостон, установленный в память о сражении 1775 года.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Concord|США",
+      "id": "auto-city-e7kfvw",
+      "cover": "ref-real-591b6de6d58710",
+      "text": "Walden Pond находится рядом с Конкордом в Массачусетсе. Пруд известен благодаря Генри Дэвиду Торо, который жил неподалёку и написал книгу «Уолден».",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lexington|США",
+      "id": "auto-city-1nzzr98",
+      "cover": "ref-real-bb7e81ae391398",
+      "text": "Lexington Battle Green — историческая площадь в Лексингтоне, Массачусетс. Современный сквер сохраняет открытое пространство, но его окружение не тождественно XVIII веку.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Salem|США",
+      "id": "auto-city-1t8xg0y",
+      "cover": "ig-c0095-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Boston (South Boston)|США",
+      "id": "auto-city-g3i0re",
+      "cover": "ref-real-5f1a7e719337f6",
+      "text": "Форт Индепенденс находится на Castle Island в Бостонской гавани. Каменная крепость имеет бастионную планировку и хорошо видна с воды.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Henderson|США",
+      "id": "auto-city-opfk76",
+      "cover": "ig-c0101-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lake Mead|США",
+      "id": "auto-city-2cdiee",
+      "cover": "ref-real-b51ea9282ec917",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Searchlight|США",
+      "id": "auto-city-mhwz7w",
+      "cover": "ref-real-dea5b3cd3283dd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Goodsprings|США",
+      "id": "auto-city-17c3dcx",
+      "cover": "ref-real-6efcf06fff6cd5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mount Charleston|США",
+      "id": "auto-city-1vvkerw",
+      "cover": "ref-real-35a21b66dfc48d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Jean|США",
+      "id": "auto-city-1ftjals",
+      "cover": "ref-real-ed915df286659b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nelson|США",
+      "id": "auto-city-vyuix7",
+      "cover": "ref-real-c03765ad52b351",
+      "text": "Нельсон расположен в пустынной части юга Невады, в районе исторических горных разработок Эльдорадо-Каньон. Сохранились здания небольшого горнодобывающего поселения.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nipton|США",
+      "id": "auto-city-awgof2",
+      "cover": "ref-real-408b342d5ac744",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Primm|США",
+      "id": "auto-city-1fz1zrb",
+      "cover": "ref-real-e936b1a0d7be2a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sloan|США",
+      "id": "auto-city-1iwcqo3",
+      "cover": "ig-c0119-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Springdale|США",
+      "id": "auto-city-5nh22n",
+      "cover": "ref-real-d0e227548015f9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yosemite National Park|США",
+      "id": "auto-city-l0nut1",
+      "cover": "ref-real-c20bd4b31b0307",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Colorado Springs|США",
+      "id": "auto-city-37siyj",
+      "cover": "ref-real-4e2d2bcb98e1ad",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Telluride|США",
+      "id": "auto-city-uh9akw",
+      "cover": "ref-real-b67f56c502eee1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wind River Range|США",
+      "id": "auto-city-9rwbrb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Page|США",
+      "id": "auto-city-w10djx",
+      "cover": "ref-real-1b3694ae3d847d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Morrison|США",
+      "id": "auto-city-i3kau7",
+      "cover": "ref-real-f1e489200e611b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Denver|США",
+      "id": "auto-city-65322i",
+      "cover": "ref-real-e387548d2123e5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ledečko|Чехия",
+      "id": "auto-city-4l2c9o",
+      "cover": "ref-real-e7554fb3996901",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rataje nad Sázavou|Чехия",
+      "id": "auto-city-1s2tvmu",
+      "cover": "ref-real-97ac0f6ccb02fb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Stříbrná Skalice|Чехия",
+      "id": "auto-city-1u3ypvl",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Samopše|Чехия",
+      "id": "auto-city-rz3x07",
+      "cover": "ref-real-5dbf267093d4bd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sázava|Чехия",
+      "id": "auto-city-qzy3l3",
+      "cover": "ref-real-50bdc226c73c52",
+      "text": "Реальный Сазавский монастырь находится в Сазаве в Среднечешском крае. Комплекс сохранился до наших дней, но за столетия его облик изменялся.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Talmberk|Чехия",
+      "id": "auto-city-lzbseh",
+      "cover": "ig-c0147-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Troskovice|Чехия",
+      "id": "auto-city-1g8aaw",
+      "cover": "ig-c0148-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Miskovice|Чехия",
+      "id": "auto-city-axk2j5",
+      "cover": "ref-real-c5788579b48436",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grunta|Чехия",
+      "id": "auto-city-1u99tmi",
+      "cover": "ref-real-9516a5a93ec73f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kutná Hora|Чехия",
+      "id": "auto-city-1igp86k",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Libošovice|Чехия",
+      "id": "auto-city-17t6ely",
+      "cover": "ig-c0154-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Malešov|Чехия",
+      "id": "auto-city-1opuhyo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mladějov|Чехия",
+      "id": "auto-city-8iysmr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ratboř|Чехия",
+      "id": "auto-city-1s006dk",
+      "cover": "ig-c0162-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hrubá Skála|Чехия",
+      "id": "auto-city-11nr93v",
+      "cover": "ig-c0163-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Suchdol|Чехия",
+      "id": "auto-city-7hzjij",
+      "cover": "ig-c0169-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Киото|Япония",
+      "id": "auto-city-ov0gjf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Frankfurt am Main|Германия",
+      "id": "auto-city-5taorz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tallinn|Эстония",
+      "id": "auto-city-1bxgsjp",
+      "cover": "ref-real-4513d0bfc0a510",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Амстердам|Нидерланды",
+      "id": "auto-city-10xyjx6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Riga|Латвия",
+      "id": "auto-city-n6ysj2",
+      "cover": "ref-real-ae76783faee7fa",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vilnius|Литва",
+      "id": "auto-city-1avl0aw",
+      "cover": "ref-real-27c11c331f8b0d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nice, Alpes-Maritimes|Франция",
+      "id": "auto-city-pkb2ub",
+      "cover": "ref-real-22fdac2854ee98",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Paris (Roissy-en-France, Val-d'Oise)|Франция",
+      "id": "auto-city-19va4f5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Innsbruck|Австрия",
+      "id": "auto-city-s74o00",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Funchal|Португалия",
+      "id": "auto-city-14d1gq9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Queenstown|Новая Зеландия",
+      "id": "auto-city-gw6aez",
+      "cover": "ref-real-f2ae9e6277d9ce",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дубай|ОАЭ",
+      "id": "auto-city-1asb9f9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rio De Janeiro|Бразилия",
+      "id": "auto-city-547tfo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sint Maarten|Синт-Мартен",
+      "id": "auto-city-i6omw2",
+      "cover": "ref-real-af40e9f903f5b5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Almaty|Казахстан",
+      "id": "auto-city-fkol2h",
+      "cover": "ref-real-aed2b49690107d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Astana|Казахстан",
+      "id": "auto-city-1y2nrtj",
+      "cover": "ref-real-3d833bd5fef252",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tbilisi|Грузия",
+      "id": "auto-city-11t3thj",
+      "cover": "ref-real-4842bd62527d07",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Artyom|Россия",
+      "id": "auto-city-n4ma1i",
+      "cover": "ref-real-bbcf7f1d5a947d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "St. Petersburg|Россия",
+      "id": "auto-city-peyvga",
+      "cover": "ref-real-93af362676b4b8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Minsk|Беларусь",
+      "id": "auto-city-165d73u",
+      "cover": "ref-real-98f1634cd7be95",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Novosibirsk|Россия",
+      "id": "auto-city-1w75ep5",
+      "cover": "ref-real-a375c9abfd5913",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sochi|Россия",
+      "id": "auto-city-1ph3f70",
+      "cover": "ref-real-95db787a385b56",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yekaterinburg|Россия",
+      "id": "auto-city-frvd58",
+      "cover": "ref-real-d2448f33a985e5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kazan|Россия",
+      "id": "auto-city-gfcn2v",
+      "cover": "ref-real-2219b4c754553c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Samara|Россия",
+      "id": "auto-city-86838n",
+      "cover": "ref-real-770f9d82606291",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гонконг|Гонконг (САР)",
+      "id": "auto-city-1jlybhx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Singapore|Сингапур",
+      "id": "auto-city-1iwnsh8",
+      "cover": "ref-real-7495a182148ee2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sydney (Mascot)|Австралия",
+      "id": "auto-city-1twl42m",
+      "cover": "ref-real-db2899775dec35",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кёльн|Германия",
+      "id": "auto-city-1az9rgo",
+      "cover": "ref-real-d346882aa98b14",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Серпухов|Россия",
+      "id": "auto-city-q1sspj",
+      "cover": "ref-real-cad15bcffdc693",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мюнхен|Германия",
+      "id": "auto-city-lwcy9f",
+      "cover": "ref-real-fe05936c37d0c6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Франкфурт-на-Майне|Германия",
+      "id": "auto-city-1dq1xkv",
+      "cover": "ref-real-1137e900a7c674",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ахен|Германия",
+      "id": "auto-city-uva7vi",
+      "cover": "ref-real-55fc5293bb79c6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фуэртевентура|Испания",
+      "id": "auto-city-w37x1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Корралехо|Испания",
+      "id": "auto-city-xiixm6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Имола|Италия",
+      "id": "auto-city-653sws",
+      "cover": "ref-real-082d9e234fc48e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сильверстоун|Великобритания",
+      "id": "auto-city-1o1sqg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нюрбург|Германия",
+      "id": "auto-city-xaock7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ставло|Бельгия",
+      "id": "auto-city-1ra36g2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кент|Великобритания",
+      "id": "auto-city-igpeey",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан-Паулу|Бразилия",
+      "id": "auto-city-f2gft8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монтерей|США",
+      "id": "auto-city-1fsfys0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Melbourne|Австралия",
+      "id": "auto-city-a3njbn",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Imola|Италия",
+      "id": "auto-city-gxamcb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Monza|Италия",
+      "id": "auto-city-1lspikm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mexico City|Мексика",
+      "id": "auto-city-nf5lrx",
+      "cover": "ref-real-a62105ba100217",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "São Paulo|Бразилия",
+      "id": "auto-city-qn9r9h",
+      "cover": "ref-real-70933efa0033c0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sakhir|Бахрейн",
+      "id": "auto-city-2yvih8",
+      "cover": "ref-real-7032cb4fb58eb0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Baku|Азербайджан",
+      "id": "auto-city-1fwpcqx",
+      "cover": "ref-real-c2e91106b1d60f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Montreal|Канада",
+      "id": "auto-city-1nkhmla",
+      "cover": "ref-real-02085a14df3c75",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Zandvoort|Нидерланды",
+      "id": "auto-city-m3ed01",
+      "cover": "ref-real-da93023067a4c7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Барселона|Испания",
+      "id": "auto-city-1c5tkrg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Austin|США",
+      "id": "auto-city-29985w",
+      "cover": "ref-real-1fbb513628d10f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Budapest|Венгрия",
+      "id": "auto-city-zx4z7x",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Jeddah|Саудовская Аравия",
+      "id": "auto-city-1i54ju2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lusail|Катар",
+      "id": "auto-city-1bwwk9z",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marina Bay|Сингапур",
+      "id": "auto-city-mlbijq",
+      "cover": "ref-real-c23ac6f6933bd4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Spielberg|Австрия",
+      "id": "auto-city-19ofmtg",
+      "cover": "ref-real-caa54e3aa6e68a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shanghai|Китай",
+      "id": "auto-city-d4gc3n",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Silverstone|Великобритания",
+      "id": "auto-city-1e31yok",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Abu Dhabi|ОАЭ",
+      "id": "auto-city-16kpjiu",
+      "cover": "ref-real-b78a31743e83f2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ле-Ман|Франция",
+      "id": "auto-city-1gwb9ip",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дейтона-Бич|США",
+      "id": "auto-city-3ap8u4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Индианаполис|США",
+      "id": "auto-city-i9nkmb",
+      "cover": "ref-real-a3f3ee82580033",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мадрид|Испания",
+      "id": "auto-city-bkgjij",
+      "cover": "ref-real-2635cb5079f6c1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chemult|США",
+      "id": "auto-city-norqic",
+      "cover": "ref-real-7566d5edb0bb93",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Crater Lake|США",
+      "id": "auto-city-z9aqx6",
+      "cover": "ref-real-d55c019819be01",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marion Forks|США",
+      "id": "auto-city-1wm2qol",
+      "cover": "ref-real-cd46dc3b90be78",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Diamond Lake|США",
+      "id": "auto-city-ho9cg5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Salt Lake City|США",
+      "id": "auto-city-zr7zlk",
+      "cover": "ref-real-1826b4992305d3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Jackson|США",
+      "id": "auto-city-10j553h",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Santa Barbara|США",
+      "id": "auto-city-10y2vp4",
+      "cover": "ref-real-b8c3a4cf0a526f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Byron Bay|Австралия",
+      "id": "auto-city-z1xzg4",
+      "cover": "ref-real-cb64b97e9e0e42",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Coober Pedy|Австралия",
+      "id": "auto-city-10g3abo",
+      "cover": "ref-real-f04c2995dd4dc8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Princetown|Австралия",
+      "id": "auto-city-8w0jrf",
+      "cover": "ref-real-c26b52148bc87c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Glass House Mountains|Австралия",
+      "id": "auto-city-yheulw",
+      "cover": "ref-real-3f98b1bad6826e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lorne|Австралия",
+      "id": "auto-city-1sn9v98",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mount Beauty|Австралия",
+      "id": "auto-city-1bx37j5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Healesville|Австралия",
+      "id": "auto-city-1e1qtza",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alice Springs|Австралия",
+      "id": "auto-city-82exnq",
+      "cover": "ref-real-f069da588e325f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Parkes|Австралия",
+      "id": "auto-city-18qt8ta",
+      "cover": "ref-real-dba05efbf6328f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gold Coast|Австралия",
+      "id": "auto-city-89hvvu",
+      "cover": "ref-real-b4e00eac541ac4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Port Campbell|Австралия",
+      "id": "auto-city-1jqxzh5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yarra Glen|Австралия",
+      "id": "auto-city-1p5fbkh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bamburgh|Великобритания",
+      "id": "auto-city-1pa32ru",
+      "cover": "ref-real-46be7990fcc20b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tula de Allende|Мексика",
+      "id": "auto-city-1r33ppr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Palenque|Мексика",
+      "id": "auto-city-1b1682q",
+      "cover": "ref-real-15ab94c7b75056",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Divisadero|Мексика",
+      "id": "auto-city-54d0fn",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Valladolid|Мексика",
+      "id": "auto-city-1qvmn5f",
+      "cover": "ref-real-f7abea23aef20c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cabo San Lucas|Мексика",
+      "id": "auto-city-1rd8400",
+      "cover": "ref-real-e9fb1dfc81647e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Guanajuato|Мексика",
+      "id": "auto-city-1h079nq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Concordia|Мексика",
+      "id": "auto-city-1lu1a5x",
+      "cover": "ref-real-1798ffa0007658",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Atzitzintla|Мексика",
+      "id": "auto-city-1erdsqj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Areponápuchi|Мексика",
+      "id": "auto-city-u3ejk4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mulegé|Мексика",
+      "id": "auto-city-1b7t664",
+      "cover": "ref-real-7c31cf6fc30e63",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Angahuan|Мексика",
+      "id": "auto-city-rfcq0y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tulum|Мексика",
+      "id": "auto-city-1v7qmsk",
+      "cover": "ref-real-b59b24a7cbd9d2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Santa Elena|Мексика",
+      "id": "auto-city-1y3dibb",
+      "cover": "ref-real-3944e95d6ade66",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hirosaki|Япония",
+      "id": "auto-city-212hd1",
+      "cover": "ref-real-8af8683ed094cc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ine|Япония",
+      "id": "auto-city-sog1u9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ise|Япония",
+      "id": "auto-city-1j9h5qy",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fujinomiya|Япония",
+      "id": "auto-city-48si2k",
+      "cover": "ref-real-4bd889a9ded2db",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Takasaki|Япония",
+      "id": "auto-city-xdw5fk",
+      "cover": "ref-real-d61d08017ddebd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yamaguchi|Япония",
+      "id": "auto-city-4hlk5d",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shirakawa|Япония",
+      "id": "auto-city-18tsg22",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tateyama|Япония",
+      "id": "auto-city-1kw18f5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nachikatsuura|Япония",
+      "id": "auto-city-1co9uxi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Le Mans|Франция",
+      "id": "auto-city-1822g01",
+      "cover": "ref-real-6c13456345432c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Montmeló|Испания",
+      "id": "auto-city-ktj87u",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Stavelot|Бельгия",
+      "id": "auto-city-1r51n6c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Daytona Beach|США",
+      "id": "auto-city-peabat",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Oyama|Япония",
+      "id": "auto-city-6tbf2s",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bathurst|Австралия",
+      "id": "auto-city-1jvhrcv",
+      "cover": "ref-real-14d4aa581657d7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nürburg|Германия",
+      "id": "auto-city-tfexq5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Watkins Glen|США",
+      "id": "auto-city-1kectov",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wan Chai|Китай",
+      "id": "auto-city-1y3u191",
+      "cover": "ref-real-e3cb35c059a983",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Quarry Bay|Китай",
+      "id": "auto-city-1lc2fgu",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Central|Китай",
+      "id": "auto-city-zbdnep",
+      "cover": "ref-real-94275b51858af8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "The Peak|Китай",
+      "id": "auto-city-l2creo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Абердин|США",
+      "id": "auto-city-kp7115",
+      "cover": "ref-real-6dcde0380c7835",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Абилин|США",
+      "id": "auto-city-12nm127",
+      "cover": "ref-real-3e06915f4dfbf2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аламогордо|США",
+      "id": "auto-city-e4cfa0",
+      "cover": "ref-real-c5cd7fe1da87fa",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аламоза|США",
+      "id": "auto-city-t8q4su",
+      "cover": "ref-real-3ea9a3fc20847c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Албакерки|США",
+      "id": "auto-city-dp3p6h",
+      "cover": "ref-real-ee1dde3cbcf5c5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Алегзандрия|США",
+      "id": "auto-city-grrj6c",
+      "cover": "ref-real-97744702083c2f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аллайанс|США",
+      "id": "auto-city-1j4dqhr",
+      "cover": "ref-real-1a8c8b5901648c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Амарилло|США",
+      "id": "auto-city-14d4v4e",
+      "cover": "ref-real-f00ea1d56aed85",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ардмор|США",
+      "id": "auto-city-kocpj0",
+      "cover": "ref-real-a9df3c9ebfed66",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Артижа|США",
+      "id": "auto-city-eoe7e2",
+      "cover": "ref-real-9717614ea13712",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Астория|США",
+      "id": "auto-city-uv2fdc",
+      "cover": "ref-real-dd4585a93d3efb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Остин|США",
+      "id": "auto-city-8zfj46",
+      "cover": "ref-real-3197aa7bc90cb4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бейкерсфилд|США",
+      "id": "auto-city-m21mro",
+      "cover": "ref-real-75e68d02724a19",
+      "text": "Исторический Fox Theater в Бейкерсфилде, Калифорния, узнаётся по угловой башне и вертикальной вывеске FOX.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Барстоу|США",
+      "id": "auto-city-lkf2hb",
+      "cover": "ref-real-32dc4be4e66b9f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Батан-Руж|США",
+      "id": "auto-city-18jcbsa",
+      "cover": "ref-real-bd8e903e3a25bd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бомонт|США",
+      "id": "auto-city-brmtc0",
+      "cover": "ref-real-eacb668f228698",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Беллингхем|США",
+      "id": "auto-city-f5aes",
+      "cover": "ref-real-1ce033aca32efd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бенд|США",
+      "id": "auto-city-gff8sh",
+      "cover": "ref-real-6716f1230071c3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Биллингс|США",
+      "id": "auto-city-8atso6",
+      "cover": "ref-real-5399e5e7dec639",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Блумингтон|США",
+      "id": "auto-city-1nza16y",
+      "cover": "ref-real-e383e05eda867e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Блайт|США",
+      "id": "auto-city-cggdzj",
+      "cover": "ref-real-35f6f0a9d71f0f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бойзи|США",
+      "id": "auto-city-crnbkx",
+      "cover": "ref-real-835a9db8703624",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Боземан|США",
+      "id": "auto-city-jl3f76",
+      "cover": "ref-real-90344d7de7e382",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Брукингс|США",
+      "id": "auto-city-q2iktl",
+      "cover": "ref-real-2436cdaf3e701b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Браунсвилл|США",
+      "id": "auto-city-12tfdrk",
+      "cover": "ref-real-1707223dbb2645",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Буффало|США",
+      "id": "auto-city-1t306ol",
+      "cover": "ig-c0485-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Берлингтон|США",
+      "id": "auto-city-mrl5a6",
+      "cover": "ref-real-393c3a647f27e0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бернс|США",
+      "id": "auto-city-1iwkd1s",
+      "cover": "ref-real-62cf147b88ea34",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бьютт|США",
+      "id": "auto-city-1dxsied",
+      "cover": "ref-real-5fd03758bdd324",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Камп Верди|США",
+      "id": "auto-city-12gq9bi",
+      "cover": "ig-c0490-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кейп-Джирардо|США",
+      "id": "auto-city-jwpx4k",
+      "cover": "ref-real-a76a72d3ab9943",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карлсбад|США",
+      "id": "auto-city-gh1vpf",
+      "cover": "ref-real-ffc8b95c5572de",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карсон Сити|США",
+      "id": "auto-city-puah9b",
+      "cover": "ref-real-dfd8cf435bcfd5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каспер|США",
+      "id": "auto-city-bpxsmp",
+      "cover": "ref-real-702c92a987b182",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сидар-Сити|США",
+      "id": "auto-city-1g5bzoj",
+      "cover": "ig-c0495-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сидар Рапидс|США",
+      "id": "auto-city-1p5hs7r",
+      "cover": "ref-real-27b0072a5bae9c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шадрон|США",
+      "id": "auto-city-ycaf93",
+      "cover": "ref-real-9fc5c3f281232f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шампейн|США",
+      "id": "auto-city-1i21s62",
+      "cover": "ref-real-ada9e4a22dd514",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шайенн|США",
+      "id": "auto-city-18wilqu",
+      "cover": "ref-real-bc004f27aacfc4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Клифтон|США",
+      "id": "auto-city-19sj1le",
+      "cover": "ref-real-2fb6f513ae42a6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Клинтон|США",
+      "id": "auto-city-1cv3hm7",
+      "cover": "ref-real-f18aee661089ef",
+      "text": "Музей Route 66 в Клинтоне, Оклахома, посвящён истории знаменитого американского шоссе. Его фасад узнаётся по выступающему треугольному козырьку и красной надписи.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кловис|США",
+      "id": "auto-city-1f1ynke",
+      "cover": "ref-real-8aac159b05fe16",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Коди|США",
+      "id": "auto-city-jo76xa",
+      "cover": "ref-real-553602b72c09d6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кёр-д’Ален|США",
+      "id": "auto-city-fnvyqw",
+      "cover": "ref-real-ab75bfa6c97c25",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Колби|США",
+      "id": "auto-city-1rc6hrs",
+      "cover": "ref-real-74963a7fecaead",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Колорадо-Спрингс|США",
+      "id": "auto-city-1wakf0v",
+      "cover": "ref-real-1729edd0f0c949",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Колумбия|США",
+      "id": "auto-city-18rib8u",
+      "cover": "ref-real-f9d45f2dc818f7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Колумбус|США",
+      "id": "auto-city-1il399b",
+      "cover": "ref-real-d04cc9c786507f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Колвилл|США",
+      "id": "auto-city-19wp6yh",
+      "cover": "ref-real-ca668aeacac3b7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кус-Бей|США",
+      "id": "auto-city-1fmxm12",
+      "cover": "ref-real-daa9dfe47df540",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Корпус-Кристи|США",
+      "id": "auto-city-1dc1qz7",
+      "cover": "ref-real-4f2e113f31127c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каунсил Бафс|США",
+      "id": "auto-city-11jyq8",
+      "cover": "ref-real-0a4359e435fa64",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Далхарт|США",
+      "id": "auto-city-97y0i",
+      "cover": "ref-real-54e4c75f3d0470",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Далас|США",
+      "id": "auto-city-142tgki",
+      "cover": "ref-real-8277350ced5a5b",
+      "text": "Reunion Tower — городская смотровая башня в деловом центре Далласа с шарообразной вершиной на высоких опорах.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Давенпорт|США",
+      "id": "auto-city-a8chlz",
+      "cover": "ig-c0516-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Де-Риддер|США",
+      "id": "auto-city-9mtgqf",
+      "cover": "ig-c0517-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дел Рио|США",
+      "id": "auto-city-47mf4u",
+      "cover": "ig-c0518-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Денвер|США",
+      "id": "auto-city-tsherr",
+      "cover": "ref-real-689caa02aae7bd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Де-Мойн|США",
+      "id": "auto-city-1rlxq3a",
+      "cover": "ref-real-b0f5977bb65879",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Додж-Сити|США",
+      "id": "auto-city-8zovq4",
+      "cover": "ref-real-c04aebbb9d070e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дабек|США",
+      "id": "auto-city-1fe34o",
+      "cover": "ref-real-d2578125b7aec3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дуранго|США",
+      "id": "auto-city-k202hp",
+      "cover": "ig-c0523-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ист Сент Луис|США",
+      "id": "auto-city-4rkvep",
+      "cover": "ref-real-b9f4120e27735a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эффингхем|США",
+      "id": "auto-city-pjknft",
+      "cover": "ref-real-5fd5dae9920a27",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ел Сентро|США",
+      "id": "auto-city-1dvbpb3",
+      "cover": "ig-c0526-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эль-Дорадо|США",
+      "id": "auto-city-1u9b485",
+      "cover": "ref-real-50fc3fa734691e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эль-Пасо|США",
+      "id": "auto-city-se3w5l",
+      "cover": "ig-c0528-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Елко|США",
+      "id": "auto-city-o9hzb2",
+      "cover": "ref-real-903b00f5b50f14",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эли|США",
+      "id": "auto-city-1553g8c",
+      "cover": "ref-real-4bb029badd67bd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эмпория|США",
+      "id": "auto-city-15h7w1h",
+      "cover": "ref-real-26600a468bff81",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Инид|США",
+      "id": "auto-city-1bbbge9",
+      "cover": "ref-real-c71f437528617d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юджин|США",
+      "id": "auto-city-rp1zhf",
+      "cover": "ref-real-bebcb27dd43206",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юрика|США",
+      "id": "auto-city-1rkgd98",
+      "cover": "ref-real-06fa03037061df",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эванстон|США",
+      "id": "auto-city-tbyzrw",
+      "cover": "ref-real-2bafd39a9040a4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эверетт|США",
+      "id": "auto-city-19mgzal",
+      "cover": "ref-real-0b45a78b859f44",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фармингтон|США",
+      "id": "auto-city-4fzvih",
+      "cover": "ref-real-d4cdd5f415d48b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фейетвилл|США",
+      "id": "auto-city-yi2r7p",
+      "cover": "ref-real-997b539c154db7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Флагстафф|США",
+      "id": "auto-city-1rgmv2p",
+      "cover": "ref-real-7b75c7bfa31dd5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Форт Колинс|США",
+      "id": "auto-city-1xg360x",
+      "cover": "ref-real-1888029c1dd900",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Форт Додж|США",
+      "id": "auto-city-1g4hbew",
+      "cover": "ref-real-cd65f05133345c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Форт Пир|США",
+      "id": "auto-city-vsyb4n",
+      "cover": "ref-real-e0e0117002b07f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Форт-Смит|США",
+      "id": "auto-city-1hdn8rk",
+      "cover": "ref-real-6b214f04cfa4a4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Форт-Стоктон|США",
+      "id": "auto-city-16fl9wh",
+      "cover": "ref-real-abd916cf49c841",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Форт Ворт|США",
+      "id": "auto-city-1l7gc42",
+      "cover": "ref-real-d9c7282865c984",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фрезно|США",
+      "id": "auto-city-p9acql",
+      "cover": "ref-real-0485b2a791cbf2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Галлап|США",
+      "id": "auto-city-1kxh836",
+      "cover": "ref-real-8e9631c5cb1e98",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Галвестан|США",
+      "id": "auto-city-10nw9j9",
+      "cover": "ref-real-91ae0533621e3c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гарден-Сити|США",
+      "id": "auto-city-1egottf",
+      "cover": "ref-real-3768fe40f6dc17",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джиллетт|США",
+      "id": "auto-city-qfh7yl",
+      "cover": "ref-real-75d860dce34980",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гласгоу|США",
+      "id": "auto-city-54a8vl",
+      "cover": "ref-real-3507d3dc4369d1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Глендайв|США",
+      "id": "auto-city-iv174t",
+      "cover": "ref-real-75d61b861c2877",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гранд Каньон Виладж|США",
+      "id": "auto-city-1l4sgrh",
+      "cover": "ref-real-9163ca3110cfd0",
+      "text": "Вокзал Grand Canyon в исторической части Grand Canyon Village — деревянное сооружение с характерными выступающими крышами и бревенчатой конструкцией.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гранд Кули|США",
+      "id": "auto-city-4lvsem",
+      "cover": "ref-real-758458fee8439f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гранд-Айленд|США",
+      "id": "auto-city-v84zq3",
+      "cover": "ref-real-8b0f4c302f8a70",
+      "text": "Hall County Courthouse в Grand Island, Небраска, — историческое административное здание с центральной башней и широкой лестницей.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гранд-Джанкшен|США",
+      "id": "auto-city-1jwzz3g",
+      "cover": "ref-real-b80d6c12821545",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Грейнджвилл|США",
+      "id": "auto-city-7howeu",
+      "cover": "ref-real-ea26ce4736451e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Грейт-Фолс|США",
+      "id": "auto-city-kvgac",
+      "cover": "ref-real-10006cccd0c7db",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гаймон|США",
+      "id": "auto-city-18l8gx1",
+      "cover": "ref-real-5e761fc870d6ed",
+      "text": "Texas County Courthouse находится в городе Guymon, Оклахома. Его характерный прямоугольный кирпичный объём и вертикальные оконные проёмы видны с прилегающих улиц.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гаррисон|США",
+      "id": "auto-city-1hz5qlb",
+      "cover": "ref-real-b408befb0dea99",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хавр|США",
+      "id": "auto-city-1prgb5d",
+      "cover": "ig-c0561-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хейс|США",
+      "id": "auto-city-1qds7f6",
+      "cover": "ref-real-74215e501b28d1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хелена|США",
+      "id": "auto-city-19nbkxp",
+      "cover": "ref-real-ffcd14f33ec641",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хобс|США",
+      "id": "auto-city-1uc0g0v",
+      "cover": "ref-real-1e3496d947ced6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хот-Спрингс|США",
+      "id": "auto-city-1nnyj7d",
+      "cover": "ig-c0565-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хума|США",
+      "id": "auto-city-3egt32",
+      "cover": "ref-real-dadb2a9fc698d9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хьюстон|США",
+      "id": "auto-city-1781nir",
+      "cover": "ref-real-855890ba0e53ee",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хантсвилл|США",
+      "id": "auto-city-1px9blx",
+      "cover": "ref-real-2aad776f2850cc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гурон|США",
+      "id": "auto-city-wnby9z",
+      "cover": "ref-real-5b3c557dee449b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хатчинсон|США",
+      "id": "auto-city-jv3uvt",
+      "cover": "ref-real-ca5a8b4da16f95",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Айдабел|США",
+      "id": "auto-city-1wry10q",
+      "cover": "ref-real-76260f912c4edb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Айдаго-Фоллс|США",
+      "id": "auto-city-qa9rhm",
+      "cover": "ref-real-eea89e19855573",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Индио|США",
+      "id": "auto-city-bkjbff",
+      "cover": "ref-real-0222d326ddb330",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Айова Сити|США",
+      "id": "auto-city-8xwisq",
+      "cover": "ref-real-73d6446942d244",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джакпот|США",
+      "id": "auto-city-106m1hp",
+      "cover": "ref-real-f44407db5255f1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джэксон|США",
+      "id": "auto-city-1v6uuu1",
+      "cover": "ref-real-e8dc8205a5d7be",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джеферсън Сити|США",
+      "id": "auto-city-1utz7ht",
+      "cover": "ref-real-2d224d6b7573f9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джонсборо|США",
+      "id": "auto-city-1qg59fz",
+      "cover": "ig-c0578-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джоплин|США",
+      "id": "auto-city-tbut65",
+      "cover": "ref-real-8ef5b17fac45f4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джанкшен|США",
+      "id": "auto-city-1qgborr",
+      "cover": "ref-real-108a947235a244",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Джанкшен-Сити|США",
+      "id": "auto-city-ilcinn",
+      "cover": "ref-real-5e2adf12af7515",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Калиспелл|США",
+      "id": "auto-city-1knheo6",
+      "cover": "ref-real-f2b225d0f1e115",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Канзас Сити|США",
+      "id": "auto-city-uuj630",
+      "cover": "ref-real-ef456694a44080",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каента|США",
+      "id": "auto-city-v63n04",
+      "cover": "ig-c0584-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кеневик|США",
+      "id": "auto-city-15bv9h5",
+      "cover": "ref-real-21bb3ed3c18f56",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кетчум|США",
+      "id": "auto-city-1oszcdf",
+      "cover": "ref-real-8dc1e43d5b562a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кингман|США",
+      "id": "auto-city-3913up",
+      "cover": "ref-real-cd8cb6845111fd",
+      "text": "Вокзал Кингмана в Аризоне связан с железнодорожной историей города и Route 66; узнаваемы длинный одноэтажный корпус и арочные декоративные элементы.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кирксвил|США",
+      "id": "auto-city-1azxhq0",
+      "cover": "ref-real-e7b881bbb961b6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кламат Фолс|США",
+      "id": "auto-city-1m880w9",
+      "cover": "ref-real-4a44c0e53773a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лафайет|США",
+      "id": "auto-city-1h0mq1d",
+      "cover": "ref-real-a460ab85051d08",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лейк-Чарльз|США",
+      "id": "auto-city-622c3t",
+      "cover": "ref-real-f19b33155cca6c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лейк Хавасу Сити|США",
+      "id": "auto-city-1meabif",
+      "cover": "ref-real-500455d408a22e",
+      "text": "London Bridge в Аризоне — перенесённый из Лондона каменный мост, ныне соединяющий берега канала у Lake Havasu City.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лейквью|США",
+      "id": "auto-city-8mco45",
+      "cover": "ref-real-1d6a7cdfdee99d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ламар|США",
+      "id": "auto-city-dks3nx",
+      "cover": "ref-real-d149c10a847efb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ларами|США",
+      "id": "auto-city-1yjy4k9",
+      "cover": "ref-real-6dce391ca37ba7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ларедо|США",
+      "id": "auto-city-h1sm3k",
+      "cover": "ref-real-893e39fa17b301",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лас-Крусес|США",
+      "id": "auto-city-52zsv3",
+      "cover": "ref-real-aa6b46f96e6516",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лорел|США",
+      "id": "auto-city-ohgq0n",
+      "cover": "ref-real-aeb50485a9105e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лотон|США",
+      "id": "auto-city-1e56rv0",
+      "cover": "ref-real-11fcabc4656c35",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Льюистон|США",
+      "id": "auto-city-uocum9",
+      "cover": "ref-real-6800cc60cce0ef",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Льюистаун|США",
+      "id": "auto-city-qinfwe",
+      "cover": "ig-c0601-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Линкольн|США",
+      "id": "auto-city-ciywt2",
+      "cover": "ref-real-31ed74418c51f6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Литл-Рок|США",
+      "id": "auto-city-89p9d3",
+      "cover": "ref-real-387ad12e5aa6f6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Логан|США",
+      "id": "auto-city-v8lnjp",
+      "cover": "ref-real-fec7aa26f927fc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лонгвью|США",
+      "id": "auto-city-6w4cgv",
+      "cover": "ref-real-7bec999b45a9b0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лос Анджелес|США",
+      "id": "auto-city-1mqnxqd",
+      "cover": "ref-real-928f4a51be79da",
+      "text": "Реальный Hollywood Sign — знаменитые белые буквы на склоне холма в Лос-Анджелесе. Игра использует узнаваемый образ как шутливую замену текста.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лаббок|США",
+      "id": "auto-city-xhj337",
+      "cover": "ref-real-9a92643a3992e9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лафкин|США",
+      "id": "auto-city-ly66ak",
+      "cover": "ref-real-85e75547e8923e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Марион|США",
+      "id": "auto-city-tnzbhb",
+      "cover": "ref-real-d14a3e3dc83431",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мэрисвилл|США",
+      "id": "auto-city-92k7j6",
+      "cover": "ref-real-46ee33191c6ba6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мэривилл|США",
+      "id": "auto-city-1sp0b1x",
+      "cover": "ref-real-e8adccc977330f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Масон Сити|США",
+      "id": "auto-city-1p2yqxf",
+      "cover": "ref-real-ff522c774d315d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мак-Алестер|США",
+      "id": "auto-city-1qnv3hp",
+      "cover": "ref-real-dea3749bc7158b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мак-Аллен|США",
+      "id": "auto-city-5r60wv",
+      "cover": "ref-real-5bae14e8d4c588",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мак-Кук|США",
+      "id": "auto-city-k23mgs",
+      "cover": "ref-real-1df5de37bcc0a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Медфорд|США",
+      "id": "auto-city-1jsti2n",
+      "cover": "ref-real-3258b17d5eb8f4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Майлс-Сити|США",
+      "id": "auto-city-1k9ujb7",
+      "cover": "ref-real-adee2988c765ab",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мизула|США",
+      "id": "auto-city-12n755b",
+      "cover": "ref-real-4bc824a993c1af",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Митчелл|США",
+      "id": "auto-city-1bjhih8",
+      "cover": "ref-real-b5aed3da0dc014",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Моаб|США",
+      "id": "auto-city-1t1wuff",
+      "cover": "ref-real-b843c4efb0b35b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мобридж|США",
+      "id": "auto-city-qd2mxf",
+      "cover": "ref-real-fa9f44a030b1cb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Модесто|США",
+      "id": "auto-city-18cit4s",
+      "cover": "ref-real-5608d1e639b30b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мохаве|США",
+      "id": "auto-city-jwkffs",
+      "cover": "ref-real-0e614d36b86dae",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Молийн|США",
+      "id": "auto-city-1y1vkdp",
+      "cover": "ig-c0625-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монро|США",
+      "id": "auto-city-czv6yz",
+      "cover": "ref-real-49060863a2f644",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монтроз|США",
+      "id": "auto-city-2g0exg",
+      "cover": "ref-real-d3fb8cff705bb6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нампа|США",
+      "id": "auto-city-1s3e090",
+      "cover": "ref-real-3e1ee7fc6889be",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Накитош|США",
+      "id": "auto-city-1lijcwl",
+      "cover": "ref-real-b631329fffd05d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Новий Орлеан|США",
+      "id": "auto-city-xonbuj",
+      "cover": "ref-real-5e475949620d0f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ньюпорт|США",
+      "id": "auto-city-1ctx38e",
+      "cover": "ref-real-39b3e1f2b95836",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ногалес|США",
+      "id": "auto-city-1ek0kgn",
+      "cover": "ref-real-155fe143244858",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Норфолк|США",
+      "id": "auto-city-2druki",
+      "cover": "ref-real-470be5669b2a19",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Норс Плэйтт|США",
+      "id": "auto-city-1tw6520",
+      "cover": "ref-real-293e9ad6c55590",
+      "text": "Golden Spike Tower находится у большого железнодорожного двора Bailey Yard в Норт-Платте, Небраска. Башня позволяет обозревать территорию сортировочной станции.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Окланд|США",
+      "id": "auto-city-16sh5to",
+      "cover": "ref-real-36f0823c0999e4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Одесса|США",
+      "id": "auto-city-lqf6ab",
+      "cover": "ref-real-f52b08ad8386cc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Огден|США",
+      "id": "auto-city-gbowoz",
+      "cover": "ref-real-c7574b3cd05e74",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Оклахома|США",
+      "id": "auto-city-sqoevi",
+      "cover": "ref-real-ebed3bda76b289",
+      "text": "Devon Energy Center — одна из определяющих высотных доминант центра Оклахома-Сити. Стеклянный фасад и гранёное завершение делают башню узнаваемой.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Олимпия|США",
+      "id": "auto-city-fa7osl",
+      "cover": "ref-real-cb512d3a3c2c6a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Омаха|США",
+      "id": "auto-city-1lezi27",
+      "cover": "ref-real-e6351e8713ff05",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Омак|США",
+      "id": "auto-city-1htmz8e",
+      "cover": "ref-real-b6282b58e35c74",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Онтарио|США",
+      "id": "auto-city-ofuznj",
+      "cover": "ig-c0642-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Отамва|США",
+      "id": "auto-city-1vfl8w0",
+      "cover": "ig-c0643-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Окснард|США",
+      "id": "auto-city-tq4nay",
+      "cover": "ref-real-b07b97cc8934da",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пейдж|США",
+      "id": "auto-city-13tom19",
+      "cover": "ref-real-08efadbbd39989",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пендлтон|США",
+      "id": "auto-city-1gtqjfb",
+      "cover": "ref-real-e07175359d5979",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пеория|США",
+      "id": "auto-city-sw1mrh",
+      "cover": "ig-c0647-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Филлипсбург|США",
+      "id": "auto-city-1f4a5sb",
+      "cover": "ref-real-8df64b9609a493",
+      "text": "Здание суда округа Филлипс в Канзасе — исторический каменный административный корпус с колоннами на углах и классическими пропорциями.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Финикс|США",
+      "id": "auto-city-i6kzpm",
+      "cover": "ref-real-b42cf11cb244cb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пирр|США",
+      "id": "auto-city-rjponl",
+      "cover": "ref-real-0ad7d8b5582e09",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пайн Блафф|США",
+      "id": "auto-city-1i24lzn",
+      "cover": "ref-real-bcb21d9467e54c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пиоче|США",
+      "id": "auto-city-6xg7vf",
+      "cover": "ig-c0652-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Питсберг|США",
+      "id": "auto-city-1oibp87",
+      "cover": "ref-real-bfc06649e9e3fa",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Покателло|США",
+      "id": "auto-city-dh4qde",
+      "cover": "ig-c0654-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Поплар Блаф|США",
+      "id": "auto-city-1hewjhx",
+      "cover": "ref-real-191240937d0de4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Порт-Анджелес|США",
+      "id": "auto-city-bj2ov5",
+      "cover": "ref-real-e434b1e3f3f485",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Портланд|США",
+      "id": "auto-city-kancor",
+      "cover": "ref-real-7e106004197cff",
+      "text": "Steel Bridge — настоящий двухъярусный железнодорожно-автомобильный мост в Портленде, Орегон, с характерными высокими металлическими башнями подъёмного пролёта.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Прайс|США",
+      "id": "auto-city-agexpf",
+      "cover": "ig-c0658-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Прово|США",
+      "id": "auto-city-1exrhsz",
+      "cover": "ref-real-0ad8b34cb7f483",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пуэбло|США",
+      "id": "auto-city-dsufy3",
+      "cover": "ref-real-d840988a6b8bec",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Куинси|США",
+      "id": "auto-city-1ukalrb",
+      "cover": "ref-real-1fa21f454f7c8d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рангели|США",
+      "id": "auto-city-1hw8qi8",
+      "cover": "ig-c0662-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рапид-Сити|США",
+      "id": "auto-city-1rb9g5p",
+      "cover": "ref-real-ae2d255740abcf",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ратон|США",
+      "id": "auto-city-1ko2xer",
+      "cover": "ref-real-d4cb95fb03a084",
+      "text": "Исторический вокзал Ратона в Нью-Мексико узнаётся по светлому корпусу в стиле Mission Revival, красной крыше и башне.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Роулинс|США",
+      "id": "auto-city-1u8qtsi",
+      "cover": "ref-real-849ccd4fab910f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Реддинг|США",
+      "id": "auto-city-o5emcp",
+      "cover": "ref-real-27a987bc7ab1a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рено|США",
+      "id": "auto-city-1mrj3ly",
+      "cover": "ref-real-6f4f61b13e01ff",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ривертон|США",
+      "id": "auto-city-8qg128",
+      "cover": "ref-real-6eadc75c5a9dd2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рок-Спрингс|США",
+      "id": "auto-city-14dbaxe",
+      "cover": "ref-real-f6ea76bd9f64cb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рокфорд|США",
+      "id": "auto-city-1miewpq",
+      "cover": "ref-real-29bf645af8de30",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ролла|США",
+      "id": "auto-city-8p08lg",
+      "cover": "ref-real-8e913d7914e638",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Розуэлл|США",
+      "id": "auto-city-ijg5mt",
+      "cover": "ref-real-730943915909a7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сакрамента|США",
+      "id": "auto-city-1vb7e9l",
+      "cover": "ref-real-4c44b9904a5d52",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сейлем|США",
+      "id": "auto-city-101ulxh",
+      "cover": "ref-real-0f13f2940613e9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Салайна|США",
+      "id": "auto-city-1kmdno0",
+      "cover": "ref-real-25843a1d8e13e9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Салмон|США",
+      "id": "auto-city-1f1ck4l",
+      "cover": "ref-real-403a16d18839ec",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Солт Лейк Сити|США",
+      "id": "auto-city-h3t0v2",
+      "cover": "ref-real-1ffeb23e96cd52",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан-Анджело|США",
+      "id": "auto-city-15oxe0o",
+      "cover": "ref-real-1378407e713d67",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан Антонио|США",
+      "id": "auto-city-z8cjw",
+      "cover": "ref-real-b490e751fe20b1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан Диего|США",
+      "id": "auto-city-3bvacm",
+      "cover": "ref-real-7a41845023e60d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан Франсиско|США",
+      "id": "auto-city-7cwz61",
+      "cover": "ref-real-55d156d2c98ac1",
+      "text": "Golden Gate Bridge соединяет Сан-Франциско с округом Марин через пролив Золотые Ворота. Красно-оранжевые башни и подвесные тросы образуют знаменитый силуэт.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан Хозе|США",
+      "id": "auto-city-1kwhu01",
+      "cover": "ig-c0683-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сандпойнт|США",
+      "id": "auto-city-o9djrb",
+      "cover": "ref-real-87140ec9144991",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Санта-Круз|США",
+      "id": "auto-city-1oh5sof",
+      "cover": "ref-real-96b5efdd0bcdf4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Санта-Фе|США",
+      "id": "auto-city-19yvtls",
+      "cover": "ig-c0686-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Санта-Мария|США",
+      "id": "auto-city-1634u9q",
+      "cover": "ref-real-0d850594b18cc4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Скотсблаф|США",
+      "id": "auto-city-1r42evy",
+      "cover": "ref-real-2b75c8acf15373",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шеридан|США",
+      "id": "auto-city-e2wv86",
+      "cover": "ref-real-9b500efc0e2e52",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шоу Лоу|США",
+      "id": "auto-city-19vojcx",
+      "cover": "ref-real-f99bdf73a81ba8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шривпорт|США",
+      "id": "auto-city-1fenrmz",
+      "cover": "ref-real-0dd588aecbe8e4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сидни|США",
+      "id": "auto-city-1x233ra",
+      "cover": "ref-real-ff8616d3bc2644",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сиера Виста|США",
+      "id": "auto-city-rxtwxv",
+      "cover": "ig-c0694-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Су-Сити|США",
+      "id": "auto-city-s720wc",
+      "cover": "ref-real-01c0a2c2cbec97",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Су-Фолс|США",
+      "id": "auto-city-1nenkkx",
+      "cover": "ref-real-4d2e43736e6500",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сокорро|США",
+      "id": "auto-city-8iu0fj",
+      "cover": "ref-real-75be97c9a33376",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Спирфиш|США",
+      "id": "auto-city-153iqj4",
+      "cover": "ref-real-4dae2170e4faa8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Спокан|США",
+      "id": "auto-city-1a9o0o5",
+      "cover": "ref-real-47a4773681f675",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Спрингдейл|США",
+      "id": "auto-city-12bocj1",
+      "cover": "ig-c0700-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Спрингфилд|США",
+      "id": "auto-city-t0yqvx",
+      "cover": "ref-real-3595b846224298",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сент-Джордж|США",
+      "id": "auto-city-1sgz6wq",
+      "cover": "ref-real-98ae2d909bf9c5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сент-Джозеф|США",
+      "id": "auto-city-dcofg4",
+      "cover": "ref-real-575f6edc724560",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сейнт Луис|США",
+      "id": "auto-city-a9q35p",
+      "cover": "ref-real-825cd48574c3d3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Стимбот-Спрингс|США",
+      "id": "auto-city-hpwehs",
+      "cover": "ref-real-58e49db7db867f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Стерлинг|США",
+      "id": "auto-city-1vjttiv",
+      "cover": "ref-real-55beeaee7aee67",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Стоктон|США",
+      "id": "auto-city-1k1u7ue",
+      "cover": "ref-real-a43accacde499d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Такома|США",
+      "id": "auto-city-1pfs2ag",
+      "cover": "ref-real-73952aa19da0ca",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тексаркана|США",
+      "id": "auto-city-17f5ntl",
+      "cover": "ref-real-279d4ae6cf6cf2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Далз|США",
+      "id": "auto-city-rg0n8s",
+      "cover": "ref-real-a4e4b7ce17852d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Томпсон-Фолс|США",
+      "id": "auto-city-g4zoz8",
+      "cover": "ref-real-dc427900bebcb9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тонопа|США",
+      "id": "auto-city-1g9y5de",
+      "cover": "ref-real-a1b8de33533b22",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Топика|США",
+      "id": "auto-city-159kwer",
+      "cover": "ref-real-0d471b49d91433",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Траки|США",
+      "id": "auto-city-1n9mr2w",
+      "cover": "ref-real-bdd7afc75106af",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тусон|США",
+      "id": "auto-city-1xr5rb",
+      "cover": "ref-real-b7e573c14c417d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тукумкари|США",
+      "id": "auto-city-qlkx4m",
+      "cover": "ref-real-6d51caba20bbaf",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Талса|США",
+      "id": "auto-city-1ivqnau",
+      "cover": "ref-real-00bbd308682646",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Туин-Фолс|США",
+      "id": "auto-city-1cti59x",
+      "cover": "ref-real-2df58bbd4e707c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тайлер|США",
+      "id": "auto-city-ustlj9",
+      "cover": "ig-c0720-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юкайа|США",
+      "id": "auto-city-1pleaix",
+      "cover": "ref-real-1e55223ef4b1e0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Валентайн|США",
+      "id": "auto-city-1r5xrgx",
+      "cover": "ref-real-c6c2d3ef6c6264",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ван-Хорн|США",
+      "id": "auto-city-1lvphem",
+      "cover": "ref-real-ddbbf47965a854",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ванкувер|США",
+      "id": "auto-city-47o4ov",
+      "cover": "ref-real-c72d72b0ae0a0f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вернал|США",
+      "id": "auto-city-3jwzzd",
+      "cover": "ref-real-09560cb193e61d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Виктория|США",
+      "id": "auto-city-cq215n",
+      "cover": "ref-real-990ec2a1641735",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уэйко|США",
+      "id": "auto-city-r1fpu3",
+      "cover": "ref-real-f9484326fcef94",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уотерлу|США",
+      "id": "auto-city-bwukym",
+      "cover": "ref-real-02fa062e3773e4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уотертаун|США",
+      "id": "auto-city-12uwf9q",
+      "cover": "ref-real-ccc5e2c8fc7388",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уэнатчи|США",
+      "id": "auto-city-bhv8oa",
+      "cover": "ref-real-8f626275c8686f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уичито|США",
+      "id": "auto-city-mz2slq",
+      "cover": "ref-real-72d72860b4e5af",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уичито-Фолс|США",
+      "id": "auto-city-1rhqvnl",
+      "cover": "ig-c0732-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уиннемакка|США",
+      "id": "auto-city-a05vm6",
+      "cover": "ref-real-005741e7c736db",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Винер|США",
+      "id": "auto-city-hwwhjw",
+      "cover": "ref-real-a7fee5b94edd69",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Винслов|США",
+      "id": "auto-city-dabcdt",
+      "cover": "ref-real-fb4fa390583283",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вудуард|США",
+      "id": "auto-city-1lsw38e",
+      "cover": "ref-real-1bddea075125fe",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Якима|США",
+      "id": "auto-city-6zglhb",
+      "cover": "ref-real-7d6dd6a673a992",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Янктон|США",
+      "id": "auto-city-17r9vkv",
+      "cover": "ref-real-66f7a8c4203a97",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юма|США",
+      "id": "auto-city-27jn7q",
+      "cover": "ig-c0739-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ла-Корунья|Испания",
+      "id": "auto-city-489c4",
+      "cover": "ref-real-54efd044526b1e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ольборг|Дания",
+      "id": "auto-city-17w8csm",
+      "cover": "ref-real-8a121713c01503",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Орхус|Дания",
+      "id": "auto-city-1dcfq20",
+      "cover": "ig-c0745-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Абердин|Великобритания",
+      "id": "auto-city-mdb4x9",
+      "cover": "ref-real-be595f88202f87",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аяччо|Франция",
+      "id": "auto-city-49122q",
+      "cover": "ref-real-f9d4c760729fa7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Акюрейри|Исландия",
+      "id": "auto-city-1cvdjix",
+      "cover": "ref-real-1cb30c76ba6392",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Альбасете|Испания",
+      "id": "auto-city-kn6bbo",
+      "cover": "ref-real-7be1265f459893",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Альхесирас|Испания",
+      "id": "auto-city-bxtfbc",
+      "cover": "ref-real-e11989e16b42dc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Альмарас|Испания",
+      "id": "auto-city-1g0mc6h",
+      "cover": "ref-real-5ccc8b6bcd5113",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Альмерия|Испания",
+      "id": "auto-city-1fluo2i",
+      "cover": "ref-real-0b03a7c490bd27",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Алта|Норвегия",
+      "id": "auto-city-1jhwvcm",
+      "cover": "ref-real-7b2cec50d3865b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Анкона|Италия",
+      "id": "auto-city-bl6hib",
+      "cover": "ref-real-ca93212a4d921d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Анденес|Норвегия",
+      "id": "auto-city-oguj6e",
+      "cover": "ig-c0756-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Антверпен|Бельгия",
+      "id": "auto-city-81w7k9",
+      "cover": "ref-real-d3dea87cf57ded",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аргостолион|Греция",
+      "id": "auto-city-173lgai",
+      "cover": "ref-real-72246b12699f72",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Арвидсъяур|Швеция",
+      "id": "auto-city-whs9dw",
+      "cover": "ref-real-67e18d9d79cfd8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Атина|Греция",
+      "id": "auto-city-rmq7x",
+      "cover": "ig-c0760-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бакэу|Румыния",
+      "id": "auto-city-ssuww4",
+      "cover": "ref-real-9af558c004f02f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бадахос|Испания",
+      "id": "auto-city-1m8z9f0",
+      "cover": "ref-real-4aeb2393af49df",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Байлен|Испания",
+      "id": "auto-city-13um200",
+      "cover": "ref-real-fea08f499de6ae",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Баня-Лука|Босния и Герцеговина",
+      "id": "auto-city-12tgkgi",
+      "cover": "ref-real-d3e288ca966e89",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Банска-Бистрица|Словакия",
+      "id": "auto-city-ts94by",
+      "cover": "ref-real-45a207c833fb24",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Барселон|Испания",
+      "id": "auto-city-135wj7s",
+      "cover": "ref-real-c21e2ea8bff991",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бари|Италия",
+      "id": "auto-city-1ypz26i",
+      "cover": "ref-real-6ecc01f02ebdab",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бастия|Франция",
+      "id": "auto-city-1350q0w",
+      "cover": "ref-real-054bc911cf772b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Байонна|Франция",
+      "id": "auto-city-uvo1v1",
+      "cover": "ref-real-5acc86925bd1f5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бежа|Португалия",
+      "id": "auto-city-1uqhrdm",
+      "cover": "ref-real-c2bf80df58c6a8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Белград|Сербия",
+      "id": "auto-city-ries49",
+      "cover": "ref-real-aac89a8b139177",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Берген|Норвегия",
+      "id": "auto-city-7metw8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Берн|Швейцария",
+      "id": "auto-city-wfhcf7",
+      "cover": "ref-real-0b4a0cf6569d70",
+      "text": "Федеральный дворец — здание швейцарского парламента в Берне. Его зелёный купол заметен в городском силуэте.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Белосток|Польша",
+      "id": "auto-city-1bfo6vd",
+      "cover": "ref-real-07fadc4b5c9cf7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бихач|Босния и Герцеговина",
+      "id": "auto-city-1y7t65p",
+      "cover": "ref-real-6aaa593d7a283b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Биело-Поле|Черногория",
+      "id": "auto-city-4rooun",
+      "cover": "ref-real-b797658a978ab7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бильбао|Испания",
+      "id": "auto-city-1runo6a",
+      "cover": "ref-real-b39a9d99e09bb0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бирмингем|Великобритания",
+      "id": "auto-city-1v07gvo",
+      "cover": "ref-real-2e4761bbc81fd6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Битола|Северная Македония",
+      "id": "auto-city-1lsryjr",
+      "cover": "ref-real-749c4a9997bcc5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Блёндюоус|Исландия",
+      "id": "auto-city-1avig47",
+      "cover": "ref-real-86e67042409033",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Будё|Норвегия",
+      "id": "auto-city-1avo792",
+      "cover": "ref-real-54b727310e00f1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Болонья|Италия",
+      "id": "auto-city-15a7enj",
+      "cover": "ref-real-44be9fe0bcc022",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бонифачо|Франция",
+      "id": "auto-city-ntfpkc",
+      "cover": "ref-real-bbcd9563aa2af4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бордо|Франция",
+      "id": "auto-city-7m076e",
+      "cover": "ref-real-3f4b5ff97ac6a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Боргарнес|Исландия",
+      "id": "auto-city-2fn7bo",
+      "cover": "ref-real-c37bbca1a13027",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бурленге|Швеция",
+      "id": "auto-city-15la58u",
+      "cover": "ref-real-79572a28dcac7c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бурж|Франция",
+      "id": "auto-city-31tbm9",
+      "cover": "ref-real-0620ff9f037155",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Братислава|Словакия",
+      "id": "auto-city-1j97ewn",
+      "cover": "ref-real-6e22edc87ebf5a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Брашов|Румыния",
+      "id": "auto-city-1uj3t3e",
+      "cover": "ig-c0790-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бремен|Германия",
+      "id": "auto-city-1ejc6pj",
+      "cover": "ig-c0791-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Брест|Франция",
+      "id": "auto-city-1d0rm1a",
+      "cover": "ref-real-93d3b87fc903d8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Брно|Чехия",
+      "id": "auto-city-3y3s8t",
+      "cover": "ref-real-778e534c44a290",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Брисел|Бельгия",
+      "id": "auto-city-lyhv70",
+      "cover": "ig-c0794-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Букурешт|Румыния",
+      "id": "auto-city-2lhvdt",
+      "cover": "ig-c0795-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Будапешт|Венгрия",
+      "id": "auto-city-dc2fzx",
+      "cover": "ref-real-8676ec350c4462",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бургас|Болгария",
+      "id": "auto-city-po0n1p",
+      "cover": "ref-real-9e482ad6b5ea00",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Бургос|Испания",
+      "id": "auto-city-17nhe1r",
+      "cover": "ref-real-fcf6c0c2b01ec0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кальяри|Италия",
+      "id": "auto-city-y94wp9",
+      "cover": "ig-c0799-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кале|Франция",
+      "id": "auto-city-14ohenl",
+      "cover": "ref-real-b4cfddd7f8e844",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кальви|Франция",
+      "id": "auto-city-1cehjw4",
+      "cover": "ref-real-4d1726b5dbdbab",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кембридж|Великобритания",
+      "id": "auto-city-1xchsp8",
+      "cover": "ref-real-a74cff44779bc9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кардифф|Великобритания",
+      "id": "auto-city-10r4xzk",
+      "cover": "ref-real-0300235d24ff8b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карлайл|Великобритания",
+      "id": "auto-city-1ir9t4d",
+      "cover": "ref-real-d43a6f28a6a9a2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кассино|Италия",
+      "id": "auto-city-1uzne8q",
+      "cover": "ref-real-57486dc27395c8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Катания|Италия",
+      "id": "auto-city-1gzaqy5",
+      "cover": "ref-real-a57fe72b0a0f7f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Катандзаро|Италия",
+      "id": "auto-city-pfw8xp",
+      "cover": "ref-real-c3e35be2d73775",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Чернаводэ|Румыния",
+      "id": "auto-city-nccmtn",
+      "cover": "ig-c0808-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ханья|Греция",
+      "id": "auto-city-jsn1pr",
+      "cover": "ref-real-b0f1e9d38d5ba4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хиос|Греция",
+      "id": "auto-city-cep38m",
+      "cover": "ref-real-06e2916dda6f32",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сьюдад-Реаль|Испания",
+      "id": "auto-city-hgopeb",
+      "cover": "ref-real-528d862bf1f711",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сиво|Франция",
+      "id": "auto-city-p9hzfy",
+      "cover": "ref-real-ee6f373719ceb7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Клермон-Ферран|Франция",
+      "id": "auto-city-boi3vt",
+      "cover": "ref-real-886f55174344ac",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Клуж-Напока|Румыния",
+      "id": "auto-city-1t6cpoi",
+      "cover": "ref-real-1251d990ae7043",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Коимбра|Португалия",
+      "id": "auto-city-1sznutx",
+      "cover": "ref-real-2527fa35191b52",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Констанца|Румыния",
+      "id": "auto-city-1e3e1nc",
+      "cover": "ref-real-a85f5111ff9d3b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Крайова|Румыния",
+      "id": "auto-city-17w7zwa",
+      "cover": "ref-real-348a041056a298",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кордова|Испания",
+      "id": "auto-city-1msfq7p",
+      "cover": "ref-real-e49bbafc387583",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Калараш|Румыния",
+      "id": "auto-city-1q12hp6",
+      "cover": "ref-real-b383bd029b4e6d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Даугавпилс|Латвия",
+      "id": "auto-city-lahf6g",
+      "cover": "ref-real-14698059d77161",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дебрецен|Венгрия",
+      "id": "auto-city-mi2tu8",
+      "cover": "ref-real-e6f788d85d7fa8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дижон|Франция",
+      "id": "auto-city-1ogg0ly",
+      "cover": "ref-real-e4fed3582c8763",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Думбос|Норвегия",
+      "id": "auto-city-11z1432",
+      "cover": "ref-real-5651733a90d812",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дортмунд|Германия",
+      "id": "auto-city-18nmt71",
+      "cover": "ref-real-5e869c4a6eb5a0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дувр|Великобритания",
+      "id": "auto-city-1oc2jf9",
+      "cover": "ref-real-139ac224d97388",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дрезден|Германия",
+      "id": "auto-city-2s4bdp",
+      "cover": "ref-real-53cce1779454f4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дуйсбург|Германия",
+      "id": "auto-city-1jtepsf",
+      "cover": "ref-real-a5d979863dce0a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дуррес|Албания",
+      "id": "auto-city-1rs61y4",
+      "cover": "ref-real-d0b8f5038491a9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дюссельдорф|Германия",
+      "id": "auto-city-2wysu9",
+      "cover": "ref-real-00107ac411a5db",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эдирне|Турция",
+      "id": "auto-city-101rvn2",
+      "cover": "ref-real-7d7fb369086f22",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эйильсстадир|Исландия",
+      "id": "auto-city-khz2k2",
+      "cover": "ref-real-d62cab96a552dc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эйндховен|Нидерланды",
+      "id": "auto-city-9v9qv4",
+      "cover": "ref-real-5a2824d6bd8569",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ехидо|Испания",
+      "id": "auto-city-1gpofd5",
+      "cover": "ref-real-a9550fbe6687c2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ерфурт|Германия",
+      "id": "auto-city-ng74av",
+      "cover": "ig-c0835-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эсбьерг|Дания",
+      "id": "auto-city-193sefi",
+      "cover": "ref-real-5b630ddcb44298",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фалун|Швеция",
+      "id": "auto-city-xlaiuq",
+      "cover": "ref-real-e51cb851066a75",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фару|Португалия",
+      "id": "auto-city-fydz4h",
+      "cover": "ref-real-4cfc3c2d5c281c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Филикстоу|Великобритания",
+      "id": "auto-city-1wydhn",
+      "cover": "ref-real-c0c070c6c267eb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фиери|Албания",
+      "id": "auto-city-n15o1q",
+      "cover": "ref-real-f508aaab4e6a60",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фиренца|Италия",
+      "id": "auto-city-11ub3rv",
+      "cover": "ig-c0841-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фредериксхавн|Дания",
+      "id": "auto-city-pu2yh4",
+      "cover": "ig-c0843-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Галац|Румыния",
+      "id": "auto-city-1e8bflf",
+      "cover": "ref-real-719884bf49d9f4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гданьск|Польша",
+      "id": "auto-city-zxj2gq",
+      "cover": "ref-real-ff51fbc65ca53b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гедсер|Дания",
+      "id": "auto-city-1xar46x",
+      "cover": "ref-real-c6414e7c22ecb0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Генуа|Италия",
+      "id": "auto-city-sxj2zv",
+      "cover": "ig-c0847-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Женева|Швейцария",
+      "id": "auto-city-1cupxj",
+      "cover": "ref-real-014296fdda1f1f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хихон|Испания",
+      "id": "auto-city-trvlko",
+      "cover": "ref-real-310938e3f0aebf",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Глазга|Великобритания",
+      "id": "auto-city-pusdjc",
+      "cover": "ref-real-6e8ff2b2ddd47f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Голфеш|Франция",
+      "id": "auto-city-1gwpme8",
+      "cover": "ig-c0851-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гранада|Испания",
+      "id": "auto-city-bomgtp",
+      "cover": "ref-real-a3711246f71bf7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Грац|Австрия",
+      "id": "auto-city-1pldaha",
+      "cover": "ref-real-396699c23dcc2b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гримсби|Великобритания",
+      "id": "auto-city-1czl6pj",
+      "cover": "ref-real-de1f3a6b322cbb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гронинген|Нидерланды",
+      "id": "auto-city-1ukvndc",
+      "cover": "ref-real-5f638d5e1009ba",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гуарда|Португалия",
+      "id": "auto-city-9puhos",
+      "cover": "ref-real-24cea49196d5be",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Евле|Швеция",
+      "id": "auto-city-3kug1u",
+      "cover": "ref-real-8603746874ec37",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гётеборг|Швеция",
+      "id": "auto-city-1e0i8ma",
+      "cover": "ref-real-380df311603313",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гамар|Норвегия",
+      "id": "auto-city-7jlwuu",
+      "cover": "ref-real-a5e657e20363c4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ганновер|Германия",
+      "id": "auto-city-4fiwol",
+      "cover": "ig-c0860-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хапаранда|Швеция",
+      "id": "auto-city-1rdtzq",
+      "cover": "ref-real-cc1e8817858773",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хельсингборг|Швеция",
+      "id": "auto-city-1db0qhh",
+      "cover": "ref-real-5f4311eb0e8507",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хиртсхальс|Дания",
+      "id": "auto-city-1yf6jy4",
+      "cover": "ref-real-6657246e1f84ce",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хоннингсвог|Норвегия",
+      "id": "auto-city-1uzan9o",
+      "cover": "ref-real-fad4466d5f35bd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уэльва|Испания",
+      "id": "auto-city-7w495q",
+      "cover": "ref-real-603f16500b65d7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хунедоара|Румыния",
+      "id": "auto-city-o5uwlt",
+      "cover": "ig-c0866-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хусавик|Исландия",
+      "id": "auto-city-jwkkc8",
+      "cover": "ref-real-eea57cc793b5dc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ясси|Румыния",
+      "id": "auto-city-pys06q",
+      "cover": "ig-c0868-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Инзбрук|Австрия",
+      "id": "auto-city-zvbdrx",
+      "cover": "ref-real-5090f17365383b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Янина|Греция",
+      "id": "auto-city-on4v5n",
+      "cover": "ref-real-8ad78d4addda94",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Irakleio|Греция",
+      "id": "auto-city-31y7tm",
+      "cover": "ig-c0871-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ивало|Финляндия",
+      "id": "auto-city-knum0p",
+      "cover": "ref-real-f2821b239fd28d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Йоэнсуу|Финляндия",
+      "id": "auto-city-zn11lg",
+      "cover": "ref-real-ed826708b414e8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Йювяскюля|Финляндия",
+      "id": "auto-city-y0ng43",
+      "cover": "ref-real-f234c31ddc6cfd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Йёнчёпинг|Швеция",
+      "id": "auto-city-1huvre7",
+      "cover": "ref-real-ae63dbf72a60a7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каяани|Финляндия",
+      "id": "auto-city-yf0im4",
+      "cover": "ref-real-6f950bafb78700",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каламата|Греция",
+      "id": "auto-city-18tjn2f",
+      "cover": "ref-real-e3715524595c17",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Калининград|Россия",
+      "id": "auto-city-pszke8",
+      "cover": "ref-real-a09cf214cd0eac",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Калмар|Швеция",
+      "id": "auto-city-8sk8x8",
+      "cover": "ig-c0879-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каракай|Босния и Герцеговина",
+      "id": "auto-city-b5ehb3",
+      "cover": "ig-c0880-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карлово|Болгария",
+      "id": "auto-city-1ix8ibk",
+      "cover": "ref-real-63de82de4f18f4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карлскруна|Швеция",
+      "id": "auto-city-d2xx87",
+      "cover": "ref-real-1928e5326e369f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карлстад|Швеция",
+      "id": "auto-city-xdx967",
+      "cover": "ref-real-657fecceada37f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кассель|Германия",
+      "id": "auto-city-921e23",
+      "cover": "ref-real-00a4a4b92938ce",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Катовице|Польша",
+      "id": "auto-city-1fg8swi",
+      "cover": "ref-real-50052f032a17a4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Каунас|Литва",
+      "id": "auto-city-1i4yn1x",
+      "cover": "ref-real-aa27a3d350a430",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кавала|Греция",
+      "id": "auto-city-u0h95v",
+      "cover": "ref-real-d4d1b0369277fa",
+      "text": "Камарес — исторический двухъярусный каменный акведук, протянувшийся вдоль центральной части греческого города Кавала.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кеблавик|Исландия",
+      "id": "auto-city-1hs9zb4",
+      "cover": "ref-real-6bdd5fcedc7e53",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Киль|Германия",
+      "id": "auto-city-r9x9oq",
+      "cover": "ref-real-60d32cf9ece6d2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кируна|Швеция",
+      "id": "auto-city-10cu2rd",
+      "cover": "ref-real-8e8f8015212b6f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Клагенфурт-ам-Вёртерзе|Австрия",
+      "id": "auto-city-yjgyq8",
+      "cover": "ref-real-08fd65cebff12a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Клайпеда|Литва",
+      "id": "auto-city-19qi7n0",
+      "cover": "ref-real-93e1ef49ad04ab",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Коккола|Финляндия",
+      "id": "auto-city-slq6v3",
+      "cover": "ref-real-8da04326f574d6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Копер|Словения",
+      "id": "auto-city-j0u2zq",
+      "cover": "ref-real-6b3b8b1cfe56c9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Котка|Финляндия",
+      "id": "auto-city-xe870m",
+      "cover": "ref-real-8ab910454b9b54",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Коувола|Финляндия",
+      "id": "auto-city-1xf6tms",
+      "cover": "ref-real-508afe5800eaf5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Козлодуй|Болгария",
+      "id": "auto-city-p8wkv",
+      "cover": "ref-real-62db8a71c8a9ff",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кошице|Словакия",
+      "id": "auto-city-1zum17",
+      "cover": "ig-c0898-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Крагуевац|Сербия",
+      "id": "auto-city-pv659a",
+      "cover": "ig-c0899-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Краков|Польша",
+      "id": "auto-city-lnxq0l",
+      "cover": "ref-real-835a57e5a7c3ed",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кристиансанн|Норвегия",
+      "id": "auto-city-zfdvve",
+      "cover": "ig-c0901-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кристиансунн|Норвегия",
+      "id": "auto-city-1jgke6h",
+      "cover": "ref-real-1bd7fc00087b2e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кунда|Эстония",
+      "id": "auto-city-19wwjmp",
+      "cover": "ref-real-73285eedbd9ada",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Куопио|Финляндия",
+      "id": "auto-city-ncjxxe",
+      "cover": "ref-real-513aca82204749",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Куусамо|Финляндия",
+      "id": "auto-city-1dn4lh5",
+      "cover": "ref-real-bdc57754b3a233",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Келн|Германия",
+      "id": "auto-city-2gmd12",
+      "cover": "ig-c0906-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Капэнгаген|Дания",
+      "id": "auto-city-12ardbq",
+      "cover": "ig-c0907-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Л’Иль-Рос|Франция",
+      "id": "auto-city-b3ywwu",
+      "cover": "ref-real-cb6200362c45f7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ла-Рошель|Франция",
+      "id": "auto-city-1oybhdp",
+      "cover": "ref-real-d02974de597ee9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лак|Франция",
+      "id": "auto-city-1pet6hq",
+      "cover": "ref-real-cf1cc1efb68af1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лахти|Финляндия",
+      "id": "auto-city-1q60fc6",
+      "cover": "ref-real-4cc6f926c1320f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ламия|Греция",
+      "id": "auto-city-jlj5nw",
+      "cover": "ref-real-8a4919291e05a8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лаппеэнранта|Финляндия",
+      "id": "auto-city-13o5byz",
+      "cover": "ref-real-788274bc7761f7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лариса|Греция",
+      "id": "auto-city-rog5kc",
+      "cover": "ig-c0914-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гавр|Франция",
+      "id": "auto-city-15np5g6",
+      "cover": "ref-real-ae56494a7c07a7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лейпциг|Германия",
+      "id": "auto-city-1nqysta",
+      "cover": "ref-real-85f8e64e9da396",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Леон|Испания",
+      "id": "auto-city-1s83jrm",
+      "cover": "ref-real-c4ac6bf83a4cc9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лиепая|Латвия",
+      "id": "auto-city-8y84w3",
+      "cover": "ref-real-9582bc8f352de5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лилль|Франция",
+      "id": "auto-city-19kx8hu",
+      "cover": "ref-real-71af10f7626754",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лиллехаммер|Норвегия",
+      "id": "auto-city-jrb0gt",
+      "cover": "ref-real-e2eff97108b048",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лимож|Франция",
+      "id": "auto-city-12fzbd0",
+      "cover": "ref-real-87c65f22400cb3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Линчёпинг|Швеция",
+      "id": "auto-city-16g1vyy",
+      "cover": "ref-real-6bd034b63e22b4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Линц|Австрия",
+      "id": "auto-city-17htzd7",
+      "cover": "ref-real-cb2c215f0d8939",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лиссабон|Португалия",
+      "id": "auto-city-jvnx6j",
+      "cover": "ref-real-815f7ddc9cfed4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ливорно|Италия",
+      "id": "auto-city-yfgbi1",
+      "cover": "ref-real-bcf9e2ba85ba43",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Льеж|Бельгия",
+      "id": "auto-city-ftnide",
+      "cover": "ig-c0928-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Любляна|Словения",
+      "id": "auto-city-wid1mn",
+      "cover": "ref-real-3fe1b001a40a9a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Льейда|Испания",
+      "id": "auto-city-ql106u",
+      "cover": "ref-real-65a7815802d0e6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ловийса|Финляндия",
+      "id": "auto-city-dy6na9",
+      "cover": "ref-real-cfb2291dee7a93",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Люблин|Польша",
+      "id": "auto-city-z2mc13",
+      "cover": "ref-real-05982f3a038ab3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Луга|Россия",
+      "id": "auto-city-jqvtsh",
+      "cover": "ig-c0934-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лулео|Швеция",
+      "id": "auto-city-1rzxajp",
+      "cover": "ref-real-b6e607326bb678",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Люксембург|Люксембург",
+      "id": "auto-city-d8kuf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лион|Франция",
+      "id": "auto-city-rs26rp",
+      "cover": "ref-real-39897fac1ae3bb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Магдебург|Германия",
+      "id": "auto-city-1d078xm",
+      "cover": "ref-real-aaf9578ff6d669",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мальмё|Швеция",
+      "id": "auto-city-1q8g8u7",
+      "cover": "ref-real-995c17d4757541",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Манчестер|Великобритания",
+      "id": "auto-city-1vv0wz9",
+      "cover": "ref-real-b273abd71b79c2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мангалия|Румыния",
+      "id": "auto-city-1bny4df",
+      "cover": "ig-c0942-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мангейм|Германия",
+      "id": "auto-city-1os8jbl",
+      "cover": "ref-real-7d831dc7cfc73b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Марибор|Словения",
+      "id": "auto-city-1k91y05",
+      "cover": "ig-c0944-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Марсель|Франция",
+      "id": "auto-city-14krw7c",
+      "cover": "ref-real-f4f32c3d9a1454",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мажейкяй|Литва",
+      "id": "auto-city-17gnoc2",
+      "cover": "ref-real-32bde0ee16620f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mengíbar|Испания",
+      "id": "auto-city-uqjnii",
+      "cover": "ref-real-2faa9db34bc42b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мессина|Италия",
+      "id": "auto-city-skhn5x",
+      "cover": "ref-real-ed83ea7ed72e3d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мец|Франция",
+      "id": "auto-city-8uyzrq",
+      "cover": "ig-c0949-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Миккели|Финляндия",
+      "id": "auto-city-1arycii",
+      "cover": "ref-real-fe493477714cce",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Милан|Италия",
+      "id": "auto-city-1yenwol",
+      "cover": "ref-real-c582aeed314987",
+      "text": "Миланский собор — огромное готическое сооружение в историческом центре Милана, известное множеством шпилей и белым мрамором.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Му-и-Рана|Норвегия",
+      "id": "auto-city-bu44ir",
+      "cover": "ref-real-fed2b0454c8132",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монпелье|Франция",
+      "id": "auto-city-nyrq0i",
+      "cover": "ref-real-b341ad09862427",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мостар|Босния и Герцеговина",
+      "id": "auto-city-53k47v",
+      "cover": "ref-real-c423bf10be7ca2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Мурсия|Испания",
+      "id": "auto-city-sfczw8",
+      "cover": "ref-real-83857244fbb33f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Митилена|Греция",
+      "id": "auto-city-syaq2f",
+      "cover": "ref-real-f028b275011354",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Малага|Испания",
+      "id": "auto-city-sce3kr",
+      "cover": "ref-real-7cc485eb0284fb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Минхен|Германия",
+      "id": "auto-city-4cc5m9",
+      "cover": "ig-c0958-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Наантали|Финляндия",
+      "id": "auto-city-1vac653",
+      "cover": "ref-real-f350987605cdf0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нант|Франция",
+      "id": "auto-city-dgqa7h",
+      "cover": "ref-real-2fc86c3b8b9824",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Неапаль|Италия",
+      "id": "auto-city-ipnzz9",
+      "cover": "ig-c0961-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нарва|Эстония",
+      "id": "auto-city-383snm",
+      "cover": "ig-c0962-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нарвик|Норвегия",
+      "id": "auto-city-90rwlg",
+      "cover": "ref-real-7284832a0b2f7c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Navia|Испания",
+      "id": "auto-city-8llbfa",
+      "cover": "ref-real-cfd927734db548",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ньюкасл|Великобритания",
+      "id": "auto-city-ywcyxn",
+      "cover": "ig-c0965-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ницца|Франция",
+      "id": "auto-city-1nsijxi",
+      "cover": "ref-real-1850fc00c6fbb8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Никшич|Черногория",
+      "id": "auto-city-1r90iju",
+      "cover": "ref-real-dd20c6e2f7adf6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ниш|Сербия",
+      "id": "auto-city-1skju6c",
+      "cover": "ig-c0968-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нови-Сад|Сербия",
+      "id": "auto-city-108u9nu",
+      "cover": "ref-real-51e1430a4ac14a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ново-Место|Словения",
+      "id": "auto-city-1r37f68",
+      "cover": "ref-real-7a437f33d2b004",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нюнесхамн|Швеция",
+      "id": "auto-city-1shh157",
+      "cover": "ref-real-b05b60fb4af38d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нирнберг|Германия",
+      "id": "auto-city-40jg7y",
+      "cover": "ig-c0972-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "O Barco|Испания",
+      "id": "auto-city-1aqbt2n",
+      "cover": "ig-c0973-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Оденсе|Дания",
+      "id": "auto-city-rzu2qt",
+      "cover": "ref-real-591aaec3cb7e2c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ольбия|Италия",
+      "id": "auto-city-1iz1epa",
+      "cover": "ref-real-16e1722bb051ad",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Olhão|Португалия",
+      "id": "auto-city-1umvrj1",
+      "cover": "ref-real-c63c21101e712b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ольштын|Польша",
+      "id": "auto-city-vfyo06",
+      "cover": "ref-real-c8e1fbd98fe93b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Осиек|Хорватия",
+      "id": "auto-city-10nq17z",
+      "cover": "ref-real-816d148481865f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Осла|Норвегия",
+      "id": "auto-city-1qhlxpx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Оснабрюк|Германия",
+      "id": "auto-city-87y746",
+      "cover": "ref-real-8999f8aaeb6152",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Острава|Чехия",
+      "id": "auto-city-1pb09c6",
+      "cover": "ref-real-bd735460698ded",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Оулу|Финляндия",
+      "id": "auto-city-q5vftd",
+      "cover": "ref-real-9baa897ce5245a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Палдиски|Эстония",
+      "id": "auto-city-e70e6c",
+      "cover": "ref-real-e2c6fbaec4e843",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Палермо|Италия",
+      "id": "auto-city-1dtkekm",
+      "cover": "ref-real-ccf87b1ca7620d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Памплона|Испания",
+      "id": "auto-city-f2yzal",
+      "cover": "ref-real-789271615121f9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Паневежис|Литва",
+      "id": "auto-city-17e2h4r",
+      "cover": "ref-real-db573d4dca7022",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Парма|Италия",
+      "id": "auto-city-bk3a1s",
+      "cover": "ref-real-4ca1c1939ef2ea",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Патра|Греция",
+      "id": "auto-city-hqmn6t",
+      "cover": "ig-c0989-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Патрексфьордюр|Исландия",
+      "id": "auto-city-fdauyi",
+      "cover": "ref-real-bd0f76b77e8da6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Перник|Болгария",
+      "id": "auto-city-v7nj2w",
+      "cover": "ref-real-70c39390860d92",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пескара|Италия",
+      "id": "auto-city-cnf754",
+      "cover": "ref-real-d78c87076bd45c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пирдоп|Болгария",
+      "id": "auto-city-symhof",
+      "cover": "ref-real-dee47ab0fec170",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Питешт|Румыния",
+      "id": "auto-city-arf35b",
+      "cover": "ref-real-e8e62ae1dbf3ed",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Плевен|Болгария",
+      "id": "auto-city-1rn3p6y",
+      "cover": "ig-c0995-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пловдив|Болгария",
+      "id": "auto-city-1l42fz1",
+      "cover": "ref-real-584b32cb6c95df",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Плимут|Великобритания",
+      "id": "auto-city-rg22kx",
+      "cover": "ref-real-360a36accf778a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Подгорица|Черногория",
+      "id": "auto-city-im7qdi",
+      "cover": "ref-real-47259a9a1aa66a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ponte de Sor|Португалия",
+      "id": "auto-city-1k0kh4t",
+      "cover": "ref-real-327e1d18539163",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пори|Финляндия",
+      "id": "auto-city-123jao5",
+      "cover": "ref-real-048c128a3fab8d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Порту|Португалия",
+      "id": "auto-city-5p3w50",
+      "cover": "ref-real-69369c0fb853ac",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Порто-Веккьо|Франция",
+      "id": "auto-city-36as9y",
+      "cover": "ref-real-c256f1e3e9c052",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Познань|Польша",
+      "id": "auto-city-1pp0hml",
+      "cover": "ref-real-fe18d6f0e6f9ef",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Прага|Чехия",
+      "id": "auto-city-xg1277",
+      "cover": "ig-c1004-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Приштина|Косово",
+      "id": "auto-city-5g7tr8",
+      "cover": "ref-real-3842fe4013f6e4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Псков|Россия",
+      "id": "auto-city-am6wz6",
+      "cover": "ig-c1006-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пуэртольяно|Испания",
+      "id": "auto-city-cs2173",
+      "cover": "ref-real-605c72eafafa37",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пярну|Эстония",
+      "id": "auto-city-1pumfst",
+      "cover": "ref-real-bb53ada2b44abc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Печ|Венгрия",
+      "id": "auto-city-1cuyjq0",
+      "cover": "ref-real-9163d332e271b6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Реймс|Франция",
+      "id": "auto-city-3pyzpk",
+      "cover": "ig-c1010-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рен|Франция",
+      "id": "auto-city-av9gg7",
+      "cover": "ref-real-757eb343517192",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рейкьявик|Исландия",
+      "id": "auto-city-10dxrv8",
+      "cover": "ref-real-b916a52253d225",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Решица|Румыния",
+      "id": "auto-city-1q37gqe",
+      "cover": "ref-real-31ce487872b3dd",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Риека|Хорватия",
+      "id": "auto-city-1kvl9ss",
+      "cover": "ref-real-5abac2a599d25f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Родос|Греция",
+      "id": "auto-city-1eoz699",
+      "cover": "ref-real-dcac325cb8314d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Роскоф|Франция",
+      "id": "auto-city-1aqo7nc",
+      "cover": "ref-real-f465ddb4e52836",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Росток|Германия",
+      "id": "auto-city-z6p5da",
+      "cover": "ig-c1018-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рованиеми|Финляндия",
+      "id": "auto-city-1wyfmhu",
+      "cover": "ref-real-e05e3aa34573f1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Русе|Болгария",
+      "id": "auto-city-79wcni",
+      "cover": "ig-c1021-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Резекне|Латвия",
+      "id": "auto-city-17shkqo",
+      "cover": "ref-real-d2ae907b45004b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Рига|Латвия",
+      "id": "auto-city-v3x5c0",
+      "cover": "ref-real-0173b719320111",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сент-Альбан-дю-Рон|Франция",
+      "id": "auto-city-690fwp",
+      "cover": "ref-real-aa2fb5eea1a803",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сен-Лоран|Франция",
+      "id": "auto-city-1qk2121",
+      "cover": "ref-real-b5ecc59daf5086",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Саламанка|Испания",
+      "id": "auto-city-8f4h86",
+      "cover": "ref-real-ce22fe2bf09d7a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Зальцбург|Австрия",
+      "id": "auto-city-1p7n6rm",
+      "cover": "ref-real-2cbecf2453fb39",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сантандер|Испания",
+      "id": "auto-city-17soaef",
+      "cover": "ref-real-3907460b3144e8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сараево-Главная|Босния и Герцеговина",
+      "id": "auto-city-14omk43",
+      "cover": "ref-real-f12915af2eb384",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сассари|Италия",
+      "id": "auto-city-fxlnzw",
+      "cover": "ref-real-450a692d8e4df8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сельфосс|Исландия",
+      "id": "auto-city-2kaha8",
+      "cover": "ref-real-de22a71c291143",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сетубал|Португалия",
+      "id": "auto-city-7ij713",
+      "cover": "ref-real-d65b3949a1d1d7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Севиджэ|Испания",
+      "id": "auto-city-po8ksg",
+      "cover": "ref-real-8d1bcd870071a8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шеффилд|Великобритания",
+      "id": "auto-city-1cifw2c",
+      "cover": "ref-real-fa58a066cfe749",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Синеш|Португалия",
+      "id": "auto-city-wcgpev",
+      "cover": "ref-real-b750797509779b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шеллефтео|Швеция",
+      "id": "auto-city-6r8lxq",
+      "cover": "ref-real-f85bd4747a685d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Скопье|Северная Македония",
+      "id": "auto-city-45z2ak",
+      "cover": "ref-real-cb4c4a2b11d1bc",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "София|Болгария",
+      "id": "auto-city-ucbbvh",
+      "cover": "ref-real-bc3c0001955f36",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сория|Испания",
+      "id": "auto-city-o2czc5",
+      "cover": "ref-real-5a22f249165bea",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сосновый Бор|Россия",
+      "id": "auto-city-ty3a52",
+      "cover": "ref-real-ad2a2f640be872",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Саутгемптон|Великобритания",
+      "id": "auto-city-1yeiydy",
+      "cover": "ref-real-2994b5713ec837",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сплит|Хорватия",
+      "id": "auto-city-zb2jxq",
+      "cover": "ref-real-28a6362204814e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ставангер|Норвегия",
+      "id": "auto-city-1frb7fn",
+      "cover": "ref-real-f4b0d323dace82",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Стейнкьер|Норвегия",
+      "id": "auto-city-1mldyn0",
+      "cover": "ref-real-afd5c15ae43eee",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Стокгольм|Швеция",
+      "id": "auto-city-zs6oqg",
+      "cover": "ref-real-a551c5e8cb7a52",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Страсбург|Франция",
+      "id": "auto-city-1dfoyqa",
+      "cover": "ref-real-41140e9a21a21d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Штутгарт|Германия",
+      "id": "auto-city-hpfdz7",
+      "cover": "ref-real-7ff1da05d3d43d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сундсвал|Швеция",
+      "id": "auto-city-b3o12",
+      "cover": "ig-c1048-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Суццара|Италия",
+      "id": "auto-city-psy1mf",
+      "cover": "ref-real-9ab4a4d335d8e7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Свольвер|Норвегия",
+      "id": "auto-city-1c6dyhy",
+      "cover": "ref-real-85ee77c17b3c94",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Суонси|Великобритания",
+      "id": "auto-city-12gg3zg",
+      "cover": "ig-c1051-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Щецин|Польша",
+      "id": "auto-city-6d8y2y",
+      "cover": "ref-real-48cc33778bdd91",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сегед|Венгрия",
+      "id": "auto-city-4oqrrn",
+      "cover": "ref-real-a066e3149aa114",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сёдертелье|Швеция",
+      "id": "auto-city-uqcvmn",
+      "cover": "ref-real-140b5ee27640c1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Таллин|Эстония",
+      "id": "auto-city-1y0lz72",
+      "cover": "ref-real-11dc36083a4212",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тампере|Финляндия",
+      "id": "auto-city-1arom8v",
+      "cover": "ref-real-fec232b0704587",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Таранто|Италия",
+      "id": "auto-city-1d3spc4",
+      "cover": "ref-real-d3fbbec5ae9443",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Таррагона|Испания",
+      "id": "auto-city-1gx70jf",
+      "cover": "ref-real-4a3fc50b68ce68",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тарту|Эстония",
+      "id": "auto-city-1fud7ma",
+      "cover": "ig-c1059-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Текирдаг|Турция",
+      "id": "auto-city-16rt3wd",
+      "cover": "ig-c1060-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Терни|Италия",
+      "id": "auto-city-dv0q85",
+      "cover": "ref-real-7e33767433ed85",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Теруэль|Испания",
+      "id": "auto-city-1h05wel",
+      "cover": "ref-real-ac0706fd4cf69e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Салоники|Греция",
+      "id": "auto-city-5tskob",
+      "cover": "ref-real-144a5e368474ee",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Темишвар|Румыния",
+      "id": "auto-city-rupff8",
+      "cover": "ref-real-db97c168297790",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тиран хот|Албания",
+      "id": "auto-city-yvdb4j",
+      "cover": "ig-c1065-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Торино|Италия",
+      "id": "auto-city-1iqgcyc",
+      "cover": "ig-c1066-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Торнио|Финляндия",
+      "id": "auto-city-1ese2th",
+      "cover": "ref-real-a103be84840713",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тулуза|Франция",
+      "id": "auto-city-1etczfx",
+      "cover": "ref-real-e537e4c0ad93aa",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Травемюнде|Германия",
+      "id": "auto-city-sc1xh8",
+      "cover": "ig-c1069-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Треллеборг|Швеция",
+      "id": "auto-city-1qa7d43",
+      "cover": "ref-real-f6a5afc0ad661c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Триест|Италия",
+      "id": "auto-city-bqcs0r",
+      "cover": "ref-real-285f8f3a21eb23",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Трикала|Греция",
+      "id": "auto-city-le1p29",
+      "cover": "ref-real-cbcf30cff74ba8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тромсё|Норвегия",
+      "id": "auto-city-1lvjtnl",
+      "cover": "ref-real-50454bdccae151",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тронхейм|Норвегия",
+      "id": "auto-city-bqxm6r",
+      "cover": "ref-real-55af82636ca9db",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Турку|Финляндия",
+      "id": "auto-city-1vqd4po",
+      "cover": "ref-real-f08657f40071e6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тузла|Босния и Герцеговина",
+      "id": "auto-city-15dneev",
+      "cover": "ref-real-f543cf8eda7b05",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тыргу-Муреш|Румыния",
+      "id": "auto-city-1z1rbt",
+      "cover": "ref-real-984b512746df19",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Умеа|Швеция",
+      "id": "auto-city-co1tr5",
+      "cover": "ig-c1078-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уппсала|Швеция",
+      "id": "auto-city-15pxdwe",
+      "cover": "ref-real-6d8aaac04e1397",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Утена|Литва",
+      "id": "auto-city-1qm94ub",
+      "cover": "ref-real-77935cbb76d9a3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вааса|Финляндия",
+      "id": "auto-city-1kpsga9",
+      "cover": "ref-real-e4d537c4184415",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вальядолид|Испания",
+      "id": "auto-city-5mqfvi",
+      "cover": "ref-real-b9e9cf782766d5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Валмиера|Латвия",
+      "id": "auto-city-1of80zj",
+      "cover": "ref-real-5a01dbc2130502",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Валенси|Испания",
+      "id": "auto-city-1bl4th1",
+      "cover": "ig-c1084-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Варна|Болгария",
+      "id": "auto-city-t41y3o",
+      "cover": "ref-real-d1c66ce4dc446a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Велико-Тырново|Болгария",
+      "id": "auto-city-71ltl8",
+      "cover": "ref-real-a5188641dc5a5c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Венеция|Италия",
+      "id": "auto-city-6xlh3x",
+      "cover": "ref-real-28483772da194d",
+      "text": "Венецианская базилика Святого Марка известна многоярусным фасадом с арками и византийскими куполами.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вентспилс|Латвия",
+      "id": "auto-city-1ewv4h9",
+      "cover": "ref-real-c52f9bd9356ea0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Верона|Италия",
+      "id": "auto-city-n8stjj",
+      "cover": "ref-real-6e7407b403c336",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Виго|Испания",
+      "id": "auto-city-1t75ca4",
+      "cover": "ref-real-0fbe666c3e59fb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вильярреаль|Испания",
+      "id": "auto-city-1d071s1",
+      "cover": "ref-real-42eb7dcbc88ad6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вилла-Сан-Джованни|Италия",
+      "id": "auto-city-1xveiph",
+      "cover": "ref-real-088aaef9256b70",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вильнюс|Литва",
+      "id": "auto-city-1obtm33",
+      "cover": "ref-real-98888efba4a334",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Влёра|Албания",
+      "id": "auto-city-1hrhawj",
+      "cover": "ref-real-77821af384dec1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Выборг|Россия",
+      "id": "auto-city-1ux7hfp",
+      "cover": "ref-real-d1104e253804b1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вестерос|Швеция",
+      "id": "auto-city-1bs2ltp",
+      "cover": "ref-real-be4d8cd2c9eda8",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Векшё|Швеция",
+      "id": "auto-city-1a186gj",
+      "cover": "ref-real-824ae42d23d594",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Варшава|Польша",
+      "id": "auto-city-130jxsb",
+      "cover": "ref-real-b219b85729d974",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Верльте|Германия",
+      "id": "auto-city-1fn2loc",
+      "cover": "ref-real-60a7c37d62715e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Winsen|Германия",
+      "id": "auto-city-1qgb1ft",
+      "cover": "ig-c1101-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вроцлав|Польша",
+      "id": "auto-city-izypn8",
+      "cover": "ref-real-66e3e1fb08a3aa",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Задар|Хорватия",
+      "id": "auto-city-si7sno",
+      "cover": "ref-real-f6510180b6eb87",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Загреб|Хорватия",
+      "id": "auto-city-bf382f",
+      "cover": "ref-real-c4e894fb4b48d1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сарагоса|Испания",
+      "id": "auto-city-o5dzyu",
+      "cover": "ref-real-432fc05bc0a045",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Зеница|Босния и Герцеговина",
+      "id": "auto-city-l79xed",
+      "cover": "ref-real-f8d80fa9f3d238",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Цирих|Швейцария",
+      "id": "auto-city-1yy6m5h",
+      "cover": "ig-c1107-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Олесун|Норвегия",
+      "id": "auto-city-1xybabs",
+      "cover": "ref-real-0012900536d168",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эвора|Португалия",
+      "id": "auto-city-ytcv0p",
+      "cover": "ref-real-55723a66e3f741",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Исафьордюр|Исландия",
+      "id": "auto-city-1n79mja",
+      "cover": "ref-real-b42a0dd7234da0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Оулафсвик|Исландия",
+      "id": "auto-city-fn10dy",
+      "cover": "ref-real-6543de9a8368c2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Еребро|Швеция",
+      "id": "auto-city-pglc6s",
+      "cover": "ig-c1112-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ерншелдсвик|Швеция",
+      "id": "auto-city-1u9hjoi",
+      "cover": "ig-c1113-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Эстерсунд|Швеция",
+      "id": "auto-city-1mtqimt",
+      "cover": "ref-real-0d1cb0490f23e5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Истанбул|Турция",
+      "id": "auto-city-zpkko",
+      "cover": "ref-real-90d09176d2bc5d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Лодз|Польша",
+      "id": "auto-city-1g7d5fd",
+      "cover": "ig-c1116-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шяуляй|Литва",
+      "id": "auto-city-1pjgd53",
+      "cover": "ref-real-509ce51814dc91",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hollywood|США",
+      "id": "auto-city-1l3l9jt",
+      "cover": "ref-real-2a4860c06dca36",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Иокогама|Япония",
+      "id": "auto-city-14cbegy",
+      "cover": "ref-real-e2aa2b733e29f9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вюрцбург|Германия",
+      "id": "auto-city-1gsynl0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Калифорния|США",
+      "id": "auto-city-15wl91n",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Донкастер|Великобритания",
+      "id": "auto-city-4eafat",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Питерборо|Великобритания",
+      "id": "auto-city-v8bg6r",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ланкастер|США",
+      "id": "auto-city-1h06tuq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Фульда|Германия",
+      "id": "auto-city-1w0e477",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан-Бернардино|США",
+      "id": "auto-city-7da16v",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Милтон-Кинс|Великобритания",
+      "id": "auto-city-l4165z",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Брайтон|Великобритания",
+      "id": "auto-city-lfenyt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Garibaldi|США",
+      "id": "auto-city-1oo9i53",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Acre|Израиль",
+      "id": "auto-city-1oc0nlo",
+      "cover": "ig-c1164-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Jerusalem|Иерусалим • уточнить",
+      "id": "auto-city-1cnw0d4",
+      "cover": "ref-real-2fa097e4243cd6",
+      "text": "Храм Гроба Господня расположен в Христианском квартале Старого города Иерусалима. Его комплекс включает несколько купольных объёмов.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Damascus|Сирия",
+      "id": "auto-city-1nu3l28",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Masyaf|Сирия",
+      "id": "auto-city-xctgta",
+      "cover": "ref-real-1410c561f13748",
+      "text": "Крепость Масиаф находится в одноимённом городе в западной Сирии; каменные стены возвышаются над окружающей застройкой.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Forlì|Италия",
+      "id": "auto-city-puamwe",
+      "cover": "ref-real-2abab09923ff77",
+      "text": "Аббатство Сан-Меркуриале в Форли стоит на Piazza Aurelio Saffi; рядом с храмом возвышается высокая романская колокольня.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Monteriggioni|Италия",
+      "id": "auto-city-z59i4q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Asciano|Италия",
+      "id": "auto-city-efywhz",
+      "cover": "ref-real-c82764b8345039",
+      "text": "Бенедиктинское аббатство расположено на холмах к югу от Сиены; монастырские корпуса окружены лесом.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "San Gimignano|Италия",
+      "id": "auto-city-1j86yre",
+      "cover": "ref-real-622c2e8f691ee7",
+      "text": "Торре-Гросса — высокая каменная башня в историческом центре Сан-Джиминьяно в Тоскане.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vatican City|Ватикан",
+      "id": "auto-city-186nafn",
+      "cover": "ref-real-c33666718b6152",
+      "text": "Сикстинская капелла в Ватикане известна настенными фресками и расписным сводом.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "King of Prussia|США",
+      "id": "auto-city-1v7pkgd",
+      "cover": "ig-c1212-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Havana|Куба",
+      "id": "auto-city-1ebswk",
+      "cover": "ref-real-43ebb134f513ea",
+      "text": "Гаванский собор — барочный храм на Plaza de la Catedral с двумя башнями разной ширины.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Matthew Town|Багамы",
+      "id": "auto-city-1n55t6",
+      "cover": "ig-c1218-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kingston|Ямайка",
+      "id": "auto-city-t4jssa",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nassau|Багамы",
+      "id": "auto-city-c9hpnz",
+      "cover": "ref-real-49a38bd6ee6390",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Port Royal|Ямайка",
+      "id": "auto-city-1xatjad",
+      "cover": "ig-c1221-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Santo António|Сан-Томе и Принсипи",
+      "id": "auto-city-1czocxy",
+      "cover": "ig-c1222-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Baghdad|Ирак",
+      "id": "auto-city-1yws5d6",
+      "cover": "ig-c1224-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "AlUla|Саудовская Аравия",
+      "id": "auto-city-7xu70b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Dahshur|Египет",
+      "id": "auto-city-1qq3elk",
+      "cover": "ref-real-4ef54ce590d963",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bawiti|Египет",
+      "id": "auto-city-1yttmrr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shahhat|Ливия",
+      "id": "auto-city-zbvzb2",
+      "cover": "ref-real-30dc868b1a403e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alexandria|Египет",
+      "id": "auto-city-yx1ygg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Giza|Египет",
+      "id": "auto-city-1m5233e",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Al Bayda|Ливия",
+      "id": "auto-city-lgfi7l",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mallawi|Египет",
+      "id": "auto-city-xta7ec",
+      "cover": "ref-real-7c53c5aaee6e67",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Faiyum|Египет",
+      "id": "auto-city-p9452q",
+      "cover": "ig-c1236-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Luxor|Египет",
+      "id": "auto-city-1xiejmb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "El Wasta|Египет",
+      "id": "auto-city-14isb3s",
+      "cover": "ref-real-a979acafee7ebb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mit Rahina|Египет",
+      "id": "auto-city-v1kegm",
+      "cover": "ref-real-3acb968f095854",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Siwa|Египет",
+      "id": "auto-city-cgylkx",
+      "cover": "ig-c1243-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Saqqara|Египет",
+      "id": "auto-city-1o9s1bj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "El Alamein|Египет",
+      "id": "auto-city-1a3cbe9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sa el-Hagar|Египет",
+      "id": "auto-city-1g6li1i",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Aswan|Египет",
+      "id": "auto-city-m06k8x",
+      "cover": "ig-c1259-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Istanbul|Турция",
+      "id": "auto-city-1gpeqxt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Derinkuyu|Турция",
+      "id": "auto-city-vs43en",
+      "cover": "ref-real-1ad9d14c933aad",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Anticosti|Канада",
+      "id": "auto-city-1ojl4tq",
+      "cover": "ref-real-ef11d86bab7bfe",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Halifax|Канада",
+      "id": "auto-city-d8bmor",
+      "cover": "ref-real-0ac9491ba57235",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lisbon|Португалия",
+      "id": "auto-city-1vwg7g3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Percé|Канада",
+      "id": "auto-city-148ooyz",
+      "cover": "ig-c1286-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Port-au-Prince|Гаити",
+      "id": "auto-city-12zs7q0",
+      "cover": "ref-real-80b1d398bdd851",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Quebec City|Канада",
+      "id": "auto-city-1e4t88u",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "St. Anthony|Канада",
+      "id": "auto-city-1vv9x9g",
+      "cover": "ig-c1289-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "St. John's|Канада",
+      "id": "auto-city-1he6tji",
+      "cover": "ig-c1290-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Versailles|Франция",
+      "id": "auto-city-6woeun",
+      "cover": "ig-c1291-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Omihachiman|Япония",
+      "id": "auto-city-11od0zx",
+      "cover": "ig-c1292-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hidakagawa|Япония",
+      "id": "auto-city-pi0rqd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Himeji|Япония",
+      "id": "auto-city-vdqfql",
+      "cover": "ig-c1295-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tanabe|Япония",
+      "id": "auto-city-1oidl6o",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wakayama|Япония",
+      "id": "auto-city-4qrwop",
+      "cover": "ref-real-42199f6213fcd2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nara|Япония",
+      "id": "auto-city-5xpfkd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Koya|Япония",
+      "id": "auto-city-8eig2h",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nagahama|Япония",
+      "id": "auto-city-1syw2qd",
+      "cover": "ig-c1302-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Iwade|Япония",
+      "id": "auto-city-w1vh67",
+      "cover": "ref-real-9f7114bd93a85a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Otsu|Япония",
+      "id": "auto-city-lbl70k",
+      "cover": "ig-c1306-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Takashima|Япония",
+      "id": "auto-city-hlcecg",
+      "cover": "ig-c1307-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Canterbury|Великобритания",
+      "id": "auto-city-1lwu6cv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Colchester|Великобритания",
+      "id": "auto-city-1xqp6x8",
+      "cover": "ref-real-5dfdb9fc765487",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Dover|Великобритания",
+      "id": "auto-city-1p771z4",
+      "cover": "ig-c1312-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Dublin|Ирландия",
+      "id": "auto-city-hqfj9i",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bardon Mill|Великобритания",
+      "id": "auto-city-11n5lqa",
+      "cover": "ig-c1314-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ely|Великобритания",
+      "id": "auto-city-1pnik2y",
+      "cover": "ref-real-a6fb23f613ad93",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "York|Великобритания",
+      "id": "auto-city-1qgd3l5",
+      "cover": "ref-real-e785bb2ea12ee2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Leicester|Великобритания",
+      "id": "auto-city-jf7fe8",
+      "cover": "ig-c1317-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Repton|Великобритания",
+      "id": "auto-city-1im9rp0",
+      "cover": "ig-c1320-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "St Albans|Великобритания",
+      "id": "auto-city-wr2maw",
+      "cover": "ref-real-bdf7ff2019f6b0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Amesbury|Великобритания",
+      "id": "auto-city-5wicym",
+      "cover": "ref-real-67fc75b06c178e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tamworth|Великобритания",
+      "id": "auto-city-1771ium",
+      "cover": "ref-real-d40e6ad6b06a29",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bath|Великобритания",
+      "id": "auto-city-giy7xj",
+      "cover": "ref-real-53d50a6346ac25",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Winchester|Великобритания",
+      "id": "auto-city-obl9zo",
+      "cover": "ref-real-84f697d0786568",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Corinth|Греция",
+      "id": "auto-city-1avfk5h",
+      "cover": "ref-real-093526a72af838",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Argos|Греция",
+      "id": "auto-city-w8cm3i",
+      "cover": "ref-real-76f2d45bfe1dda",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Delos|Греция",
+      "id": "auto-city-wavcux",
+      "cover": "ig-c1332-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Samos|Греция",
+      "id": "auto-city-1bgt9i3",
+      "cover": "ref-real-a328b89417165b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Thermopylae|Греция",
+      "id": "auto-city-19kuw9u",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Knossos|Греция",
+      "id": "auto-city-oo0vv2",
+      "cover": "ref-real-e65e30f6e48f49",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marathon|Греция",
+      "id": "auto-city-hxxg1c",
+      "cover": "ig-c1337-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mykines|Греция",
+      "id": "auto-city-q58kek",
+      "cover": "ig-c1338-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Epidaurus|Греция",
+      "id": "auto-city-zuypq0",
+      "cover": "ig-c1341-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Delphi|Греция",
+      "id": "auto-city-1vbsovi",
+      "cover": "ig-c1342-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sparti|Греция",
+      "id": "auto-city-1sp01yj",
+      "cover": "ref-real-f64a97a5160530",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sounion|Греция",
+      "id": "auto-city-j7dq4r",
+      "cover": "ref-real-84f78e3986652b",
+      "text": "Храм Посейдона возвышается над морем на мысе Сунион в Аттике; сохранившиеся колонны видны на фоне открытого горизонта.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Olympia|Греция",
+      "id": "auto-city-13499bf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Saint-Denis|Франция",
+      "id": "auto-city-1vwgoim",
+      "cover": "ref-real-bf401457f7f047",
+      "text": "Базилика Сен-Дени — исторический храм к северу от Парижа, связанный с французской монархией и ранней готической архитектурой. Современный западный фасад не полностью совпадает с историческим обликом.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Biggin Hill|Великобритания",
+      "id": "auto-city-e05ptv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ассен|Нидерланды",
+      "id": "auto-city-1k8j95c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Херес|Испания",
+      "id": "auto-city-qjct71",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тоскана|Италия",
+      "id": "auto-city-1ahjzwv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Дуглас|о-в Мэн",
+      "id": "auto-city-1r7rbgq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Albany|США",
+      "id": "auto-city-xf73mv",
+      "cover": "ref-real-f039e2f4facf35",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Logan|США",
+      "id": "auto-city-g3ew1l",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Афины|США",
+      "id": "auto-city-sdyays",
+      "cover": "ig-c1427-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Atlantic City|США",
+      "id": "auto-city-28ya2f",
+      "cover": "ref-real-084566544c8990",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Beckley|США",
+      "id": "auto-city-15ji5k7",
+      "cover": "ref-real-d38b814064d367",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Berkeley Springs|США",
+      "id": "auto-city-1gjpcxt",
+      "cover": "ref-real-ed3c1539cd3b5b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Talcott|США",
+      "id": "auto-city-gdirj3",
+      "cover": "ig-c1431-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Huntington|США",
+      "id": "auto-city-yhqg82",
+      "cover": "ig-c1432-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Charleston|США",
+      "id": "auto-city-qicsn3",
+      "cover": "ref-real-d9ddbabb3c1e4c",
+      "text": "Капитолий Западной Виргинии находится в Чарлстоне, на берегу реки Канова. Его высокий купол и симметричный ансамбль легко узнаваемы.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Clarksburg|США",
+      "id": "auto-city-b3o06y",
+      "cover": "ref-real-614af4f7ccedb2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Flatwoods|США",
+      "id": "auto-city-10i5vf3",
+      "cover": "ref-real-e0e672b3098269",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Weston|США",
+      "id": "auto-city-i3jue0",
+      "cover": "ig-c1436-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chester|США",
+      "id": "auto-city-jkoxve",
+      "cover": "ref-real-c1e9463fa897a6",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Grafton|США",
+      "id": "auto-city-131cuxr",
+      "cover": "ref-real-999e249f15e934",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Harpers Ferry|США",
+      "id": "auto-city-d6r7wv",
+      "cover": "ig-c1440-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Helvetia|США",
+      "id": "auto-city-dizzmk",
+      "cover": "ref-real-764a13b7ee3bd7",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mount Nebo|США",
+      "id": "auto-city-1o11dyf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lewisburg|США",
+      "id": "auto-city-hi8tmm",
+      "cover": "ref-real-0ad42755f30cbe",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vinton County|США",
+      "id": "auto-city-1me20w4",
+      "cover": "ig-c1444-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Morgantown|США",
+      "id": "auto-city-3yme2y",
+      "cover": "ref-real-9236f736394239",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Blair|США",
+      "id": "auto-city-b7v086",
+      "cover": "ref-real-a61a135d1e299c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Green Bank|США",
+      "id": "auto-city-wy01zt",
+      "cover": "ref-real-d9adf9fca851da",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fayetteville|США",
+      "id": "auto-city-k4iwq0",
+      "cover": "ref-real-6f5018892e8ded",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Moundsville|США",
+      "id": "auto-city-jz5bge",
+      "cover": "ig-c1449-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Point Pleasant|США",
+      "id": "auto-city-ihdifo",
+      "cover": "ref-real-1be1c46cbbb838",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shenandoah National Park|США",
+      "id": "auto-city-qwyenj",
+      "cover": "ref-real-c3eeee57c32753",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Seneca Rocks|США",
+      "id": "auto-city-m74bjd",
+      "cover": "ref-real-e5885aacbda5d1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Riverton|США",
+      "id": "auto-city-1x88vbt",
+      "cover": "ref-real-9a0357d0198ac0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sutton|США",
+      "id": "auto-city-b100pr",
+      "cover": "ref-real-6c86c808a545f4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "White Sulphur Springs|США",
+      "id": "auto-city-vhny28",
+      "cover": "ref-real-610cbcbeae140b",
+      "text": "Реальный прототип — The Greenbrier в городе White Sulphur Springs, штат Западная Виргиния, исторический курорт с характерными классическими фасадами.",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Middlebourne|США",
+      "id": "auto-city-q96ori",
+      "cover": "ig-c1458-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Welch|США",
+      "id": "auto-city-1n2qm0r",
+      "cover": "ig-c1460-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Amritsar|Индия",
+      "id": "auto-city-kwyp68",
+      "cover": "ig-c1473-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Herat|Афганистан",
+      "id": "auto-city-sqnhah",
+      "cover": "ig-c1474-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Choa Saidan Shah|Пакистан",
+      "id": "auto-city-69g0v",
+      "cover": "ig-c1475-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tsushima|Япония",
+      "id": "auto-city-17c24sl",
+      "cover": "ig-c1477-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Iki|Япония",
+      "id": "auto-city-irn57y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shintotsukawa|Япония",
+      "id": "auto-city-1tt1ina",
+      "cover": "ig-c1484-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Matsumae|Япония",
+      "id": "auto-city-105oxqg",
+      "cover": "ig-c1485-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kutchan|Япония",
+      "id": "auto-city-6olhn",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sukhothai|Таиланд",
+      "id": "auto-city-erc0yt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Nasiriyah|Ирак",
+      "id": "auto-city-15lqiqh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Reykjanesbær|Исландия",
+      "id": "auto-city-sghy93",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "San Miguel de Cozumel|Мексика",
+      "id": "auto-city-1r5p3so",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yokosuka|Япония",
+      "id": "auto-city-16yw40b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Aberdeen|Китай",
+      "id": "auto-city-ccrc1u",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kowloon City|Китай",
+      "id": "auto-city-1n291j0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Liwa Oasis|ОАЭ",
+      "id": "auto-city-ggqizi",
+      "cover": "ig-c1501-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Belur|Индия",
+      "id": "auto-city-1mdycmn",
+      "cover": "ref-real-6cffdd93f22238",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Halebidu|Индия",
+      "id": "auto-city-13vb7kj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chikkamagaluru|Индия",
+      "id": "auto-city-1sm74c2",
+      "cover": "ig-c1504-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юта|США",
+      "id": "auto-city-1w7cedw",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Филадельфия|США",
+      "id": "auto-city-1d0tkp0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Церматт|Швейцария",
+      "id": "auto-city-1f5jd3v",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Альпы|Франция",
+      "id": "auto-city-15mxtbo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chongqing|Китай",
+      "id": "auto-city-2h3h9y",
+      "cover": "ig-c1525-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marrakesh|Марокко",
+      "id": "auto-city-mafn4t",
+      "cover": "ig-c1526-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mumbai|Индия",
+      "id": "auto-city-m5r3xq",
+      "cover": "ig-c1528-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kabul|Афганистан",
+      "id": "auto-city-t7b4hq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Saint-Nazaire|Франция",
+      "id": "auto-city-1pn53s3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Basra|Ирак",
+      "id": "auto-city-1w8d3am",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fallujah|Ирак",
+      "id": "auto-city-dzup14",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Happy Valley-Goose Bay|Канада",
+      "id": "auto-city-v2udc1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Manicouagan River|Канада",
+      "id": "auto-city-1247x95",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Narva|Эстония",
+      "id": "auto-city-mdc8pj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Uyuni|Боливия",
+      "id": "auto-city-swomks",
+      "cover": "ref-real-ab402b095678c4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gero|Япония",
+      "id": "auto-city-1k3ho68",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alçıtepe|Турция",
+      "id": "auto-city-4ik4v4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sääre|Эстония",
+      "id": "auto-city-476wjv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Amiens|Франция",
+      "id": "auto-city-1yxxm0c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Romagne-sous-Montfaucon|Франция",
+      "id": "auto-city-a6bkk0",
+      "cover": "ref-real-87d59ac4e2bd83",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Seddülbahir|Турция",
+      "id": "auto-city-u064xd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kobarid|Словения",
+      "id": "auto-city-mw06qw",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Al-Faw|Ирак",
+      "id": "auto-city-qzkd6f",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vaux-devant-Damloup|Франция",
+      "id": "auto-city-dagp51",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Le Cateau-Cambrésis|Франция",
+      "id": "auto-city-18o2svj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Heligoland|Германия",
+      "id": "auto-city-12ppxpw",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Łupków|Польша",
+      "id": "auto-city-asrs5e",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Monte Grappa|Италия",
+      "id": "auto-city-v5hiw1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chavignon|Франция",
+      "id": "auto-city-1xcq1ye",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Zonnebeke|Бельгия",
+      "id": "auto-city-1i30pz7",
+      "cover": "ref-real-90f3a99a43e1ce",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sommepy-Tahure|Франция",
+      "id": "auto-city-75flrd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Beaumont-Hamel|Франция",
+      "id": "auto-city-1qo4uzk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bir el Mazar|Египет",
+      "id": "auto-city-1beqdg2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chaudun|Франция",
+      "id": "auto-city-uycexp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Travecy|Франция",
+      "id": "auto-city-ipb3jx",
+      "cover": "ig-c1566-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "El Qantara|Египет",
+      "id": "auto-city-2br3o4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Volgograd|Россия",
+      "id": "auto-city-fxab8p",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Samogneux|Франция",
+      "id": "auto-city-snmrog",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bourlon|Франция",
+      "id": "auto-city-a3lwe4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Zeebrugge|Бельгия",
+      "id": "auto-city-qpu2t4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Doha|Катар",
+      "id": "auto-city-12f74sj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Incheon|Республика Корея",
+      "id": "auto-city-1s3n8r5",
+      "cover": "ref-real-2377e3bd1c5e3a",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gibraltar|Гибралтар",
+      "id": "auto-city-3wxbg",
+      "cover": "ig-c1575-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wake Island|США",
+      "id": "auto-city-emvbrh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Arras|Франция",
+      "id": "auto-city-1qkdm42",
+      "cover": "ref-real-a69ffe8c9ff2b0",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rotterdam|Нидерланды",
+      "id": "auto-city-dle5iu",
+      "cover": "ig-c1579-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Iōtō|Япония",
+      "id": "auto-city-1h4ftxm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Maleme|Греция",
+      "id": "auto-city-19mml9v",
+      "cover": "ig-c1581-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Narvik|Норвегия",
+      "id": "auto-city-17z3pdo",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hannut|Бельгия",
+      "id": "auto-city-19qwjt8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rjukan|Норвегия",
+      "id": "auto-city-1273bre",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cologne|Германия",
+      "id": "auto-city-1f8ogvs",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Carentan-les-Marais|Франция",
+      "id": "auto-city-h8drkq",
+      "cover": "ig-c1589-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Remagen|Германия",
+      "id": "auto-city-1u4z22y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Oosterbeek|Нидерланды",
+      "id": "auto-city-1uqmxrb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cassino|Италия",
+      "id": "auto-city-x37jcp",
+      "cover": "ref-real-50d830d7721fc5",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cricqueville-en-Bessin|Франция",
+      "id": "auto-city-1depvti",
+      "cover": "ig-c1596-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sainte-Marie-du-Mont|Франция",
+      "id": "auto-city-19d9mrh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Galveston|США",
+      "id": "auto-city-3hzzgz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gierłoż|Польша",
+      "id": "auto-city-1777muj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Baikonur|Казахстан",
+      "id": "auto-city-17gvmqq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Khe Sanh|Вьетнам",
+      "id": "auto-city-16abnlp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Huế|Вьетнам",
+      "id": "auto-city-3h0w7n",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marysville|США",
+      "id": "auto-city-5n72qq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rio de Janeiro|Бразилия",
+      "id": "auto-city-1kax6lg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Eceabat|Турция",
+      "id": "auto-city-fgpz3y",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Salman Pak|Ирак",
+      "id": "auto-city-1o4e34l",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kut|Ирак",
+      "id": "auto-city-1klp9an",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vladivostok|Россия",
+      "id": "auto-city-1vw8du8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mezhgorye|Россия",
+      "id": "auto-city-1lz7pqy",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chornobyl|Украина",
+      "id": "auto-city-u3uvol",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cedar Key|США",
+      "id": "auto-city-13jcaq4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Agrigento|Италия",
+      "id": "auto-city-12hpdfj",
+      "cover": "ig-c1635-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Palermo|Италия",
+      "id": "auto-city-16h0ikd",
+      "cover": "ref-real-e377049c949fb2",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Etna|Италия",
+      "id": "auto-city-6k9cxp",
+      "cover": "ig-c1637-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Brooklyn|США",
+      "id": "auto-city-1br7z0s",
+      "cover": "ref-real-b56eee0cdc8405",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sheung Wan|Китай",
+      "id": "auto-city-xuer2m",
+      "cover": "ig-c1649-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Oakland|США",
+      "id": "auto-city-442mvo",
+      "cover": "ref-real-09a59e75a40f8f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sausalito|США",
+      "id": "auto-city-1ihv90d",
+      "cover": "ref-real-eab6e3f94a418f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Osaka|Япония",
+      "id": "auto-city-1d1ksbg",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Setagaya|Япония",
+      "id": "auto-city-c3t292",
+      "cover": "ig-c1698-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Саппоро|Япония",
+      "id": "auto-city-jyvzi4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Pingyao|Китай",
+      "id": "auto-city-36t9ub",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Morro Bay|США",
+      "id": "auto-city-1nyz5f1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lost Hills|США",
+      "id": "auto-city-j55h4g",
+      "cover": "ig-c1705-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marina|США",
+      "id": "auto-city-1o9ufdg",
+      "cover": "ig-c1706-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alturas|США",
+      "id": "auto-city-p44xa0",
+      "cover": "ig-c1707-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Navarro|США",
+      "id": "auto-city-103qz5",
+      "cover": "ig-c1708-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Prince George's County|США",
+      "id": "auto-city-1iwf1a4",
+      "cover": "ig-c1709-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Anchorage|США",
+      "id": "auto-city-42tbeg",
+      "cover": "ig-c1710-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cambridge|США",
+      "id": "auto-city-1apa52a",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cabazon|США",
+      "id": "auto-city-1e9hd48",
+      "cover": "ig-c1718-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Big Sur|США",
+      "id": "auto-city-7pyg4w",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Emery County|США",
+      "id": "auto-city-1bl12r4",
+      "cover": "ig-c1722-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Moab|США",
+      "id": "auto-city-1vboljt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bryce Canyon|США",
+      "id": "auto-city-vvwt0j",
+      "cover": "ref-real-725048a1f19c7d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Opatovice I|Чехия",
+      "id": "auto-city-96mouo",
+      "cover": "ref-real-d9b1ae3531e4d9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Jičín|Чехия",
+      "id": "auto-city-ztl14u",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Žďár|Чехия",
+      "id": "auto-city-r5zt0s",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Санта-Моника|США",
+      "id": "auto-city-yd0hbi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Регион Куско|Перу",
+      "id": "auto-city-b7oicf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Батуми|Грузия",
+      "id": "auto-city-11ozh69",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сочи|Россия",
+      "id": "auto-city-1c77c3e",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Волгоград|Россия",
+      "id": "auto-city-1gv7wf1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кубань|Россия",
+      "id": "auto-city-1drjqrz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сидней|Австралия",
+      "id": "auto-city-52fizi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сингапур|Сингапур",
+      "id": "auto-city-1lzrmmt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Атланта|США",
+      "id": "auto-city-1ehck6a",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Детройт|США",
+      "id": "auto-city-19aza2i",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сан-Диего|США",
+      "id": "auto-city-pz6id3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аризона|США",
+      "id": "auto-city-bgzfc8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карпаты|Румыния",
+      "id": "auto-city-ax9leb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Кольский полуостров|Россия",
+      "id": "auto-city-fi0ghr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Таймыр|Россия",
+      "id": "auto-city-tidmq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Минск|Беларусь",
+      "id": "auto-city-y9cthk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Чернобыльская зона|Украина",
+      "id": "auto-city-1x7ksjh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lincoln|США",
+      "id": "auto-city-7yr37f",
+      "cover": "ref-real-7542880d69bbcf",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Boulder|США",
+      "id": "auto-city-1m8qg4x",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Стамбул|Турция",
+      "id": "auto-city-cwjsmd",
+      "cover": "ref-real-90d09176d2bc5d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Колорадо|США",
+      "id": "auto-city-k9tpet",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ouyen|Австралия",
+      "id": "auto-city-13dw9t8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Glencoe|Великобритания",
+      "id": "auto-city-g9ltr5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Toluca|Мексика",
+      "id": "auto-city-fnws7b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Creel|Мексика",
+      "id": "auto-city-nvchmy",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Судзука|Япония",
+      "id": "auto-city-130vdkr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гонолулу|США",
+      "id": "auto-city-14bq4b0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ибица|Испания",
+      "id": "auto-city-176fq5q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Салем|США",
+      "id": "auto-city-vufbhv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пильховице|Польша",
+      "id": "auto-city-y0los1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Newport|США",
+      "id": "auto-city-177ifip",
+      "cover": "ref-real-347768a6047706",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cape Meares|США",
+      "id": "auto-city-18xjtls",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "North Side|о-ва Кайман",
+      "id": "auto-city-vpip0i",
+      "cover": "ref-real-ceb77a191067ba",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Santa Isabel|Колумбия",
+      "id": "auto-city-wcj308",
+      "cover": "ref-real-1044b0e940eab9",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Negril|Ямайка",
+      "id": "auto-city-fwi5ia",
+      "cover": "ig-c1852-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Matanzas|Куба",
+      "id": "auto-city-iplfk6",
+      "cover": "ref-real-a56dae30329a00",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Basse-Terre|Гаити",
+      "id": "auto-city-1jyc42p",
+      "cover": "ig-c1854-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Louisbourg|Канада",
+      "id": "auto-city-s0ayqn",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kobe|Япония",
+      "id": "auto-city-1qtu0zo",
+      "cover": "ig-c1860-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Stavanger|Норвегия",
+      "id": "auto-city-111ph3o",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Порт-о-Пренс|Гаити",
+      "id": "auto-city-1c2sj87",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Новый Орлеан|США",
+      "id": "auto-city-1fmlrse",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Pylos|Греция",
+      "id": "auto-city-unifrt",
+      "cover": "ig-c1867-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wimbledon|Великобритания",
+      "id": "auto-city-v8as0d",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hillsboro|США",
+      "id": "auto-city-h5srsg",
+      "cover": "ref-real-a9a63660a83e8c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Monongah|США",
+      "id": "auto-city-plofcn",
+      "cover": "ref-real-6a91b953030bcb",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kenova|США",
+      "id": "auto-city-c3dww8",
+      "cover": "ref-real-0da15530cb4fd4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sugar Grove|США",
+      "id": "auto-city-1enf53p",
+      "cover": "ig-c1883-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Snowshoe|США",
+      "id": "auto-city-f0nl6m",
+      "cover": "ref-real-ffd9801f632275",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Pompei|Италия",
+      "id": "auto-city-5ytqgj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Acerra|Италия",
+      "id": "auto-city-1ulsifj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Castelmezzano|Италия",
+      "id": "auto-city-nvp93z",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Камчатка|Россия",
+      "id": "auto-city-kyx3f7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Патагония|Аргентина",
+      "id": "auto-city-jvx4uh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юкон|Канада",
+      "id": "auto-city-1tw7xiv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Пекин|Китай",
+      "id": "auto-city-w46v89",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Екатеринбург|Россия",
+      "id": "auto-city-s8tm7o",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Вади-Муса|Иордания",
+      "id": "auto-city-moozzm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гиза|Египет",
+      "id": "auto-city-1v1zqeh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Агра|Индия",
+      "id": "auto-city-1dtg1is",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Аквитания|Франция",
+      "id": "auto-city-1jcjdr1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Арль|Франция",
+      "id": "auto-city-1ta38mk",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Юг Исландии|Исландия",
+      "id": "auto-city-44cdjd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Beartooth Highway|США",
+      "id": "auto-city-1momrk3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Thorofare|США",
+      "id": "auto-city-wufqyi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cody|США",
+      "id": "auto-city-1uz28fj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wapiti|США",
+      "id": "auto-city-e20zt6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Skagafjörður|Исландия",
+      "id": "auto-city-1y1k5qr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Aguas Calientes|Перу",
+      "id": "auto-city-m2ro5t",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Manu National Park|Перу",
+      "id": "auto-city-4nbz81",
+      "cover": "ref-real-f127966e9ea711",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yangshuo|Китай",
+      "id": "auto-city-12sb8ss",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Fenghuang|Китай",
+      "id": "auto-city-1iyyd6j",
+      "cover": "ref-real-6916708268988d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Guilin|Китай",
+      "id": "auto-city-1sp4vmc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нагасаки|Япония",
+      "id": "auto-city-cgclay",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kathmandu|Непал",
+      "id": "auto-city-gt2kvi",
+      "cover": "ref-real-d531378e667e88",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Shisr|Оман",
+      "id": "auto-city-jau4j1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cartagena|Колумбия",
+      "id": "auto-city-yy2l99",
+      "cover": "ig-c1926-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Antsiranana|Мадагаскар",
+      "id": "auto-city-dyzkwx",
+      "cover": "ig-c1927-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ambalavao|Мадагаскар",
+      "id": "auto-city-1jhc3kb",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lochawe|Великобритания",
+      "id": "auto-city-1vxhjah",
+      "cover": "ref-real-3b32001992e657",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Staffa|Великобритания",
+      "id": "auto-city-1buyod3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монте-Карло|Монако",
+      "id": "auto-city-16b4pf8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Уэльс|Великобритания",
+      "id": "auto-city-w0f05c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Найваша|Кения",
+      "id": "auto-city-741r1w",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ювяскюля|Финляндия",
+      "id": "auto-city-14z61t6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Амазония|Бразилия",
+      "id": "auto-city-6d7few",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Река Конго|Конго - Киншаса",
+      "id": "auto-city-1npnwvv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Флорида|США",
+      "id": "auto-city-117zll1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ахтуба|Россия",
+      "id": "auto-city-1qe0ovh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ладожское озеро|Россия",
+      "id": "auto-city-fsxkkt",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Великий Новгород|Россия",
+      "id": "auto-city-1299kat",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bangkok|Таиланд",
+      "id": "auto-city-1emc1gi",
+      "cover": "ig-c1949-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Brașov|Румыния",
+      "id": "auto-city-9irnn8",
+      "cover": "ig-c1951-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Princetown|Великобритания",
+      "id": "auto-city-pom6fv",
+      "cover": "ref-real-208d08179d9a6f",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Napier|Новая Зеландия",
+      "id": "auto-city-1hhax49",
+      "cover": "ig-c1954-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mendoza|Аргентина",
+      "id": "auto-city-1pyr17n",
+      "cover": "ig-c1955-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vernazza|Италия",
+      "id": "auto-city-1vgi0eg",
+      "cover": "ig-c1957-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Paghman|Афганистан",
+      "id": "auto-city-afuiyr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Tshikapa|Конго - Киншаса",
+      "id": "auto-city-akd7dh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Орлеан|Франция",
+      "id": "auto-city-1anbrvm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ист-Суссекс|Великобритания",
+      "id": "auto-city-n27cl8",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карантан|Франция",
+      "id": "auto-city-kfjpfd",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Неаполь|Италия",
+      "id": "auto-city-leluaf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ватерлоо|Бельгия",
+      "id": "auto-city-1lhyf5s",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Иерусалим|Иерусалим • уточнить",
+      "id": "auto-city-1uu6l9q",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Карфаген|Тунис",
+      "id": "auto-city-it5el5",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Осака|Япония",
+      "id": "auto-city-48r75c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Buena Vista|США",
+      "id": "auto-city-8iyqzw",
+      "cover": "ig-c1978-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Freeport|США",
+      "id": "auto-city-1lfknqj",
+      "cover": "ig-c1979-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Great Bend|США",
+      "id": "auto-city-1d0lchq",
+      "cover": "ig-c1980-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Junction City|США",
+      "id": "auto-city-13l9bsn",
+      "cover": "ref-real-5e2adf12af7515",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kansas City|США",
+      "id": "auto-city-dxozva",
+      "cover": "ref-real-ef456694a44080",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Macomb|США",
+      "id": "auto-city-1tghnth",
+      "cover": "ig-c1983-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Osceola|США",
+      "id": "auto-city-kihu9o",
+      "cover": "ig-c1984-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Peoria|США",
+      "id": "auto-city-1s0lcsu",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Quincy|США",
+      "id": "auto-city-1gnd1xz",
+      "cover": "ref-real-1fa21f454f7c8d",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rock Falls|США",
+      "id": "auto-city-pizr8p",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "St. Louis|США",
+      "id": "auto-city-1jsqmsf",
+      "cover": "ref-real-825cd48574c3d3",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Murmansk|Россия",
+      "id": "auto-city-m6jxis",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Poroshkino|Россия",
+      "id": "auto-city-1rvhb2c",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cape Aniva|Россия",
+      "id": "auto-city-1rgdm0y",
+      "cover": "ref-real-f2875740baeb7b",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sestroretsk|Россия",
+      "id": "auto-city-12tfsqf",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Курск|Россия",
+      "id": "auto-city-5f28we",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сент-Мер-Эглиз|Франция",
+      "id": "auto-city-1ouzzaz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хошимин|Вьетнам",
+      "id": "auto-city-1esboyh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Хюэ|Вьетнам",
+      "id": "auto-city-y5rot9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Чинкве-Терре|Италия",
+      "id": "auto-city-1v26lop",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Le Mont-Saint-Michel|Франция",
+      "id": "auto-city-grqbdh",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kupiansk|Украина",
+      "id": "auto-city-gz0ubx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Coroico|Боливия",
+      "id": "auto-city-ml908y",
+      "cover": "ref-real-fcb6eabd5c00d4",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Colchani|Боливия",
+      "id": "auto-city-p122b7",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Цюрих|Швейцария",
+      "id": "auto-city-7w7g27",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Сноквалми|США",
+      "id": "auto-city-psxl9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Синая|Румыния",
+      "id": "auto-city-1ewcwec",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Banff|Канада",
+      "id": "auto-city-nnvc7t",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Chantilly|Франция",
+      "id": "auto-city-1kwclfr",
+      "cover": "ig-c2022-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kolomyia|Украина",
+      "id": "auto-city-xnp9q4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bazoches-sur-Vesles|Франция",
+      "id": "auto-city-yukjne",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Wadi Rum|Иордания",
+      "id": "auto-city-c8zhcm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Queen Maud Land|Антарктида",
+      "id": "auto-city-1viazqe",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Alang|Индия",
+      "id": "auto-city-ce80z4",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Yoho National Park|Канада",
+      "id": "auto-city-3866fp",
+      "cover": "ig-c2029-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Richtersveld|Южно-Африканская Республика",
+      "id": "auto-city-1ennaxz",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Salar de Atacama|Чили",
+      "id": "auto-city-1hxz527",
+      "cover": "ref-real-1493d6f9b2ed1e",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kourou|Французская Гвиана",
+      "id": "auto-city-ac12nx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Zlín|Чехия",
+      "id": "auto-city-126t5zi",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Isle of Lewis|Великобритания",
+      "id": "auto-city-1gxfhja",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Eastern Desert|Египет",
+      "id": "auto-city-3z45c2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kiruna|Швеция",
+      "id": "auto-city-1ovxvlj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Gatun Lake|Панама",
+      "id": "auto-city-m20i4v",
+      "cover": "ref-real-db1fe61b927602",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Тегеран|Иран",
+      "id": "auto-city-17dyrc6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Шанхай|Китай",
+      "id": "auto-city-1fj8h0j",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Rachel|США",
+      "id": "auto-city-zbkovh",
+      "cover": "ig-c2044-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cairo|Египет",
+      "id": "auto-city-1ywna6r",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Murghob|Таджикистан",
+      "id": "auto-city-e58tk3",
+      "cover": "ig-c2046-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Balkanabat|Туркменистан",
+      "id": "auto-city-w9pea7",
+      "cover": "ig-c2047-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Al Marj|Ливия",
+      "id": "auto-city-p6hjw0",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sallum|Египет",
+      "id": "auto-city-onu0bn",
+      "cover": "ig-c2055-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Svolvær|Норвегия",
+      "id": "auto-city-1qh0cyp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Toulon|Франция",
+      "id": "auto-city-upzkw2",
+      "cover": "ig-c2057-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Honiara|Соломоновы о-ва",
+      "id": "auto-city-a1qp1i",
+      "cover": "ig-c2058-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Saint-Amand-les-Eaux|Франция",
+      "id": "auto-city-17scdjd",
+      "cover": "ig-c2059-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Aachen|Германия",
+      "id": "auto-city-asd6x3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bastogne|Бельгия",
+      "id": "auto-city-1xruar3",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Dunkirk|Франция",
+      "id": "auto-city-1s59hcx",
+      "cover": "ig-c2067-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hürtgenwald|Германия",
+      "id": "auto-city-1bd70mv",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ragusa|Италия",
+      "id": "auto-city-p052ki",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гонконг|Китай",
+      "id": "auto-city-jqa75k",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Playa Girón|Куба",
+      "id": "auto-city-gsqsah",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Kantubek|Узбекистан",
+      "id": "auto-city-h9foom",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vorkuta|Россия",
+      "id": "auto-city-1i24ezc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Vilyuchinsk|Россия",
+      "id": "auto-city-nhz84t",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Petropavlovsk-Kamchatsky|Россия",
+      "id": "auto-city-1n9tnbx",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Италия|Италия",
+      "id": "auto-city-qyec0b",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Катманду|Непал",
+      "id": "auto-city-q5qk3l",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Монтана|США",
+      "id": "auto-city-1jiqct6",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Гавана|Куба",
+      "id": "auto-city-1anlbf9",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Sofia|Болгария",
+      "id": "auto-city-1vm74jr",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Panama City|Панама",
+      "id": "auto-city-1qgynlm",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "North Bergen|США",
+      "id": "auto-city-1gozxny",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Hoboken|США",
+      "id": "auto-city-1qckf50",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Listvyanka|Россия",
+      "id": "auto-city-ud1tbc",
+      "cover": "ig-c2106-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Aktau|Казахстан",
+      "id": "auto-city-14505k1",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cheboksary|Россия",
+      "id": "auto-city-1yoxir",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Newark|США",
+      "id": "auto-city-12f19k8",
+      "cover": "ig-c2122-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Salton City|США",
+      "id": "auto-city-lvu2x0",
+      "cover": "ref-real-23c4998e9a5c6c",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Malibu|США",
+      "id": "auto-city-1ql3cd2",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Compton|США",
+      "id": "auto-city-1yh3698",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Beverly Hills|США",
+      "id": "auto-city-tu200x",
+      "cover": "ig-c2184-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bombay Beach|США",
+      "id": "auto-city-14w5ln",
+      "cover": "ig-c2190-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Niland|США",
+      "id": "auto-city-whprhq",
+      "cover": "ig-c2192-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Clewiston|США",
+      "id": "auto-city-orvhro",
+      "cover": "ig-c2201-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Everglades National Park|США",
+      "id": "auto-city-1mdxcza",
+      "cover": "ig-c2203-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Key Largo|США",
+      "id": "auto-city-61ibnu",
+      "cover": "ref-real-bd088b72e3bb82",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Marathon|США",
+      "id": "auto-city-gqp1f8",
+      "cover": "ig-c2208-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Lumpkin|США",
+      "id": "auto-city-lmfqgc",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ellaville|США",
+      "id": "auto-city-1unv7lq",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Callaway|США",
+      "id": "auto-city-ivh1yg",
+      "cover": "ig-c2213-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Groom Lake|США",
+      "id": "auto-city-16eai1v",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "East Los Angeles|США",
+      "id": "auto-city-m131ro",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Inglewood|США",
+      "id": "auto-city-upi7l2",
+      "cover": "ig-c2234-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Bodie|США",
+      "id": "auto-city-qnj0vj",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Magdalena|США",
+      "id": "auto-city-79fegy",
+      "cover": "ref-real-051c994f7a2961",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Aventura|США",
+      "id": "auto-city-r3a0zo",
+      "cover": "ref-real-299e46589385b1",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Key Biscayne|США",
+      "id": "auto-city-vjflcf",
+      "cover": "ref-real-39ecca4025c3ab",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Caltanissetta|Италия",
+      "id": "auto-city-1qm7ofh",
+      "cover": "ig-c2290-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Cefalù|Италия",
+      "id": "auto-city-a4bvcv",
+      "cover": "ig-c2291-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Долина монументов|США",
+      "id": "auto-city-13vlxvu",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Darrow|США",
+      "id": "auto-city-1rnrzbr",
+      "cover": "ref-real-e7960efef5f634",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Santiago de Cuba|Куба",
+      "id": "auto-city-kwxivv",
+      "cover": "ig-c2297-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "New Orleans|США",
+      "id": "auto-city-1uo7oxk",
+      "cover": "ig-c2298-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Mong Kok|Китай",
+      "id": "auto-city-1do31iq",
+      "cover": "ig-c2299-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Diamond Hill|Китай",
+      "id": "auto-city-1eg6az5",
+      "cover": "ig-c2301-wiki-game",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Наха|Япония",
+      "id": "auto-city-1r6q9hp",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Нагоя|Япония",
+      "id": "auto-city-1w77gys",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    },
+    {
+      "key": "Ономити|Япония",
+      "id": "auto-city-120jlju",
+      "cover": "",
+      "text": "",
+      "quiz": "guess-city"
+    }
+  ]
+};
