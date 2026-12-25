@@ -7,7 +7,7 @@
  const region=g=>({lemnos:'Остров · ',normandy:'Регион · '}[g.id]||'')
  const link=g=>`<a href="${catalogHref(g)}">${esc(g.name)} →</a>`
  const summary=g=>city?`Игр — ${g.games}`:`Стран — ${g.countries} · Мест на карте — ${g.rows.length}`
- const stats=g=>`${summary(g)}${city?' · Локаций — '+g.rows.length:''}${g.mods.length?' · Модов — '+g.mods.length:''}`
+ const stats=g=>`${g.rows.every(p=>p.draft)?'На проверке · ':''}${summary(g)}${city?' · Локаций — '+g.rows.length:''}${g.mods.length?' · Модов — '+g.mods.length:''}`
  function directory(){
   const options=[...new Set(all.map(g=>g.subtitle))].sort((a,b)=>a.localeCompare(b,'ru'))
   content.innerHTML=`<div class="trail"><a href="index.html">← К атласу</a></div>
@@ -39,6 +39,8 @@
  if(!g){content.innerHTML=`<h1>Подборка не найдена</h1><a href="${index}">← ${label}</a>`;return}
  track(kind+'_open',{id:g.id})
  document.title=g.name+(city?' в играх':' — карта мест')+' · Игроборт'
+ let groupLimit=48
+ const groupTiles=()=>tiles(g.rows.slice(0,groupLimit))+(g.rows.length>groupLimit?'<button id="groupMore">Показать ещё</button>':'')
  const {info,rows,mods}=g,quiz=rounds.find(r=>r[4]===info.quiz)||rounds.find(r=>r[4]==='guess-city')
  const external=(url,title)=>url?.startsWith('https://')?`<a class="outside" target="_blank" rel="noopener noreferrer" href="${esc(url)}">${esc(title)} →</a>`:''
  const cross=[...new Set(rows.map(t=>groupFor(t,other)))]
@@ -54,7 +56,7 @@
  <div class="catLinks">${city?'Игры':'Города и регионы'} ${cross.map(link).join(' ')} ${city?'':esc([...new Set(rows.map(t=>t.country))].join(' · '))}</div>
  <div class="progressGroup" id="myProgress"></div>
  <h2>Локации на карте</h2><div id="mini" aria-label="Карта локаций"></div>
- ${tiles(rows)}
+ <div id="groupTiles">${groupTiles()}</div>
  ${mods.length?'<h2>Моды</h2>'+mods.map(t=>`<div class="catLinks"><a href="${pageLink(t.id)}">${esc(t.game)} · ${esc(t.title)}</a> ${external(t.url,'На страницу мода')}</div>`).join(''):''}
  ${quiz?`<div class="quizBand"><div><h2>${esc(quiz[0])}</h2><p>${esc(quiz[1])}</p></div><a class="primary" href="index.html#quiz/${quiz[4]}">Начать викторину →</a></div>`:''}`
  $('#shareGroup').onclick=()=>shareLink('',document.title)
@@ -62,7 +64,7 @@
   syncProgress()
   $('#count').textContent=saved.length
   $('#myProgress').innerHTML=`<a href="passport.html">Мой паспорт →</a>`+[['Изучено',t=>visited.includes(t.id)],['Играл',t=>journal[t.id]?.played],['Был здесь',t=>journal[t.id]?.been],['В избранном',t=>saved.includes(t.id)]].map(([k,f])=>`<span>${k} <strong>${rows.filter(f).length} / ${rows.length}</strong></span>`).join('')
-  $('.tileGrid').outerHTML=tiles(rows)
+  $('#groupTiles').innerHTML=groupTiles();if($('#groupMore'))$('#groupMore').onclick=()=>{groupLimit+=48;progress()}
  }
  progress()
  window.addEventListener('pageshow',progress)

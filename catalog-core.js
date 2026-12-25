@@ -1,4 +1,7 @@
 // A group is defined by a game name or a city + country, never by its position in data.js.
+function stableGroupId(kind,key){
+ let h=2166136261;for(const c of key.normalize('NFC'))h=Math.imul(h^c.codePointAt(0),16777619)>>>0;return 'auto-'+kind+'-'+h.toString(36)
+}
 function catalogGroups(rows,meta){
  const result={game:[],city:[]}
  for(const kind of ['game','city']){
@@ -7,14 +10,14 @@ function catalogGroups(rows,meta){
    const key=kind==='game'?p.game:p.city+'|'+p.country
    if(!groups.has(key)){
     const info=metadata.get(key)||{}
-    groups.set(key,{kind,key,name:p[kind],id:info.id||'auto-'+kind+'-'+p.id,info,rows:[]})
+    groups.set(key,{kind,key,name:p[kind],id:info.id||stableGroupId(kind,key),info,rows:[]})
    }
    groups.get(key).rows.push(p)
   }
   for(const g of groups.values()){
-   const p=g.rows[0]
+   const p=g.rows.find(p=>!p.draft)||g.rows[0]
    g.subtitle=kind==='game'?p.genre:p.country
-   g.cover=g.info.cover||(kind==='city'?p.realPic:'')||p.pic
+   g.cover=(g.info.cover==='pending-photo'?'':g.info.cover)||(kind==='city'?p.realPic:'')||p.pic
    g.text=g.info.text||(kind==='city'?p.realStory:'')||p.desc
    g.mods=g.rows.filter(x=>x.type==='Мод')
    g.games=new Set(g.rows.map(x=>x.game)).size

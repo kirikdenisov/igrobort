@@ -49,3 +49,13 @@ header nav a:hover,.reader header nav a[aria-current]{color:white;border-color:v
 
 /* Allow off-screen catalog cards to skip layout and painting. */
 .tileGrid .placeTile{content-visibility:auto;contain-intrinsic-size:auto 270px}
+
+.draftTag{display:inline-block;color:#ffc665;font-size:12px;margin-left:6px;white-space:nowrap}
+.draftNotice{padding:12px 15px;border:1px solid #80683c;background:#322b20;color:#ffdd9b;border-radius:12px}
+.draftPin .dot41{background:#936a28;border-color:#ffc665}
+.reviewBar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:13px;margin:12px 0}
+.reviewBar a{color:inherit;text-decoration:underline}
+.importDetails{margin:24px 0;padding:16px;border:1px solid #51617b;border-radius:14px}
+.importDetails dl{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:8px 14px;overflow-wrap:anywhere}
+.importDetails dt{color:#aab8d2}.importDetails dd{margin:0}.importDetails a{color:#a99bff}
+@media(max-width:600px){.importDetails dl{grid-template-columns:1fr}.importDetails dd{margin-bottom:10px}}

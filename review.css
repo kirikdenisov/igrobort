@@ -1,0 +1,17 @@
+body.reviewPage{height:auto;overflow:auto;background:#111b2d;color:#eef3ff}
+.reviewPage main.reviewWrap{display:block;position:static;width:min(1100px,100%);height:auto;margin:0 auto;padding:24px;min-height:100vh}
+.reviewNav{display:flex;gap:18px;margin:0 0 24px;flex-wrap:wrap}
+.reviewNav a,.reviewPage a{color:#baaaff;text-decoration:underline}
+.reviewIntro{color:#aab8d2;max-width:72ch;line-height:1.55}
+.reviewFilters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.reviewFilters label{display:grid;gap:6px;color:#b8c5dc;font-size:13px}
+.reviewFilters input,.reviewFilters select{width:100%;padding:11px;background:#1a293e;color:#eef3ff;border:1px solid #53627d;border-radius:8px;font:inherit;min-width:0}
+.reviewGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.reviewCard{display:block;padding:15px;background:#1a293e;border-radius:12px;border:1px solid #3c4d68;overflow-wrap:anywhere}
+.reviewCard h3{margin:8px 0;font-size:18px}.reviewCard p{margin:8px 0;color:#b5c3da}.reviewCard small{color:#ffd591}
+.reviewPage .reviewActions{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0}
+.reviewPage button{padding:10px 15px;border-radius:8px;background:#6244d6;color:white;border:0}
+.reviewPage .reviewDetails{background:#1a293e;padding:18px;border-radius:12px;margin:20px 0}
+.reviewPage .reviewDetails dl{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:10px 16px}
+.reviewPage .reviewDetails dt{color:#aab8d2}.reviewPage .reviewDetails dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:700px){.reviewPage main.reviewWrap{padding:16px}.reviewGrid,.reviewFilters{grid-template-columns:1fr}.reviewPage .reviewDetails dl{grid-template-columns:1fr}.reviewPage .reviewDetails dd{margin-bottom:10px}}

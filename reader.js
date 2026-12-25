@@ -5,7 +5,7 @@ const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replac
 const mapLink=p=>'index.html#place/'+encodeURIComponent(p.id)
 for(const name of ['atlas','quiz','fav'])$('#'+name).insertAdjacentHTML('afterbegin',icon(name==='fav'?'save':name))
 const marks={played:'Играл',been:'Был здесь',wish:'Хочу посетить'}
-let tab='all'
+let tab='all',bookLimit=48
 function distance(a,b){
  const rad=Math.PI/180
  const h=Math.sin((a.lat-b.lat)*rad/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin((a.lng-b.lng)*rad/2)**2
@@ -14,7 +14,7 @@ function distance(a,b){
 function tiles(rows,from){
  return '<div class="tileGrid">'+rows.map(t=>{
   const km=from?distance(from,t):0
-  const badge=from?(km<1?Math.round(km*1000)+' м':km.toLocaleString('ru',{maximumFractionDigits:1})+' км'):t.type
+  const badge=t.draft?'На проверке':from?(km<1?Math.round(km*1000)+' м':km.toLocaleString('ru',{maximumFractionDigits:1})+' км'):t.type
   return `<a class="placeTile" href="${pageLink(t.id)}"><div><img loading="lazy" decoding="async" src="${mediaSrc(t.pic,true)}" alt=""><b>${esc(badge)}</b></div><section><small>${esc(t.city)} · ${esc(t.game)}</small><h3>${esc(t.title)}</h3>${from?'':'<span>'+Object.entries(marks).filter(([k])=>journal[t.id]?.[k]).map(([,v])=>v).concat(journal[t.id]?.rating?[journal[t.id].rating+' / 5']:[]).join(' · ')+'</span>'}</section></a>`
  }).join('')+'</div>'
 }
@@ -48,21 +48,23 @@ function page(){
  }
  if(!visited.includes(p.id)){visited.push(p.id);persist()}
  document.title=p.title+' в '+p.game+' · Игроборт'
- const external=/^https:\/\//.test(p.url)?`<a class="outside" target="_blank" rel="noopener noreferrer" href="${esc(p.url)}">${p.type==='Мод'?'Страница мода':externalTitle(p.url)}</a>`:''
+ const external=/^https:\/\//.test(p.url)?`<a class="outside" target="_blank" rel="noopener noreferrer" href="${esc(p.url)}">${p.draft?'Источник из каталога':p.type==='Мод'?'Страница мода':externalTitle(p.url)}</a>`:''
  const osm='https://www.openstreetmap.org/?mlat='+p.lat+'&mlon='+p.lng+'#map=16/'+p.lat+'/'+p.lng
  content.innerHTML=`
  <div class="trail"><a href="${mapLink(p)}">← К карте</a><span>/</span>${esc(p.country)}<span>/</span><a href="${catalogHref(groupFor(p,"city"))}">${esc(p.city)} →</a></div>
  <div class="readerTitle"><div><div class="tagline"><a href="${catalogHref(groupFor(p,"game"))}">${esc(p.game)} →</a> <em>·</em> ${esc(p.type)} <em>·</em> ${esc(p.genre)}</div><h1>${esc(p.title)}</h1><div class="realLine">${p.originalName?esc(p.originalName)+'<br>':''}${p.type==='Прототип'?'Реальный прототип':'В реальности'} · <b>${esc(p.realName||p.title)}</b>, ${esc(p.country)}</div></div>
  <div class="actionRow"><button id="remember"></button><button id="send">Поделиться</button></div></div>
+ ${p.draft?'<p class="draftNotice">На проверке · '+esc(p.reviewHint||'Требуется проверка')+'. Координаты ориентировочные. Исходная форма: '+esc(p.originalShape||'Точка')+'.</p>':''}
  <div class="feature"><section id="photos"></section>
  <div class="facts">${routePanel(p,true)}
- <section><h2>В игре</h2><p>${esc(p.desc)}</p>${external}${p.findInGame?'<h2 style="margin-top:16px">Как найти в игре</h2><p>'+esc(p.findInGame)+'</p>':''}</section>
+ <section><h2>В игре</h2><p>${esc(p.desc)}</p>${external}${p.gameArticle?.startsWith('https://')?'<br><a class="outside" target="_blank" rel="noopener noreferrer" href="'+esc(p.gameArticle)+'">Страница игровой локации</a>':''}${p.findInGame?'<h2 style="margin-top:16px">Как найти в игре</h2><p>'+esc(p.findInGame)+'</p>':''}</section>
  <section><h2>В реальности</h2><p>${esc(p.realStory||p.realCaption||p.city+', '+p.country)}</p>
  ${p.infoSource?.startsWith('https://')?'<a class="outside" target="_blank" rel="noopener noreferrer" href="'+esc(p.infoSource)+'">Источник</a> · ':''}<a class="coords"  target="_blank" rel="noopener noreferrer" href="${osm}">${icon('pin',16)} ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</a>
  <div class="visit41"><a target="_blank" rel="noopener" href="https://yandex.ru/maps/?pt=${p.lng},${p.lat}&amp;z=15">Яндекс Карты →</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=${p.lat},${p.lng}">Google Maps →</a></div>${areaInfo(p)}</section>
  ${p.lookFor?'<section class="focusNote"><h2>На что обратить внимание</h2><p>'+esc(p.lookFor)+'</p></section>':''}
  <a class="primary" href="${mapLink(p)}">${icon('atlas')} Показать на карте</a></div></div>
  <div class="logBox"><section><a class="journalHeading" href="passport.html">Мой паспорт</a><div id="marks"></div></section><section><strong id="myScore"></strong><div id="rating"></div></section><small>Отметки и оценка хранятся в этом браузере. Повторное нажатие снимает выбор.</small></div>
+ ${document.getElementById('importDetails')?.innerHTML||''}
  ${related()}
  <div class="quizBand"><div><h2>Узнаешь другие места по играм?</h2><p>Проверь себя в викторине «Игровая география».</p></div><a class="primary" href="index.html#quiz/guess-city">Начать викторину →</a></div>`
  photoPanel(p,[p.pic,...(p.gallery||'').split(',').map(x=>x.trim()).filter(Boolean)])
@@ -100,9 +102,11 @@ function book(){
  content.innerHTML=`<div class="trail"><a href="index.html">← К карте</a></div><h1>Мой паспорт</h1>
  <p class="dim">Изучено мест — ${groups.viewed[1].length} из ${places.length}. Городов с отметкой «Был здесь» — ${cities.size}.</p>
  <div class="bookFilters">${Object.entries(groups).map(([k,[title,rows]])=>'<button data-tab="'+k+'" aria-pressed="'+(k===tab)+'">'+title+' · '+rows.length+'</button>').join('')}</div>
- ${groups[tab][1].length?tiles(groups[tab][1]):'<p class="dim">Пока пусто. Открой страницу места и поставь отметку.</p>'}
+ ${groups[tab][1].length?tiles(groups[tab][1].slice(0,bookLimit)):'<p class="dim">Пока пусто. Открой страницу места и поставь отметку.</p>'}
+ ${groups[tab][1].length>bookLimit?'<button id="bookMore">Показать ещё</button>':''}
  <p class="dim">Данные хранятся в браузере. Скачать или загрузить прогресс можно в разделе <a href="index.html#favorites">«Избранное»</a>.</p>`
- $('.bookFilters').onclick=e=>{if(e.target.dataset.tab){tab=e.target.dataset.tab;book()}}
+ if($('#bookMore'))$('#bookMore').onclick=()=>{bookLimit+=48;book()}
+ $('.bookFilters').onclick=e=>{if(e.target.dataset.tab){tab=e.target.dataset.tab;bookLimit=48;book()}}
 }
 function updateReader(){
  syncProgress()

@@ -74,6 +74,12 @@ function initCompare(box,id){
 }
 function photoPanel(p,pictures){
  const box=$('#photos')
+ if(p.pic==='pending-photo'){
+  const img=new Image();img.className='main-pic';img.src=mediaSrc(p.realPic||p.pic);img.alt=p.realPic?'Реальная фотография':'Фото пока нет'
+  const note=document.createElement('div');note.className='photoLabel';note.textContent=p.realPic?'Реальная фотография; игровой кадр пока отсутствует.':'Игровой кадр и фотография пока не добавлены.'
+  if(p.realPic){note.append(document.createElement('br'),p.realAuthor||'');for(const [title,url] of [['Оригинал',p.realSource],[p.licenseName||'Лицензия',p.licenseUrl]])if(/^https:\/\//.test(url||'')){const a=document.createElement('a');a.textContent=title;a.href=url;a.target='_blank';a.rel='noopener noreferrer';note.append(' · ',a)}}
+  box.replaceChildren(img,note);return
+ }
 
  const modes=document.createElement('div')
  modes.className='photoModes'
@@ -124,6 +130,7 @@ function photoPanel(p,pictures){
    label.append(active?'Галерея • '+p.game:(p.credit||(p.pic==='moscow'?'Изображение со страницы мода на 4Mods':'Иллюстрация из Steam · '+p.game)))
    if(!active)source(label,'Источник',p.gameSource)
   }
+  if(mode===0&&!p.realPic&&p.draft){label.append(' · Реальная фотография пока не добавлена.')}
   if(mode!==0){
    const desc=document.createElement('div')
    desc.textContent=p.realCaption||p.title
@@ -131,6 +138,7 @@ function photoPanel(p,pictures){
    label.append(p.realAuthor||'Фото')
    source(label,'Оригинал',p.realSource)
    source(label,p.licenseName||'Лицензия',p.licenseUrl)
+   if(p.realPic?.startsWith('ref-real-'))label.append(' · Уменьшено и преобразовано в WebP.')
    if(p.licenseName==='Public domain')label.append(' · Public domain')
   }
  }

@@ -69,7 +69,7 @@
 </section>
 <section id="undoBox" hidden aria-live="polite"></section>
 <footer><button type="button" id="saveData" disabled>Скачать data.js</button><span id="note" role="status">Нет несохранённых изменений</span></footer>
-<script src="editor-state.js?v=0.4.2.1"></script><script src="media.js?v=0.4.2.1"></script><script src="editor-media.js?v=0.4.2.1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2.1"></script><script src="draw.js?v=0.4.2.1"></script><script src="align.js"></script><script src="data.js?v=0.4.2.1"></script><script src="catalog-core.js?v=0.4.2.1"></script><script>
+<script src="editor-state.js?v=0.4.2.3"></script><script src="media.js?v=0.4.2.3"></script><script src="editor-media.js?v=0.4.2.3"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2.3"></script><script src="draw.js?v=0.4.2.3"></script><script src="align.js"></script><script src="data.js?v=0.4.2.3"></script><script src="catalog-core.js?v=0.4.2.3"></script><script src="review-data.js?v=0.4.2.3"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -78,7 +78,7 @@ function syncMeta(){
   for(const g of now[kind])if(!rows.some(t=>t.key===g.key)){
    let id=g.id
    while(rows.some(t=>t.id===id))id=makeId(kind)
-   rows.push({key:g.key,id,cover:g.cover,text:g.text,quiz:'guess-city'})
+   rows.push({key:g.key,id,cover:g.cover==='pending-photo'?'':g.cover,text:g.rows.every(p=>p.draft)?'':g.text,quiz:'guess-city'})
   }
  }
 }
@@ -91,7 +91,7 @@ function updateDirty(value){
 }
 function mark(){updateDirty(true)}
 function reconcile(){updateDirty(JSON.stringify(lists)!==baseline)}
-function labelOf(a){return mode>=2?a.key.replace('|',' · '):mode?a[0]:a.game+' · '+a.title+' — '+a.city+', '+a.country}
+function labelOf(a){return mode>=2?a.key.replace('|',' · '):mode?a[0]:(a.draft?'[Проверка] ':'')+a.game+' · '+a.title+' — '+a.city+', '+a.country}
 function closeForm(){
  if(editMap){editMap.remove();editMap=null}
  F.replaceChildren();F.hidden=true;el('formTools').hidden=true
@@ -256,6 +256,12 @@ function draw(){
  route.target='_blank';route.textContent=route.hash
  F.append('Постоянный адрес после сохранения • ',route)
  if(!mode){
+ if(a.draft||a.originalShape){
+  const origin=document.createElement('p');origin.textContent='Каталог: '+a.id+' · '+(a.originalShape||'Точка')+' · '+(a.reviewHint||'');F.append(origin)
+  const link=document.createElement('a');link.textContent='Исходные данные каталога ↗';link.href='review.html?id='+encodeURIComponent(a.id);link.target='_blank';F.append(link)
+  const label=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.checked=!a.draft;label.append(check,' Проверено: координаты, игровая сцена и фотографии');F.append(label)
+  check.onchange=()=>{a.draft=!check.checked;mark()}
+ }
  for(let [k,t] of Object.entries({title:'Название в игре',city:'Город',country:'Страна',game:'Игра'}))field(t,a,k,req)
  field('Оригинальное название и регион в игре',a,'originalName')
  field('Название в реальности',a,'realName',req)
@@ -295,14 +301,17 @@ function draw(){
  q.forEach((v,j)=>field(j===0?'Текст вопроса':j===1?'Правильный ответ':a[5]==="pair"&&j===3?'Пояснение с датами':'Неверный вариант '+(j-1),q,j,req))
  })
 }
+function editorialReady(p){return p.draft||!p.originalShape||(['desc','realStory','findInGame','lookFor','gameSource','realSource','realAuthor','licenseName','licenseUrl','infoSource'].every(k=>typeof p[k]==='string'&&p[k].trim())&&!/Локация из рабочего каталога|ещё проверяется|кадр пока отсутствует|кадр ещё подбирается/i.test(p.desc))}
 function valid(){if(F.hidden)return true;if(!mode&&zoneError(places[index])){alert(zoneError(places[index]));return false}
 if(!F.reportValidity())return false
  for(const keys of [places.map(p=>p.id),rounds.map(q=>q[4])]){
   if(keys.some(k=>!/^[-a-z0-9_]+$/.test(k)) || new Set(keys).size!==keys.length){alert('Отсутствует ID или есть дубликат. Проверь data.js.');return false}
  }
+ if(!mode&&!places[index].draft&&places[index].originalShape&&(places[index].pic==='pending-photo'||!places[index].realPic)){alert('Для подтверждения добавь игровой кадр и реальное фото.');return false}
+ if(!mode&&!editorialReady(places[index])){alert('Для подтверждения карточки заполни описание, реальную историю, поиск в игре, детали сравнения и источники обоих изображений.');return false}
  if(!mode && (!/^https:\/\/[^\s"<>]+$/i.test(places[index].url)||!URL.canParse(places[index].url))){alert('Проверь HTTPS-ссылку');return false}
  for(let x of F.querySelectorAll('input,textarea')){
- if((x.required&&!x.value.trim())||/[<>"&]/.test(x.value)&&x.type!='url'){alert('Заполни поле. Используй кавычки «ёлочки» и текст без символов < > & и прямых двойных кавычек.');x.focus();return false}
+ if((x.required&&!x.value.trim())){alert('Заполни обязательное поле.');x.focus();return false}
  }
  if(mode===1&&rounds[index][3].some(q=>{let opts=q.slice(1,rounds[index][5]==="pair"?3:5).map(x=>x.trim().toLowerCase());return new Set(opts).size!==opts.length})){alert('Варианты ответа должны отличаться');return false}
  return true}
@@ -327,7 +336,7 @@ function save(){
  if(deleted.length&&!confirm('Скачать data.js с удалёнными локациями ('+deleted.length+')? После скачивания отмена в этой сессии будет недоступна.'))return
  syncMeta()
  for(const ids of [places.map(p=>p.id),rounds.map(q=>q[4])])if(ids.some(id=>!/^[-a-z0-9_]+$/.test(id))||new Set(ids).size!==ids.length){alert('Проверь ID записей.');return}
- for(const p of places){const err=zoneError(p);if(err||!p.title||!p.game||!p.city||!p.country||!p.realName||!p.pic||!Number.isFinite(p.lat)||!Number.isFinite(p.lng)||!/^https:\/\//.test(p.url)){alert('Проверь локацию «'+p.title+'»: '+(err||'не заполнены обязательные поля'));return}}
+ for(const p of places){const err=zoneError(p);if(err||!editorialReady(p)||!p.title||!p.game||!p.city||!p.country||!p.realName||!p.pic||(!p.draft&&(p.pic==='pending-photo'||(p.originalShape&&!p.realPic)))||!Number.isFinite(p.lat)||!Number.isFinite(p.lng)||!/^https:\/\//.test(p.url)){alert('Проверь локацию «'+p.title+'»: '+(err||'не заполнены обязательные поля'));return}}
  const body='const places = '+JSON.stringify(places,null,2)+';\nconst rounds = '+JSON.stringify(rounds,null,2)+';\nconst catalogMeta = '+JSON.stringify(catalogMeta,null,2)+';\n'
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'text/javascript'}));a.download='data.js';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)
  baseline=JSON.stringify(lists);deleted.length=0;reconcile();undoView();home();N.textContent='Файл скачан. Замени data.js и запусти сборку.'
@@ -335,4 +344,14 @@ function save(){
 el('saveData').onclick=save
 F.onsubmit=e=>{e.preventDefault();save()}
 window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}}
+const candidateId=new URLSearchParams(location.search).get('candidate')
+if(candidateId){
+ const existing=places.findIndex(p=>p.id===candidateId)
+ const candidate=reviewRecords.find(r=>r.id===candidateId&&!r.duplicateOf)
+ if(existing>=0){
+  enter('edit');index=existing;P.value=String(index);snapshot=structuredClone(places[index]);isNew=false;draw()
+ }else if(candidate){
+  enter('add');places[index]=structuredClone(candidate.place);isNew=true;draw();mark()
+ }
+}
 </script></html>

@@ -20,7 +20,7 @@ function photoUpload(input,multi){
   try{
    const names=[]
    for(const file of select.files){
-    const name=(!multi&&input.value.trim())||file.name.replace(/\.[^.]+$/,'').replace(/[^a-zA-Z0-9_-]+/g,'-').replace(/^-+|-+$/g,'')||'photo-'+Date.now()
+    const name=(!multi&&input.value.trim()!=='pending-photo'&&input.value.trim())||file.name.replace(/\.[^.]+$/,'').replace(/[^a-zA-Z0-9_-]+/g,'-').replace(/^-+|-+$/g,'')||'photo-'+Date.now()
     if(!/^[a-zA-Z0-9_-]+$/.test(name))throw Error('Недопустимое имя файла')
     const full=await editorEncode(file),thumb=await editorEncode(file,480,.76)
     const previous=editorPhotos.get(name);if(previous)URL.revokeObjectURL(previous.url)

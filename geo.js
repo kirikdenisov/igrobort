@@ -35,8 +35,8 @@ function geoIcon(p,list=[p],side='below'){
  const title=many?(list.every(x=>x.city===p.city)?p.city:'Локации рядом'):p.title
  const path=p.id==='subtransit-kalininskaya'?'M5 6Q5 3 12 3T19 6v10l-2 2H7l-2-2zM5 11h14m-7-7v7m-4 3h1m6 0h1M9 18l-3 3m9-3 3 3':p.genre==='Симуляторы'?'M5 17V6Q5 3 12 3T19 6V17H5ZM5 11H19M8 14h1m6 0h1M7 17v3m10-3v3':p.genre==='Шутеры'?'M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0M12 1v6m0 10v6M1 12h6m10 0h6M12 12h.1':p.genre==='Гонки'?'M4 13l3-7h10l3 7v5H4zM4 12h16M7 15h1m8 0h1M6 18v2m12-2v2':'M3 9Q4 4 9 6h6q5-2 6 3l1 7q0 5-6 0H8q-6 5-6 0zM6 11h4m-2-2v4m7-1h.1m2-2h.1'
  const symbol=many?list.length:`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${path}"/></svg>`
- const sub=many?[...new Set(list.map(t=>t.shortGame||t.game))].join(' · '):game
- return L.divIcon({className:'spot m'+p.id+ ' '+side+(many?' cluster':''),iconSize:[36,40],iconAnchor:[18,39],html:`<div class="dot41">${symbol}</div><div class="caption41"><b>${geoEscape(title)}</b><span>${geoEscape(sub)}</span></div>`})
+ const sub=many?[...new Set(list.map(t=>t.shortGame||t.game))].slice(0,3).join(' · '):game
+ return L.divIcon({className:'spot m'+p.id+ ' '+side+(many?' cluster':'')+(list.every(t=>t.draft)?' draftPin':''),iconSize:[36,40],iconAnchor:[18,39],html:`<div class="dot41">${symbol}</div><div class="caption41"><b>${geoEscape(title)}</b><span>${geoEscape(sub)}</span></div>`})
 }
 function labelSide(pt,size,occupied){
  const x=pt.x,y=pt.y

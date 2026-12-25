@@ -1,3 +1,15 @@
 /dist/
 /build-report.json
 __pycache__/
+/place-*.html
+/game-*.html
+/city-*.html
+/place.html
+/game.html
+/city.html
+/games.html
+/cities.html
+/passport.html
+/pages.js
+/sitemap.xml
+/atlas-data.js

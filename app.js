@@ -134,7 +134,7 @@ function paint(){
  }
  const occupied=groups.map(({pt})=>[pt.x-20,pt.y-40,pt.x+20,pt.y])
  for(let {list,pt} of groups){
- const p=list[0],n=list.length,tip=list.map(t=>t.game+' · '+t.title).join(' / ')
+ const p=list[0],n=list.length,tip=list.slice(0,6).map(t=>t.game+' · '+t.title).join(' / ')+(n>6?' … +'+(n-6):'')
  const markerIcon=geoIcon(p,list,labelSide(pt,map.getSize(),occupied))
  const m=L.marker(p,{title:tip,alt:tip,icon:markerIcon,riseOnHover:true}).addTo(pins)
  m.getElement().setAttribute('aria-label',tip)
@@ -160,23 +160,23 @@ $('#mobile').onclick=()=>{
  if(selected){map.panTo(selected,{animate:false});positionPin()}
 }
 map.on('resize',()=>{if(selected&&G.hidden){map.panTo(selected,{animate:false});positionPin()}})
-function bookmark(p){return '<button class="save '+(saved.includes(p.id)?'saved':'')+'" aria-label="Избранное — '+p.title+'" aria-pressed="'+saved.includes(p.id)+'" data-save="'+p.id+'">'+icon('save',19)+'</button>'}
+function bookmark(p){return '<button class="save '+(saved.includes(p.id)?'saved':'')+'" aria-label="Избранное — '+geoEscape(p.title)+'" aria-pressed="'+saved.includes(p.id)+'" data-save="'+p.id+'">'+icon('save',19)+'</button>'}
 function distKm(p){if(!userLoc)return null;const d=map.distance(userLoc,[p.lat,p.lng])/1000;return d<1?Math.round(d*1000)+' м':d<100?d.toFixed(1)+' км':Math.round(d)+' км'}
-function loc(p){const d=nearActive&&userLoc?distKm(p):null;return '<span class="info">'+icon('pin',14)+p.city+', '+p.country+(d?' · <span class="dist-tag">'+d+'</span>':'')+'</span>'}
-function kind(p){return '<span class="kind '+(p.type=='Мод'?'mod':'')+'">'+p.type+'</span>'+(p.genre?' <span class="genre-tag">· '+p.genre+'</span>':'')+(visited.includes(p.id)?'<span class="visited-dot" title="Изучено"></span>':'')}
+function loc(p){const d=nearActive&&userLoc?distKm(p):null;return '<span class="info">'+icon('pin',14)+geoEscape(p.city)+', '+geoEscape(p.country)+(d?' · <span class="dist-tag">'+d+'</span>':'')+'</span>'}
+function kind(p){return '<span class="kind '+(p.type=='Мод'?'mod':'')+'">'+geoEscape(p.type)+'</span>'+(p.genre?' <span class="genre-tag">· '+geoEscape(p.genre)+'</span>':'')+(p.draft?'<span class="draftTag">На проверке</span>':'')+(visited.includes(p.id)?'<span class="visited-dot" title="Изучено"></span>':'')}
 let scope=null
 function listPath(){return scope?scope.kind+'/'+scope.id:only?'favorites':''}
 const searchIndex=new Map(places.map(p=>[p.id,[p.title,p.city,p.country,p.game,p.genre,p.desc,p.aliases,p.realName,p.originalName,p.shortGame,routeText(p)].join(' ').toLowerCase()]))
-let listLimit=48
+let listLimit=48,showDrafts=true
 function match(){
  const query=term.trim().toLowerCase(),scopeIds=scope?new Set(scope.rows.map(p=>p.id)):null,savedIds=new Set(saved)
- items=places.filter(p=>(!scopeIds||scopeIds.has(p.id))&&(!only||savedIds.has(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&(gameFilter=='Все игры'||p.game==gameFilter)&&searchIndex.get(p.id).includes(query))
+ items=places.filter(p=>(showDrafts||only||!p.draft)&&(!scopeIds||scopeIds.has(p.id))&&(!only||savedIds.has(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&(gameFilter=='Все игры'||p.game==gameFilter)&&searchIndex.get(p.id).includes(query))
  if(nearActive&&userLoc)items.sort((a,b)=>map.distance(userLoc,[a.lat,a.lng])-map.distance(userLoc,[b.lat,b.lng]))
 }
 function results(move){
  match();$('#rnd').disabled=!items.length;$('#total').textContent=items.length;$('#count').textContent=saved.length
  const eb=$('#explored');if(eb)eb.textContent='Изучено '+visited.length+'/'+places.length
- $('.scroll').innerHTML=items.slice(0,listLimit).map(p=>'<div class="row" id="r'+p.id+'"><button style="text-align:left;justify-content:flex-start;gap:14px;flex:1" data-place="'+p.id+'"><img loading="lazy" decoding="async" src="'+mediaSrc(p.pic,true)+'" alt=""><span class="txt">'+kind(p)+'<strong>'+p.game+'</strong>'+loc(p)+'<small>'+p.title+'</small></span></button>'+bookmark(p)+'</div>').join('')||'<div class="empty">'+(only&&!saved.length?'Здесь появятся локации, которые вы отметите закладкой.':'Ничего не найдено. Попробуйте другое название или снимите фильтр.')+'<p><button id="reset">Все локации</button></p></div>'
+ $('.scroll').innerHTML=items.slice(0,listLimit).map(p=>'<div class="row" id="r'+p.id+'"><button style="text-align:left;justify-content:flex-start;gap:14px;flex:1" data-place="'+p.id+'"><img loading="lazy" decoding="async" src="'+mediaSrc(p.pic==='pending-photo'&&p.realPic?p.realPic:p.pic,true)+'" alt=""><span class="txt">'+kind(p)+'<strong>'+geoEscape(p.game)+'</strong>'+loc(p)+'<small>'+geoEscape(p.title)+'</small></span></button>'+bookmark(p)+'</div>').join('')||'<div class="empty">'+(only&&!saved.length?'Здесь появятся локации, которые вы отметите закладкой.':'Ничего не найдено. Попробуйте другое название или снимите фильтр.')+'<p><button id="reset">Все локации</button></p></div>'
  if(items.length>listLimit){const b=document.createElement('button');b.id='morePlaces';b.textContent='Показать ещё ('+(items.length-listLimit)+')';$('.scroll').append(b)}
  for(let p of items.slice(0,listLimit)){let r=$('#r'+p.id);r.onmouseenter=()=>$('.m'+p.id)?.classList.add('chosen');r.onmouseleave=()=>$('.m'+p.id)?.classList.remove('chosen')}
  if(move&&items.length){
@@ -191,9 +191,11 @@ function results(move){
 function list(move=false){
  listLimit=48
  selected=null;trainLayers.clearLayers();stationMarks=[];lineIndex=0;stopIndex=-1
- panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1><span class="explored-badge" id="explored"></span>'+(only?'<button id="reset">Все места</button>':'')+'</div><div class="quick-actions"><button class="qbtn" id="rnd">'+icon('dice',16)+'Случайное место</button><button class="qbtn '+(nearActive?'on':'')+'" id="near">'+icon('near',16)+(nearActive?'Рядом: вкл':'Рядом со мной')+'</button></div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра, жанр или мод"></label><div class="filter-row"><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div><select id="gameSel" class="game-select '+(gameFilter!='Все игры'?'on':'')+'" aria-label="Игра">'+gamesList.map(g=>'<option value="'+g+'"'+(gameFilter==g?' selected':'')+'>'+g+'</option>').join('')+'</select></div><div class="genres">'+genresList.map(g=>'<button data-genre="'+g+'" class="'+(genreFilter==g?'on':'')+'">'+g+'</button>').join('')+'</div></div><div class="scroll"></div>'
+ panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1><span class="explored-badge" id="explored"></span>'+(only?'<button id="reset">Все места</button>':'')+'</div><div class="quick-actions"><button class="qbtn" id="rnd">'+icon('dice',16)+'Случайное место</button><button class="qbtn '+(nearActive?'on':'')+'" id="near">'+icon('near',16)+(nearActive?'Рядом: вкл':'Рядом со мной')+'</button></div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра, жанр или мод"></label><div class="filter-row"><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div><select id="gameSel" class="game-select '+(gameFilter!='Все игры'?'on':'')+'" aria-label="Игра">'+gamesList.map(g=>'<option value="'+geoEscape(g)+'"'+(gameFilter==g?' selected':'')+'>'+geoEscape(g)+'</option>').join('')+'</select></div><div class="genres">'+genresList.map(g=>'<button data-genre="'+g+'" class="'+(genreFilter==g?'on':'')+'">'+g+'</button>').join('')+'</div></div><div class="scroll"></div>'
+ $('.padded').insertAdjacentHTML('beforeend','<div class="reviewBar"><label><input id="showDrafts" type="checkbox" '+(showDrafts?'checked':'')+'> Показать черновики</label><a href="review.html">Каталог проверки →</a><a href="Editor.html">Редактор</a></div>')
+ $('#showDrafts').onchange=e=>{showDrafts=e.target.checked;listLimit=48;results(false)}
  if(scope){
-  $('.padded').insertAdjacentHTML('afterbegin','<button id="unscope" class="scope">'+scope.name+' ×</button>')
+  $('.padded').insertAdjacentHTML('afterbegin','<button id="unscope" class="scope">'+geoEscape(scope.name)+' ×</button>')
   $('#unscope').onclick=()=>atlasPage(false)
  }
  if(only){
@@ -253,8 +255,8 @@ function show(p,restore=false,params=new URLSearchParams()){
  panel.innerHTML=`<div class="detail"><div class="line"><button class="back" id="back">К списку</button><button class="share" id="sharePlace">Поделиться</button>${bookmark(p)}</div>
  <h1 class="pinTitle"><a class="open41" href="${pageLink(p.id)}">${e(p.title)} →</a></h1>
  <div class="pinSub"><a href="${catalogHref(groupFor(p,'game'))}">${e(p.game)}</a> · <a href="${catalogHref(groupFor(p,'city'))}">${e(p.city)}</a><br>${p.type==='Прототип'?'Прототип':'В реальности'} · ${e(p.realName||p.title)}</div>
- ${routePanel(p)}${mediaHtml}${areaInfo(p)}${kind(p)}<p>${e(p.desc)}</p>
- <a class="outside" target="_blank" rel="noopener" href="${e(p.url)}">${p.type==='Мод'?'Открыть страницу мода':externalTitle(p.url)} →</a>
+ ${p.draft?'<p class="draftNotice">Черновик · '+e(p.reviewHint||'Требуется проверка')+'. Координаты ориентировочные; форма: '+e(p.originalShape||'Точка')+'.</p>':''}${routePanel(p)}${mediaHtml}${areaInfo(p)}${kind(p)}<p>${e(p.desc)}</p>
+ <a class="outside" target="_blank" rel="noopener" href="${e(p.url)}">${p.type==='Мод'&&!p.draft?'Открыть страницу мода':p.draft?'Источник из каталога':externalTitle(p.url)} →</a>
  <p class="muted">Метка · ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</p>
  <a class="muted" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=14/${p.lat}/${p.lng}">Посмотреть в OpenStreetMap</a><button id="geo"></button></div>`
  photoPanel(p,allPics)
@@ -383,6 +385,7 @@ function route(){
   const [basePath,query]=path.split('?')
   const p=places.find(t=>basePath==='place/'+t.id)
   if(p){
+   if(p.draft)showDrafts=true
    if(!G.hidden||!items.includes(p))atlasPage(false)
    return show(p,false,new URLSearchParams(query))
   }
