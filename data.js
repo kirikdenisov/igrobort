@@ -5199,7 +5199,7 @@ const places = [
     "pic": "ig-c0001-game",
     "gallery": "",
     "realPic": "ig-c0001-real",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Даймонд-сити — укреплённое поселение в послевоенном Бостоне, размещённое внутри бывшего бейсбольного стадиона. На официальном кадре показаны главные ворота с ромбом и зелёным металлом.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://www.mlb.com/redsox/ballpark",
@@ -5218,7 +5218,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
     "realCaption": "Улица Lansdowne Street рядом с Фенуэй-парком, 2009 год.",
     "contextPair": true,
-    "pairNote": "Реальный стадион и его художественная интерпретация."
+    "pairNote": "Реальный стадион и его художественная интерпретация.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0002",
@@ -5236,7 +5251,7 @@ const places = [
     "pic": "ig-c0002-wiki-game",
     "gallery": "",
     "realPic": "ref-real-3840f74046f417",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Дамба Гувера — одна из самых узнаваемых локаций Мохаве в Fallout: New Vegas. В игре массивная бетонная стена и башни над рекой стали важным местом сюжетного противостояния.",
     "url": "https://store.steampowered.com/app/22380/",
     "infoSource": "https://en.wikipedia.org/wiki/Hoover_Dam",
@@ -5256,7 +5271,22 @@ const places = [
     "findInGame": "На карте Мохаве найди Hoover Dam на восточном краю, у реки Колорадо. Осмотри плотину с берега или с подхода к сооружению.",
     "lookFor": "Сопоставь дугу стены, башни, крутые склоны каньона и расположение водохранилища. Игровая версия изменена под сюжет.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0003",
@@ -5274,7 +5304,7 @@ const places = [
     "pic": "ig-c0003-official-game",
     "gallery": "",
     "realPic": "ig-c0003-real",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В The Bus маршрут TXL приводит к терминалам бывшего берлинского аэропорта. В официальном кадре разработчиков воспроизведены въездная эстакада, многоэтажный корпус с надписью Berlin-Tegel и диспетчерская башня.",
     "url": "https://store.steampowered.com/app/491540/",
     "infoSource": "https://en.wikipedia.org/wiki/Berlin_Tegel_Airport",
@@ -5294,7 +5324,22 @@ const places = [
     "credit": "TML-Studios / Aerosoft · официальный скриншот The Bus",
     "findInGame": "Выбери маршрут TXL и проезжай до остановок у аэропорта. Осмотри подъезд к терминалу и здание с надписью Berlin-Tegel.",
     "contextPair": true,
-    "pairNote": "Тот же терминальный комплекс, разные ракурсы."
+    "pairNote": "Тот же терминальный комплекс, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0004",
@@ -5552,7 +5597,7 @@ const places = [
     "pic": "ig-c0011-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2ecca6bed3f394",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Las Vegas. На игровом кадре — знак Welcome to Fabulous Las Vegas у въезда в город. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Welcome_to_Fabulous_Las_Vegas_sign",
@@ -5573,7 +5618,22 @@ const places = [
     "realStory": "Знаменитая вывеска стоит на южном участке Las Vegas Boulevard, близ границы Лас-Вегаса. Она стала узнаваемым символом города.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Las_Vegas",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0012",
@@ -5786,7 +5846,7 @@ const places = [
     "pic": "ig-c0017-wiki-game",
     "gallery": "",
     "realPic": "ref-real-19c7a8b7c22ee6",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin’s Creed II Эцио может пройти по знаменитому мосту во Флоренции или подняться на крыши его лавок. Игровой силуэт состоит из нависающих над рекой построек и арочных пролётов.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://en.wikipedia.org/wiki/Ponte_Vecchio",
@@ -5806,7 +5866,22 @@ const places = [
     "findInGame": "В историческом центре Флоренции иди к реке Арно, к Ponte Vecchio. Осмотри мост с набережной, затем пройди по нему.",
     "lookFor": "Сравни три пролёта моста, центральные открытые арки и выступающие над водой дома.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0018",
@@ -5824,7 +5899,7 @@ const places = [
     "pic": "ig-c0018-wiki-game",
     "gallery": "",
     "realPic": "ref-real-de4065b856e562",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: собор Санта-Мария-дель-Фьоре с огромным куполом и колокольней. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://en.wikipedia.org/wiki/Florence_Cathedral",
@@ -5845,7 +5920,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Algonquin Bridge",
     "findInGame": "Открой карту Firenze и направляйся на Piazza del Duomo.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0019",
@@ -5898,7 +5988,7 @@ const places = [
     "pic": "ig-c0020-metro-game",
     "gallery": "ig-c0020-metro-gallery-1,ig-c0020-metro-gallery-2",
     "realPic": "ref-real-991c996cb6696a",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Ботанический сад» воспроизведена на Калужско-Рижской линии. В игровом зале видны геометрические кессоны на потолке, каменные колонны и прямоугольные узоры пола.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%91%D0%BE%D1%82%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%B0%D0%B4_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
@@ -5919,7 +6009,22 @@ const places = [
     "gameArticle": "https://store.steampowered.com/news/app/1787480/view/4224935490640010946",
     "credit": "KishMish Games · официальный скриншот Metro Simulator 2",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0021",
@@ -5937,7 +6042,7 @@ const places = [
     "pic": "ig-c0021-metro-game",
     "gallery": "ig-c0021-metro-gallery-0,ig-c0021-metro-gallery-2",
     "realPic": "ref-real-c0d85f1c09db4f",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «ВДНХ» воспроизведена на Калужско-Рижской линии. В игровом зале видны светлые пилоны и сводчатые проходы центрального зала.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%92%D0%94%D0%9D%D0%A5_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -5958,7 +6063,22 @@ const places = [
     "licenseUrl": "http://artlibre.org/licence/lal/en",
     "realCaption": "Московское метро: станция «ВДНХ», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0022",
@@ -5976,7 +6096,7 @@ const places = [
     "pic": "ig-c1363-game",
     "gallery": "ig-c1372-game,ig-c1367-game",
     "realPic": "ig-c1363-real",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Metro Simulator 2 воспроизводит Калужско-Рижскую линию от Медведково до Новоясеневской. На сравнении показана станция Калужская: светлый балочный потолок и колонны с тёплой каменной облицовкой.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://nashemetro.ru/lines/6/",
@@ -6125,7 +6245,22 @@ const places = [
     "licenseName": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0023",
@@ -6143,7 +6278,7 @@ const places = [
     "pic": "ig-c0023-metro-game",
     "gallery": "ig-c0023-metro-gallery-1,ig-c0023-metro-gallery-2",
     "realPic": "ref-real-6f5e827e8616dd",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Медведково» воспроизведена на Калужско-Рижской линии. В игровом зале видны светлые колонны, рельефные вставки и красные полосы вдоль путей.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%BA%D0%BE%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -6164,7 +6299,22 @@ const places = [
     "gameArticle": "https://store.steampowered.com/news/app/1787480/view/4259848535834522192",
     "credit": "KishMish Games · официальный скриншот Metro Simulator 2",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0024",
@@ -6182,7 +6332,7 @@ const places = [
     "pic": "ig-c0024-metro-game",
     "gallery": "ig-c0024-metro-gallery-1,ig-c0024-metro-gallery-2",
     "realPic": "ref-real-db301e10da4a9f",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Проспект Мира» воспроизведена на Калужско-Рижской линии. В игровом зале видны массивные светлые пилоны под арками и тёмный геометрический пол.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%D0%9C%D0%B8%D1%80%D0%B0_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE-%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%29",
@@ -6203,7 +6353,22 @@ const places = [
     "gameArticle": "https://store.steampowered.com/news/app/1787480/view/4224938027317018404",
     "credit": "KishMish Games · официальный скриншот Metro Simulator 2",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0025",
@@ -6342,29 +6507,43 @@ const places = [
     "pic": "ig-c0028-wiki-game",
     "gallery": "",
     "realPic": "ref-real-8dcdbd8c22d056",
-    "photoMode": "Отдельно",
-    "desc": "«Таймс-сквер» — локация Tom Clancy's The Division, сопоставленная с местом «Таймс-сквер» (Нью-Йорк). Игровой материал найден на странице «Times Square»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "Заснеженный перекрёсток с огромными рекламными экранами — один из узнаваемых участков Манхэттена в The Division. На игровом кадре пустые улицы и светящиеся фасады передают состояние города после эпидемии.",
     "url": "https://store.steampowered.com/app/365590/",
     "infoSource": "https://en.wikipedia.org/wiki/Times_Square",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P1",
-    "editorialStatus": "candidate-pair",
-    "realCaption": "Times Square · фотография из Wikimedia Commons.",
+    "editorialStatus": "pair-checked",
+    "realCaption": "Таймс-сквер, современная городская застройка.",
     "realAuthor": "Terabass",
     "realSource": "https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "Таймс-сквер — реальное место в регионе Нью-Йорк, США. Источник содержит географическую привязку объекта.",
+    "lookFor": "Сопоставь плотную застройку и светящиеся панели на угловых зданиях. Поток людей, погода и направления обзора различаются.",
+    "realStory": "Таймс-сквер находится на пересечении Бродвея и Седьмой авеню в районе Западных 42–47-й улиц. Площадь известна рекламными экранами, театрами и пешеходными зонами.",
     "catalogEvidence": "https://pixelpilgrimage.com/tom-clancys-the-division/times-square/",
     "gameSource": "https://thedivision.fandom.com/wiki/File:Times_Square.png",
     "gameArticle": "https://thedivision.fandom.com/wiki/Times_Square",
     "credit": "Tom Clancy's The Division · игровой материал, thedivision.fandom.com · загрузил GhostVikingUSMC",
-    "findInGame": "В Tom Clancy's The Division ищи локацию «Times Square». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "Открой карту Манхэттена и найди Times Square в Мидтауне. Осматривай перекрёсток с уровня улицы, ориентируясь на вертикальные экраны.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна площадь, разные направления взгляда.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0029",
@@ -6651,7 +6830,7 @@ const places = [
     "pic": "ig-c0037-wiki-game",
     "gallery": "",
     "realPic": "ref-real-84cd61c7fbd5ef",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В игре обсерватория на холме воспроизведена с центральным куполом и боковыми куполами, на открытой площадке над городом.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://en.wikipedia.org/wiki/Griffith_Observatory",
@@ -6672,7 +6851,22 @@ const places = [
     "credit": "Grand Theft Auto V · игровой материал, gta.fandom.com · загрузил Matrexpingvin",
     "findInGame": "Найди обсерваторию на холмах над городом и подъезжай к парадной площадке.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0038",
@@ -6689,30 +6883,44 @@ const places = [
     "approx": true,
     "pic": "ig-c0038-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-1d2ec2c9b99ff0",
-    "photoMode": "Отдельно",
-    "desc": "«Пирс Дель-Перро» — локация Grand Theft Auto V, сопоставленная с местом «Пирс Санта-Моники» (Santa Monica). Игровой материал найден на странице «Del Perro Pier»; конкретный ракурс требует сверки.",
+    "realPic": "ig-c0038-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В GTA V пирс Дель-Перро выступает в океан из пляжной зоны Лос-Сантоса. На виде сверху видны длинная деревянная площадка и расширенный участок парка аттракционов.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://en.wikipedia.org/wiki/Santa_Monica_Pier",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P1",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "Пирс Санта-Моники · Santa Monica, США. Географическая привязка сверена по статье «Santa Monica Pier». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Смотри на направление пирса относительно пляжа, расширение платформы и расположение аттракционов. Масштаб и ориентация игровой копии изменены.",
+    "realStory": "Пирс Санта-Моники — знаменитый калифорнийский причал на побережье Тихого океана. На нём находится парк Pacific Park с колесом обозрения и американскими горками.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-v/del-perro-pier/",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Santa_monica_pier_entrance_evening.jpg",
-    "realAuthor": "web4camguy",
-    "licenseName": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "realCaption": "Entrance to the Santa Monica Pier, Santa Monica, California, at evening.",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Aerial_Photo_of_Santa_Monica_Pier.jpg",
+    "realAuthor": "Jelson25",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "realCaption": "Пирс Санта-Моники с высоты; фото 2009 года. Изображение уменьшено и преобразовано в WebP.",
     "gameSource": "https://gta.fandom.com/wiki/File:DelPerroPier-GTAV-SatelliteView.jpg",
     "gameArticle": "https://gta.fandom.com/wiki/Del_Perro_Pier",
     "credit": "Grand Theft Auto V · игровой материал, gta.fandom.com · загрузил Thegtaseeker96",
-    "findInGame": "В Grand Theft Auto V ищи локацию «Del Perro Pier». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "На западной окраине Лос-Сантоса пройди по пляжу Дель-Перро до входа на причал. Для общего вида поднимись над берегом на летательном аппарате.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Аэроснимок пирса Санта-Моники; игровой кадр сверху, реальный — под углом.",
+    "align": {
+      "ratio": 1.35,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0039",
@@ -7218,29 +7426,44 @@ const places = [
     "pic": "ig-c0053-wiki-game",
     "gallery": "",
     "realPic": "ref-real-ffa49c7cbe317c",
-    "photoMode": "Отдельно",
-    "desc": "«Meiji Shrine» — локация Persona 5 Royal, сопоставленная с местом «Meiji Jingū» (Shibuya). Игровой материал найден на странице «Meiji Shrine»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Persona 5 Royal храм Мэйдзи представлен спокойным дворцовым двором среди деревьев. Игровая сцена показывает широкую крышу главного здания за открытой площадкой.",
     "url": "https://store.steampowered.com/app/1687950/",
     "infoSource": "https://www.wikidata.org/wiki/Q287165",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realCaption": "Храм Мэйдзи · фотография из Wikimedia Commons.",
+    "editorialStatus": "pair-checked",
+    "realCaption": "Двор святилища Мэйдзи в Токио.",
     "realAuthor": "Tokuzo in Edomura",
     "realSource": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Meiji_Shrine_20190717.jpg",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realStory": "Meiji Jingū — реальное место в регионе Shibuya, Япония. Источник содержит географическую привязку объекта.",
+    "realStory": "Мэйдзи-дзингу — синтоистское святилище в Токио, посвящённое императору Мэйдзи и императрице Сёкэн. Храмовый комплекс окружён лесом.",
     "catalogEvidence": "https://pixelpilgrimage.com/persona-5-royal/meiji-shrine/",
     "gameSource": "https://megamitensei.fandom.com/wiki/File:P5-MeijiShrine.jpg",
     "gameArticle": "https://megamitensei.fandom.com/wiki/Meiji_Shrine",
     "credit": "Persona 5 Royal · игровой материал, megamitensei.fandom.com · загрузил Bluerfn",
-    "findInGame": "В Persona 5 Royal ищи локацию «Meiji Shrine». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "Выбери Meiji Shrine на карте доступных мест Токио, когда локация открыта. Сравнение относится к двору перед главным зданием.",
+    "lookFor": "Смотри на изгиб широкой крыши, центральный вход и деревья по обе стороны. На фотографии двор заполнен посетителями.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Главное здание святилища, масштаб игровой сцены упрощён.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Храм Мэйдзи"
   },
   {
     "id": "ig-c0054",
@@ -8064,7 +8287,7 @@ const places = [
     "pic": "ig-c0077-wiki-game",
     "gallery": "",
     "realPic": "ref-real-374d563f15dedc",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Капитолий в Fallout 3 — разрушенный после катастрофы исторический комплекс на восточном конце Национальной аллеи. Игровой кадр показывает центральный купол и протяжённые крылья.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://en.wikipedia.org/wiki/United_States_Capitol",
@@ -8085,7 +8308,22 @@ const places = [
     "findInGame": "Найди The Capitol Building в восточной части The Mall на карте Столичной пустоши. Осмотри здание с аллеи.",
     "lookFor": "Сравни центральный купол, симметрию крыльев и ступени; повреждения и окружение относятся к вымышленному послевоенному миру.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0078",
@@ -8103,7 +8341,7 @@ const places = [
     "pic": "ig-c0078-wiki-game",
     "gallery": "",
     "realPic": "ref-real-856a5295919b3a",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Fallout 3 район Dupont Circle узнаётся по круглой площади и центральному фонтану, окружённому городской застройкой.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://en.wikipedia.org/wiki/Dupont_Circle",
@@ -8124,7 +8362,22 @@ const places = [
     "findInGame": "Найди Dupont Circle на карте Столичной пустоши и осмотри центральную площадь.",
     "lookFor": "Сравни круглую форму площади, фонтан в центре и расходящиеся улицы. В игре окружение значительно разрушено.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0079",
@@ -8182,29 +8435,44 @@ const places = [
     "pic": "ig-c0080-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1353029d163bb6",
-    "photoMode": "Отдельно",
-    "desc": "«Jefferson Memorial» — локация Fallout 3, сопоставленная с местом «Thomas Jefferson Memorial» (Вашингтон). Игровой материал найден на странице «Jefferson Memorial»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 3 мемориальный комплекс стоит на берегу водоёма среди разрушенного Вашингтона. Округлый купол и кольцо колонн остались узнаваемыми.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://en.wikipedia.org/wiki/Jefferson_Memorial",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Thomas Jefferson Memorial · Вашингтон, США. Географическая привязка сверена по статье «Jefferson Memorial». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Мемориал Томаса Джефферсона — круглая классицистическая ротонда на берегу Tidal Basin в Вашингтоне. Памятник посвящён третьему президенту США.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-3/jefferson-memorial/",
     "realSource": "https://commons.wikimedia.org/wiki/File:JeffersonMemorialNightFB.jpg",
     "realAuthor": "Brian Hamfeldt",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Jefferson Memorial at night from across the Tidal Basin",
+    "realCaption": "Мемориал Джефферсона с противоположного берега Tidal Basin ночью.",
     "gameSource": "https://fallout.fandom.com/wiki/File:Jefferson_Memorial.jpg",
     "gameArticle": "https://fallout.fandom.com/wiki/Jefferson_Memorial",
     "credit": "Fallout 3 · игровой материал, fallout.fandom.com · загрузил Jspoelstra",
-    "findInGame": "В Fallout 3 ищи локацию «Jefferson Memorial». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "Найди Jefferson Memorial в южной части игрового Вашингтона. Для обзора купола отойди от здания к берегу.",
+    "lookFor": "Сравни круглый купол, колоннаду и водное пространство перед мемориалом. В игре изменена прилегающая инфраструктура.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один мемориал; игровая панорама и ночная фотография с берега.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Мемориал Джефферсона"
   },
   {
     "id": "ig-c0081",
@@ -8222,7 +8490,7 @@ const places = [
     "pic": "ig-c0081-wiki-game",
     "gallery": "",
     "realPic": "ref-real-4bea423f54120e",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Мемориал Линкольна в Fallout 3 сохранён как крупное классическое сооружение с колоннадой и ступенями, хотя в вымышленном мире частично повреждён.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://en.wikipedia.org/wiki/Lincoln_Memorial",
@@ -8243,7 +8511,22 @@ const places = [
     "findInGame": "Найди Lincoln Memorial на западном краю The Mall и осмотри ступени фасада.",
     "lookFor": "Сравни ширину колоннады, прямоугольный фронт и лестницу. Реальное здание не имеет игровых разрушений.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0082",
@@ -8261,7 +8544,7 @@ const places = [
     "pic": "ig-c0082-wiki-game",
     "gallery": "",
     "realPic": "ref-real-9de0afad9361ba",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "National Archives в Fallout 3 — повреждённое здание Национального архива с классическим портиком, колоннами и широкой лестницей.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://www.wikidata.org/wiki/Q6970416",
@@ -8282,7 +8565,22 @@ const places = [
     "findInGame": "На карте Столичной пустоши найди National Archives рядом с The Mall. Осмотри главную лестницу и фасад.",
     "lookFor": "Сравни число и ритм колонн, фронтон и широкую лестницу. В игре изображена вымышленная разрушенная версия.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0083",
@@ -8443,7 +8741,7 @@ const places = [
     "pic": "ig-c0087-wiki-game",
     "gallery": "",
     "realPic": "ref-real-71f682aa720764",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Fallout 3 монумент Вашингтона остаётся главным вертикальным ориентиром The Mall, хотя его белый обелиск сильно разрушен в художественном мире игры.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://en.wikipedia.org/wiki/Washington_Monument",
@@ -8464,7 +8762,22 @@ const places = [
     "findInGame": "Найди Washington Monument в центральной части The Mall и посмотри на него с открытого пространства.",
     "lookFor": "Сравни прямые грани, сужающееся завершение и положение на открытой площади. Игровые проломы не являются реальными повреждениями.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0088",
@@ -8482,7 +8795,7 @@ const places = [
     "pic": "ig-c0088-wiki-game",
     "gallery": "",
     "realPic": "ref-real-752c08a4c08780",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Boston Airport в Fallout 4 — руины крупного аэропорта на берегу залива. На игровом кадре заметны разрушенная инфраструктура, фрагменты воздушных судов и характерная близость воды.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://en.wikipedia.org/wiki/Logan_International_Airport",
@@ -8502,7 +8815,22 @@ const places = [
     "findInGame": "На карте Содружества найди Boston Airport в восточной части Бостона, у воды. Для обзора подойди к открытой части территории.",
     "lookFor": "Сравни положение аэропорта относительно воды и города; постапокалиптическая застройка сильно отошла от оригинала.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0089",
@@ -8553,7 +8881,7 @@ const places = [
     "pic": "ig-c0090-wiki-game",
     "gallery": "",
     "realPic": "ref-real-18736910217282",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Банкер-Хилл в Fallout 4 узнаётся по высокому каменному обелиску, возвышающемуся над окружающими домами. В Содружестве рядом с памятником располагается торговое поселение.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://www.wikidata.org/wiki/Q1009561",
@@ -8573,7 +8901,22 @@ const places = [
     "findInGame": "Найди Bunker Hill на карте Содружества, к северу от центральной части Бостона. Высокая башня видна над городской застройкой.",
     "lookFor": "Сопоставь пропорции обелиска и его положение на возвышении. В игре памятник повреждён, а квартал существенно перестроен.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0091",
@@ -8624,7 +8967,7 @@ const places = [
     "pic": "ig-c0092-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d8394ff5652fd2",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Fallout 4 Faneuil Hall показан как исторический кирпичный корпус в послевоенном центре Бостона. Узнаваемы ряды окон и выразительный фронтон.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://en.wikipedia.org/wiki/Faneuil_Hall",
@@ -8645,7 +8988,22 @@ const places = [
     "findInGame": "Найди Faneuil Hall в центральной части Бостона, рядом с торговым районом. Осмотри короткий фасад.",
     "lookFor": "Сравни кирпичную кладку, ритм окон, треугольное завершение фасада и форму крыши. Игровые разрушения и вывески изменены.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0093",
@@ -8703,7 +9061,7 @@ const places = [
     "pic": "ig-c0094-wiki-game",
     "gallery": "",
     "realPic": "ref-real-c039494a8b6e58",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Здание правительства Массачусетса в Fallout 4 сохранило золотой купол, колоннаду и симметричный фасад, несмотря на разрушения.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://www.wikidata.org/wiki/Q1150259",
@@ -8723,7 +9081,22 @@ const places = [
     "findInGame": "Найди Massachusetts State House возле Boston Common. Подойди к главному фасаду со стороны парка.",
     "lookFor": "Сравни золотой купол, ритм колонн, центральную лестницу и боковые части здания.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0095",
@@ -8774,7 +9147,7 @@ const places = [
     "pic": "ig-c0096-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bf03dd916da787",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Old Granary Burying Ground в Fallout 4 — историческое кладбище в плотной городской застройке. В игре сохранились ряды старых надгробий и тесное соседство с городскими зданиями.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://www.wikidata.org/wiki/Q1140339",
@@ -8794,7 +9167,22 @@ const places = [
     "findInGame": "Найди Old Granary Burying Ground в центре игрового Бостона. Зайди на территорию и осмотри ряды надгробий.",
     "lookFor": "Сравни характер вертикальных каменных надгробий и расположение кладбища внутри квартала; конкретные могилы в игре не воспроизведены фотографически.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0097",
@@ -8812,7 +9200,7 @@ const places = [
     "pic": "ig-c0097-wiki-game",
     "gallery": "",
     "realPic": "ref-real-91045b3b705a26",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Old North Church в Fallout 4 — сохранившаяся в художественном мире игры кирпичная церковь с высокой ступенчатой башней.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://en.wikipedia.org/wiki/Old_North_Church",
@@ -8833,7 +9221,22 @@ const places = [
     "credit": "Fallout 4 · игровой материал, fallout.fandom.com · загрузил Mcloganator",
     "findInGame": "Найди Old North Church в North End и осмотри внешнюю башню с улицы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0098",
@@ -8851,7 +9254,7 @@ const places = [
     "pic": "ig-c0098-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5f1a7e719337f6",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "The Castle в Fallout 4 — прибрежная крепость с характерными выступающими бастионами, окружённая водой. В игре сооружение повреждено и связано с Минитменами.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://www.wikidata.org/wiki/Q1438579",
@@ -8871,7 +9274,22 @@ const places = [
     "findInGame": "На карте Содружества найди The Castle на побережье юго-восточного Бостона. Осмотри стены снаружи, со стороны воды.",
     "lookFor": "Сравни выступающие бастионы, низкие массивные стены и положение форта у гавани. Ракурсы фотографий разные.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0099",
@@ -8889,7 +9307,7 @@ const places = [
     "pic": "ig-c0099-wiki-game",
     "gallery": "",
     "realPic": "ref-real-66ebb7a74d0ec5",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "USS Constitution в Fallout 4 — исторический парусный корабль, превращённый в фантастическую локацию на крыше здания. Видны корпус, мачты и такелаж.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://www.wikidata.org/wiki/Q944436",
@@ -8910,7 +9328,22 @@ const places = [
     "findInGame": "Найди отметку USS Constitution в районе Charlestown. Осмотри корабль с улицы и поднимись к доступным проходам.",
     "lookFor": "Сравни деревянный корпус, мачты, чёрно-белую окраску и снасти. Положение корабля на здании и фантастические элементы придуманы для игры.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0100",
@@ -8928,7 +9361,7 @@ const places = [
     "pic": "ig-c0100-wiki-game",
     "gallery": "",
     "realPic": "ref-real-591b6de6d58710",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Уолденский пруд в Fallout 4 — небольшая лесная локация с открытой водой и неровной береговой линией. Игровое место передаёт природный характер окрестностей Конкорда, но выглядит опустевшим и разрушенным.",
     "url": "https://store.steampowered.com/app/377160/",
     "infoSource": "https://en.wikipedia.org/wiki/Walden_Pond",
@@ -8948,7 +9381,22 @@ const places = [
     "findInGame": "На карте Содружества найди Walden Pond в районе Конкорда. Осмотри воду с берега.",
     "lookFor": "Сравни контур водоёма, лесистую береговую линию и то, как игра изменила растительность.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0101",
@@ -9460,7 +9908,7 @@ const places = [
     "pic": "ig-c0114-wiki-game",
     "gallery": "",
     "realPic": "ref-real-c03765ad52b351",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Nelson в Fallout: New Vegas — небольшое поселение в сухой горной долине, окружённое скалистыми склонами. На игровом кадре заметен характерный разброс малоэтажных построек.",
     "url": "https://store.steampowered.com/app/22380/",
     "infoSource": "https://www.wikidata.org/wiki/Q3473162",
@@ -9480,7 +9928,22 @@ const places = [
     "findInGame": "Найди Nelson на восточной стороне карты Мохаве. Осмотри поселение с ближайшего возвышения.",
     "lookFor": "Сопоставь долину, сухой горный рельеф, масштаб домов и общий рисунок поселения; застройка переработана разработчиками.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0115",
@@ -9538,7 +10001,7 @@ const places = [
     "pic": "ig-c0116-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6e966e1eabd9e8",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Old Mormon Fort в Fallout: New Vegas — адаптация старого форта Лас-Вегаса с внутренним двором и защитным периметром.",
     "url": "https://store.steampowered.com/app/22380/",
     "infoSource": "https://www.wikidata.org/wiki/Q3816781",
@@ -9559,7 +10022,22 @@ const places = [
     "credit": "Fallout New Vegas · игровой материал, fallout.fandom.com · загрузил Jspoelstra",
     "findInGame": "Найди Old Mormon Fort в районе Freeside. Осмотри двор и стены вокруг него.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0117",
@@ -9617,7 +10095,7 @@ const places = [
     "pic": "ig-c0118-wiki-game",
     "gallery": "",
     "realPic": "ref-real-24e19feec1c116",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Fallout: New Vegas Ред-Рок-Каньон узнаваем по массивам красноватых отвесных скал и пустынному рельефу. Внутри долины расположено поселение, поэтому природный объект в игре получил собственную сюжетную роль.",
     "url": "https://store.steampowered.com/app/22380/",
     "infoSource": "https://en.wikipedia.org/wiki/Red_Rock_Canyon_National_Conservation_Area",
@@ -9637,7 +10115,22 @@ const places = [
     "findInGame": "Найди Red Rock Canyon в западной части игровой карты Мохаве. Подойди к долине и осмотри склоны издалека.",
     "lookFor": "Сравни цвет и форму скал, контраст красного песчаника со светлыми породами и общий рельеф.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0119",
@@ -10580,7 +11073,7 @@ const places = [
     "pic": "ig-c0145-wiki-game",
     "gallery": "",
     "realPic": "ref-real-50bdc226c73c52",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Kingdom Come: Deliverance Сазавский монастырь — крупный средневековый ансамбль над рекой, с каменными корпусами, церковью и красными кровлями.",
     "url": "https://store.steampowered.com/app/379430/",
     "infoSource": "https://www.wikidata.org/wiki/Q369547",
@@ -10601,7 +11094,22 @@ const places = [
     "findInGame": "Найди Sasau Monastery у реки Sázava на карте средневековой Богемии. Обойди монастырский ансамбль со стороны открытого склона.",
     "lookFor": "Сопоставь положение комплекса, длинный корпус, церковную часть и красные крыши. Реальное фото с воздуха показывает другой ракурс и более позднее состояние.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0146",
@@ -21461,7 +21969,7 @@ const places = [
     "pic": "ig-c0472-landmark-game",
     "gallery": "",
     "realPic": "ref-real-75e68d02724a19",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Bakersfield. На игровом кадре — кинотеатр Fox Theater в центре Бейкерсфилда. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Bakersfield%2C_California",
@@ -21482,7 +21990,22 @@ const places = [
     "realStory": "Исторический Fox Theater в Бейкерсфилде, Калифорния, узнаётся по угловой башне и вертикальной вывеске FOX.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Bakersfield",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0473",
@@ -22206,29 +22729,44 @@ const places = [
     "pic": "ig-c0491-wiki-game",
     "gallery": "",
     "realPic": "ref-real-a76a72d3ab9943",
-    "photoMode": "Отдельно",
-    "desc": "Cape Girardeau — локация дорожной сети American Truck Simulator в дополнении Missouri. Через игровую карту города проходят маршруты I-55, I-55 Bus., US 61, Missouri Route 74, Missouri Route 177. В описании игровой локации отмечены ориентиры: 19 North Spanish Street, Bill Emerson Memorial Bridge, B'Nai Israel Synagogue, Cape Girardeau Court of Common Pleas, Fort D, Missouri Wall of Fame, Old St. Vincent's Church, Southeast Missouri State University River Campus, Welcome to the City of Cape Girardeau sign.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator город Кейп-Джирардо представлен кварталами с кирпичной застройкой и зданием на возвышении. На игровом кадре заметен его колонный вход и высокая башенка.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q866294",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Cape_Girardeau_center.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Cape_Girardeau",
-    "findInGame": "Найди Cape Girardeau на карте мира (дополнение Missouri). Для ориентира используй дороги I-55, I-55 Bus., US 61, Missouri Route 74, Missouri Route 177.",
-    "lookFor": "Проверь в игре следующие ориентиры: 19 North Spanish Street, Bill Emerson Memorial Bridge, B'Nai Israel Synagogue, Cape Girardeau Court of Common Pleas, Fort D, Missouri Wall of Fame, Old St. Vincent's Church, Southeast Missouri State University River Campus, Welcome to the City of Cape Girardeau sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Кейп-Джирардо — город в штате Миссури, США.",
+    "findInGame": "В Миссури открой Cape Girardeau и проедь через центральную часть города. Найди здание с башенкой на возвышении над улицей.",
+    "lookFor": "Сопоставь фронтон, белые колонны и башенку над крышей. В реальности здание видно по оси улицы, а в игре — сбоку.",
+    "realStory": "Кейп-Джирардо расположен на западном берегу Миссисипи в штате Миссури. Исторический центр украшает здание суда Common Pleas Courthouse на холме, позднее использовавшееся городскими властями.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Cape_Girardeau",
     "realSource": "https://commons.wikimedia.org/wiki/File:Cape_Girardeau_dec29-07_(23).jpg",
     "realAuthor": "Drowzy at English Wikipedia",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Cape Girardeau downtown facing the City Hall building",
+    "realCaption": "Центр Кейп-Джирардо; вид по улице на здание городской администрации.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Историческое здание на холме, разные точки наблюдения.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Кейп-Джирардо"
   },
   {
     "id": "ig-c0492",
@@ -22639,7 +23177,7 @@ const places = [
     "pic": "ig-c0502-landmark-game",
     "gallery": "",
     "realPic": "ref-real-f18aee661089ef",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Clinton. На игровом кадре — Oklahoma Route 66 Museum рядом с городской дорогой. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://commons.wikimedia.org/wiki/File:Clinton_02.jpg",
@@ -22660,7 +23198,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Фасад Oklahoma Route 66 Museum.",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0503",
@@ -23158,7 +23711,7 @@ const places = [
     "pic": "ig-c0515-landmark-game",
     "gallery": "",
     "realPic": "ref-real-8277350ced5a5b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Dallas. На игровом кадре — Reunion Tower на фоне небоскрёбов Далласа. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Reunion_Tower",
@@ -23179,7 +23732,22 @@ const places = [
     "realStory": "Reunion Tower — городская смотровая башня в деловом центре Далласа с шарообразной вершиной на высоких опорах.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Dallas",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0516",
@@ -24235,29 +24803,44 @@ const places = [
     "pic": "ig-c0543-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6b214f04cfa4a4",
-    "photoMode": "Отдельно",
-    "desc": "Fort Smith — локация дорожной сети American Truck Simulator в дополнении Arkansas. Через игровую карту города проходят маршруты I-40, I-540, US 64, US 71, US 71B, AR 59. В описании игровой локации отмечены ориентиры: American Heroes, Arkansas River Lift Bridge, Badlands, Bricktown Brewery, Fort Smith National Cemetery, Immaculate Conception Church, Judge Isaac C. Parker Federal Building, Reynolds-Davis Wholesale Grocery Co. Facade, River Park, Ross Pendergraft Park, Sebastian County Courts Building, The Park at West End, U.S. Attorneys Office.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator центральная улица Форт-Смита показана с широкой проезжей частью и низкими кирпичными торговыми зданиями. В перспективе выделяется более высокий прямоугольный корпус.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q79535",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:AR_US_64_Fort_Smith.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Fort_Smith",
-    "findInGame": "Найди Fort Smith на карте мира (дополнение Arkansas). Для ориентира используй дороги I-40, I-540, US 64, US 71, US 71B, AR 59.",
-    "lookFor": "Проверь в игре следующие ориентиры: American Heroes, Arkansas River Lift Bridge, Badlands, Bricktown Brewery, Fort Smith National Cemetery, Immaculate Conception Church, Judge Isaac C. Parker Federal Building, Reynolds-Davis Wholesale Grocery Co. Facade, River Park, Ross Pendergraft Park, Sebastian County Courts Building, The Park at West End, U.S. Attorneys Office. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Форт-Смит — город, один из двух центров округа Сибасчен, Арканзас, США.",
+    "findInGame": "В штате Арканзас найди Fort Smith и осмотри центральную улицу, ориентируясь на Garrison Avenue.",
+    "lookFor": "Сравни протяжённую прямую улицу, ряд кирпичных фасадов и высокое здание вдалеке. Игровая дорога шире, чем на фотографии.",
+    "realStory": "Форт-Смит расположен на реке Арканзас у границы с Оклахомой. Garrison Avenue проходит по историческому центру с сохранившейся коммерческой застройкой.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Fort_Smith",
     "realSource": "https://commons.wikimedia.org/wiki/File:GarrisonFSM.jpg",
     "realAuthor": "Xltel at English Wikipedia",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "realCaption": "Garrison Avenue, Fort Smith, Arkansas",
+    "realCaption": "Garrison Avenue в историческом центре Форт-Смита.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Уличная перспектива центра Форт-Смита; масштаб и трафик различаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Форт-Смит"
   },
   {
     "id": "ig-c0544",
@@ -24635,7 +25218,7 @@ const places = [
     "pic": "ig-c0553-landmark-game",
     "gallery": "",
     "realPic": "ref-real-9163ca3110cfd0",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Grand Canyon Village. На игровом кадре — железнодорожный вокзал Grand Canyon Railway. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Grand_Canyon_Village%2C_Arizona",
@@ -24656,7 +25239,22 @@ const places = [
     "realStory": "Вокзал Grand Canyon в исторической части Grand Canyon Village — деревянное сооружение с характерными выступающими крышами и бревенчатой конструкцией.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Grand_Canyon_Village",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0554",
@@ -24714,7 +25312,7 @@ const places = [
     "pic": "ig-c0555-landmark-game",
     "gallery": "",
     "realPic": "ref-real-8b0f4c302f8a70",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Grand Island. На игровом кадре — здание суда округа Холл в Гранд-Айленде. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q461826",
@@ -24735,7 +25333,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Hall County Courthouse.",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0556",
@@ -24873,7 +25486,7 @@ const places = [
     "pic": "ig-c0559-landmark-game",
     "gallery": "",
     "realPic": "ref-real-5e761fc870d6ed",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Guymon. На игровом кадре — здание суда округа Техас в Гаймоне. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Guymon%2C_Oklahoma",
@@ -24894,7 +25507,22 @@ const places = [
     "realStory": "Texas County Courthouse находится в городе Guymon, Оклахома. Его характерный прямоугольный кирпичный объём и вертикальные оконные проёмы видны с прилегающих улиц.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Guymon",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0560",
@@ -25964,7 +26592,7 @@ const places = [
     "pic": "ig-c0587-landmark-game",
     "gallery": "",
     "realPic": "ref-real-cd8cb6845111fd",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Kingman. На игровом кадре — железнодорожный вокзал Kingman. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q6412806",
@@ -25985,7 +26613,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Железнодорожный вокзал Kingman.",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0588",
@@ -26163,7 +26806,7 @@ const places = [
     "pic": "ig-c0592-landmark-game",
     "gallery": "",
     "realPic": "ref-real-500455d408a22e",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Lake Havasu City. На игровом кадре — London Bridge через канал в Лейк-Хавасу-Сити. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Lake_Havasu_City%2C_Arizona",
@@ -26184,7 +26827,22 @@ const places = [
     "realStory": "London Bridge в Аризоне — перенесённый из Лондона каменный мост, ныне соединяющий берега канала у Lake Havasu City.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Lake_Havasu_City",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0593",
@@ -26755,7 +27413,7 @@ const places = [
     "pic": "ig-c0607-landmark-game",
     "gallery": "",
     "realPic": "ref-real-928f4a51be79da",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Los Angeles. На игровом кадре — надпись WORLD OF TRUCKS на холме Лос-Анджелеса. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Los_Angeles",
@@ -26776,7 +27434,22 @@ const places = [
     "realStory": "Реальный Hollywood Sign — знаменитые белые буквы на склоне холма в Лос-Анджелесе. Игра использует узнаваемый образ как шутливую замену текста.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Los_Angeles",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0608",
@@ -26874,29 +27547,44 @@ const places = [
     "pic": "ig-c0610-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d14a3e3dc83431",
-    "photoMode": "Отдельно",
-    "desc": "Marion — локация дорожной сети American Truck Simulator в дополнении Illinois. Через игровую карту города проходят маршруты I-57, Illinois Route 13. В описании игровой локации отмечены ориентиры: TBA.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator центральная площадь Мариона воспроизведена с круглой островной площадкой и высокой кирпичной башней с часами. Вокруг неё проходит городская улица.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q575399",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Marion_Downtown.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Marion",
-    "findInGame": "Найди Marion на карте мира (дополнение Illinois). Для ориентира используй дороги I-57, Illinois Route 13.",
-    "lookFor": "Проверь в игре следующие ориентиры: TBA. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Марион — город в округе Уильямсон, Иллинойс, США.",
+    "findInGame": "Найди Marion в Иллинойсе и двигайся по городским улицам к центральной площади с часовой башней.",
+    "lookFor": "Сопоставь башню, её зелёное завершение, круговую геометрию площади и фонтаны. Игровой кадр дневной, реальный сделан ночью.",
+    "realStory": "Tower Square Plaza — центральная площадь Мариона в штате Иллинойс. Её заметные элементы — кирпичная часовая башня, пешеходная зона и фонтаны вокруг основания.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Marion",
     "realSource": "https://commons.wikimedia.org/wiki/File:City_of_Marion,_IL_Fountains.jpg",
     "realAuthor": "Aaron Price, Reporter",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Tower Square Plaza Fountains at Night in Marion, Illinois",
+    "realCaption": "Tower Square Plaza в Марионе с ночной подсветкой фонтанов.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна площадь и часовая башня, дневной и ночной вид.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Марион — Tower Square"
   },
   {
     "id": "ig-c0611",
@@ -27274,29 +27962,44 @@ const places = [
     "pic": "ig-c0620-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b5aed3da0dc014",
-    "photoMode": "Отдельно",
-    "desc": "Mitchell — локация дорожной сети American Truck Simulator в дополнении South Dakota. Через игровую карту города проходят маршруты I-90. В описании игровой локации отмечены ориентиры: Corn Palace.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator в центре Митчелла можно увидеть Corn Palace — необычное здание с декоративными куполами, флагами и орнаментами на стенах.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q1988986",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Mitchell_Downtown.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Mitchell",
-    "findInGame": "Найди Mitchell на карте мира (дополнение South Dakota). Для ориентира используй дороги I-90.",
-    "lookFor": "Проверь в игре следующие ориентиры: Corn Palace. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Митчелл — город, центр округа Дэвисон, Южная Дакота, США.",
+    "findInGame": "Открой Mitchell и осмотри центральные улицы. Ориентируйся на крупное украшенное здание с куполами и флагами.",
+    "lookFor": "Сравни объём здания, силуэт куполов и декоративные панели. Рисунки и цвета фасада могут отличаться в разные годы.",
+    "realStory": "Corn Palace в Митчелле, Южная Дакота, — выставочный и концертный зал, известный фасадными композициями из кукурузы и других растительных материалов. Оформление регулярно обновляется.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Mitchell",
     "realSource": "https://commons.wikimedia.org/wiki/File:CornPalace2008.jpg",
     "realAuthor": "Parkerdr",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "Mitchell Corn Palace, Mitchell, South Dakota.  Shown in 2008 decorations.",
+    "realCaption": "Corn Palace в Митчелле с декором 2008 года.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один Corn Palace, оформление фасада меняется со временем.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Митчелл — Corn Palace"
   },
   {
     "id": "ig-c0621",
@@ -27666,30 +28369,45 @@ const places = [
     "approx": true,
     "pic": "ig-c0630-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-5e475949620d0f",
-    "photoMode": "Отдельно",
-    "desc": "New Orleans — локация дорожной сети American Truck Simulator в дополнении Louisiana. Через игровую карту города проходят маршруты I-10, I-12, I-55, US 90. В описании игровой локации отмечены ориентиры: Canal Street, Crescent City Connection, Louisiana Superdome (branded \"New Orleans Dome\"), National World War II Museum, New Orleans Convention Center, Smoothie King Center (branded \"Super Juice Center\").",
+    "realPic": "ig-c0630-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator на панораме Нового Орлеана видны две крупные арены: массивный овальный Superdome и соседнее более низкое здание Smoothie King Center.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/New_Orleans",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:New_Orleans_Panorama.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/New_Orleans",
-    "realCaption": "New Orleans · фотография из Wikimedia Commons.",
-    "realAuthor": "George Bannister",
-    "realSource": "https://commons.wikimedia.org/wiki/File:New_Orleans_from_the_Air_September_2019_-_Central_Business_District_Skyline_(cropped).jpg",
-    "licenseName": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "findInGame": "Найди New Orleans на карте мира (дополнение Louisiana). Для ориентира используй дороги I-10, I-12, I-55, US 90.",
-    "lookFor": "Проверь в игре следующие ориентиры: Canal Street, Crescent City Connection, Louisiana Superdome (branded \"New Orleans Dome\"), National World War II Museum, New Orleans Convention Center, Smoothie King Center (branded \"Super Juice Center\"). Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Новий Орлеан, Louisiana — город. Местоположение: Новий Орлеан, США.",
+    "realCaption": "Superdome и соседняя арена в Новом Орлеане, август 2008 года. Изображение уменьшено и преобразовано в WebP.",
+    "realAuthor": "Jacinta Quesada",
+    "realSource": "https://commons.wikimedia.org/wiki/File:FEMA_-_37671_-_Aerial_of_repaired_Super_Dome_in_New_Orleans,_Louisiana.jpg",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "findInGame": "Найди New Orleans в Луизиане. Осмотри район больших стадионов возле центральных автомагистралей.",
+    "lookFor": "Сравни овальный купол главной арены, низкое многоугольное здание рядом и взаимное расположение этих сооружений. Направление взгляда отличается.",
+    "realStory": "Caesars Superdome — крытый стадион в деловом районе Нового Орлеана. Рядом расположен Smoothie King Center; вместе они образуют узнаваемый спортивный комплекс города.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/New_Orleans",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзорные изображения одного спортивного комплекса с разных сторон.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Новый Орлеан — стадионы"
   },
   {
     "id": "ig-c0631",
@@ -27827,7 +28545,7 @@ const places = [
     "pic": "ig-c0634-landmark-game",
     "gallery": "",
     "realPic": "ref-real-293e9ad6c55590",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен North Platte. На игровом кадре — смотровая башня Golden Spike Tower в Норт-Платте. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/North_Platte%2C_Nebraska",
@@ -27848,7 +28566,22 @@ const places = [
     "realStory": "Golden Spike Tower находится у большого железнодорожного двора Bailey Yard в Норт-Платте, Небраска. Башня позволяет обозревать территорию сортировочной станции.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/North_Platte",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0635",
@@ -27986,7 +28719,7 @@ const places = [
     "pic": "ig-c0638-landmark-game",
     "gallery": "",
     "realPic": "ref-real-ebed3bda76b289",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Oklahoma City. На игровом кадре — небоскрёб Devon Energy Center в Оклахома-Сити. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Devon_Energy_Center",
@@ -28007,7 +28740,22 @@ const places = [
     "realStory": "Devon Energy Center — одна из определяющих высотных доминант центра Оклахома-Сити. Стеклянный фасад и гранёное завершение делают башню узнаваемой.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Oklahoma_City",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0639",
@@ -28065,29 +28813,44 @@ const places = [
     "pic": "ig-c0640-wiki-game",
     "gallery": "",
     "realPic": "ref-real-e6351e8713ff05",
-    "photoMode": "Отдельно",
-    "desc": "Omaha — локация дорожной сети American Truck Simulator в дополнении Nebraska. Через игровую карту города проходят маршруты I-80, I-480, I-680, US 75, US 275, N-36, N-50, N-92. В описании игровой локации отмечены ориентиры: Brookside Church, Desert Dome, First National Bank Tower, Florence Mill, Highland Tower, Jackson Tower, King of Kings Church, Livestock Exchange Building, Lumen Building, Mormon Bridge, Omaha World-Herald Building, Park Towers, South Omaha Veterans Memorial Bridge, St. John the Baptist Greek Orthodox Church, St. Peter Catholic Church, The Farnam, Autograph Collection, Union Pacific Center, Veterans Memorial Bridge Plaque, WoodmenLife Tower.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator Омаха встречает водителей панорамой делового центра над автомагистралью. Две высокие прямоугольные башни задают силуэт города.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Omaha%2C_Nebraska",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Omaha_skyline.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Omaha",
-    "realCaption": "Omaha, Nebraska · фотография из Wikimedia Commons.",
+    "realCaption": "Панорама центральной Омахи.",
     "realAuthor": "Quintin Soloviev",
     "realSource": "https://commons.wikimedia.org/wiki/File:Omaha,_Nebraska.jpg",
     "licenseName": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "findInGame": "Найди Omaha на карте мира (дополнение Nebraska). Для ориентира используй дороги I-80, I-480, I-680, US 75, US 275, N-36, N-50, N-92.",
-    "lookFor": "Проверь в игре следующие ориентиры: Brookside Church, Desert Dome, First National Bank Tower, Florence Mill, Highland Tower, Jackson Tower, King of Kings Church, Livestock Exchange Building, Lumen Building, Mormon Bridge, Omaha World-Herald Building, Park Towers, South Omaha Veterans Memorial Bridge, St. John the Baptist Greek Orthodox Church, St. Peter Catholic Church, The Farnam, Autograph Collection, Union Pacific Center, Veterans Memorial Bridge Plaque, WoodmenLife Tower. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Омаха, Nebraska — город. Местоположение: Омаха, США.",
+    "findInGame": "При въезде в Omaha осмотри линию высотных зданий в центральной части города с автомагистрали.",
+    "lookFor": "Сравни силуэты двух высоких башен и окружающие более низкие здания. Реальная фотография показывает центр с воздуха, а не точку на трассе.",
+    "realStory": "Омаха — крупнейший город Небраски, расположенный у реки Миссури. Среди высотных ориентиров центра выделяются First National Bank Tower и Woodmen Tower.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Omaha",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Городской силуэт, а не идентичный дорожный ракурс.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Омаха"
   },
   {
     "id": "ig-c0641",
@@ -28364,7 +29127,7 @@ const places = [
     "pic": "ig-c0648-landmark-game",
     "gallery": "",
     "realPic": "ref-real-8df64b9609a493",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Phillipsburg. На игровом кадре — Phillips County Courthouse в Филлипсберге. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q1022993",
@@ -28385,7 +29148,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Phillips County Courthouse.",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0649",
@@ -28443,29 +29221,44 @@ const places = [
     "pic": "ig-c0650-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0ad7d8b5582e09",
-    "photoMode": "Отдельно",
-    "desc": "Pierre — локация дорожной сети American Truck Simulator в дополнении South Dakota. Через игровую карту города проходят маршруты US 14, US 83. В описании игровой локации отмечены ориентиры: Pierre Regional Airport, South Dakota State Capitol.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator над невысокой застройкой Пирра виден купол здания Капитолия Южной Дакоты. Он служит заметным ориентиром на городской панораме.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q40747",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Pierre_Downtown.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Pierre",
-    "findInGame": "Найди Pierre на карте мира (дополнение South Dakota). Для ориентира используй дороги US 14, US 83.",
-    "lookFor": "Проверь в игре следующие ориентиры: Pierre Regional Airport, South Dakota State Capitol. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Пирр — столица штата Южная Дакота.",
+    "findInGame": "Открой Pierre и осмотри центральную застройку. Ищи купол Капитолия, поднимающийся над деревьями.",
+    "lookFor": "На игровой панораме Капитолий находится вдалеке; сравни прежде всего форму купола и его положение над городом. Реальный снимок сделан ближе.",
+    "realStory": "Пирр — столица Южной Дакоты на берегу Миссури. Здание Капитолия штата узнаваемо по центральному куполу и симметричному классицистическому фасаду.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Pierre",
     "realSource": "https://commons.wikimedia.org/wiki/File:South_Dakota_State_Capitol,_Capitol_Avenue,_Pierre,_SD_-_53748063274.jpg",
     "realAuthor": "w_lemay",
     "licenseName": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "realCaption": "South Dakota State Capitol, Pierre, South Dakota",
+    "realCaption": "Капитолий Южной Дакоты в Пирре.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Купол Капитолия на игровой панораме и реальный главный фасад.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Пирр — Капитолий"
   },
   {
     "id": "ig-c0651",
@@ -28709,7 +29502,7 @@ const places = [
     "pic": "ig-c0657-landmark-game",
     "gallery": "",
     "realPic": "ref-real-7e106004197cff",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Portland. На игровом кадре — подъёмный Steel Bridge через реку Уилламетт. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q7231866",
@@ -28730,7 +29523,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:PortlandORSteelBridge.jpg",
     "credit": "American Truck Simulator · игровой кадр, Truck Simulator Wiki · загрузил Pcj",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0658",
@@ -28974,7 +29782,7 @@ const places = [
     "pic": "ig-c0664-landmark-game",
     "gallery": "",
     "realPic": "ref-real-d4cb95fb03a084",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен Raton. На игровом кадре — вокзал Raton с башней и аркадами. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q7295890",
@@ -28995,7 +29803,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Raton_Station.png",
     "credit": "American Truck Simulator · игровой кадр, Truck Simulator Wiki · загрузил BoxoRandom",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0665",
@@ -29693,7 +30516,7 @@ const places = [
     "pic": "ig-c0682-landmark-game",
     "gallery": "",
     "realPic": "ref-real-55d156d2c98ac1",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В American Truck Simulator представлен San Francisco. На игровом кадре — мост Золотые Ворота на подъезде к Сан-Франциско. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/San_Francisco",
@@ -29714,7 +30537,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:San_Francisco_1.50_Golden_Gate_Bridge.png",
     "credit": "American Truck Simulator · игровой кадр, Truck Simulator Wiki · загрузил BoxoRandom",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0683",
@@ -30038,29 +30876,44 @@ const places = [
     "pic": "ig-c0691-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0dd588aecbe8e4",
-    "photoMode": "Отдельно",
-    "desc": "Shreveport — локация дорожной сети American Truck Simulator в дополнении Louisiana. Через игровую карту города проходят маршруты I-20, I-49, I-220, US 71, US 171, LA 1. ",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator Шривпорт представлен деловой застройкой у реки. На панораме заметна высотная башня с арочным завершением, окружённая прямоугольными зданиями.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q80517",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сверь конфигурацию дорожной развязки и указатели I-20, I-49, I-220, US 71, US 171, LA 1. Игровой масштаб уменьшен; точный ракурс пары ещё не подтверждён.",
-    "realStory": "Шривпорт, Louisiana — город в Луизиане, США. Местоположение: Шривпорт, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сопоставь высокую башню с округлым верхом и соседние прямоугольные корпуса. Реальный снимок сделан с берега у моста; игровой — с городской дороги.",
+    "realStory": "Шривпорт находится на реке Ред-Ривер на северо-западе Луизианы. Высотные здания центрального делового района формируют узнаваемый городской силуэт.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Shreveport",
-    "findInGame": "Найди Shreveport на карте мира (дополнение Louisiana). Для ориентира используй дороги I-20, I-49, I-220, US 71, US 171, LA 1.",
+    "findInGame": "Найди Shreveport и осмотри панораму центра с дорог у реки.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Shreveport",
     "realSource": "https://commons.wikimedia.org/wiki/File:Shreveport_LA,_USA_-_panoramio_(6).jpg",
     "realAuthor": "Roman Eugeniusz",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "Red River Bridge in Shreveport, LA, USA",
+    "realCaption": "Ред-Ривер и деловой центр Шривпорта на дальнем берегу.",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Shreveport_Panorama.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение городской панорамы; мост на реальном фото не является точкой игрового кадра.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Шривпорт"
   },
   {
     "id": "ig-c0692",
@@ -30736,30 +31589,45 @@ const places = [
     "approx": true,
     "pic": "ig-c0709-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-73952aa19da0ca",
-    "photoMode": "Отдельно",
-    "desc": "Tacoma — локация дорожной сети American Truck Simulator в дополнении Washington. В описании игровой локации отмечены ориентиры: 1201 Pacific, 909 A Street Building, East 21st Street Bridge, East 34th Street Bridge, Hotel Murano, Key Bank Center, Pacific Towers, Port of Tacoma, Tacoma Dome, Tacoma Financial Center, Tacoma Municipal Building, True Blue Building, Washington Building, World Trade Center Tacoma.",
+    "realPic": "ig-c0709-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator крупный крытый зал Tacoma Dome расположен рядом с автомагистралью. На игровой панораме виден его белый купол с геометрическим рисунком поверхности.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q199797",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: 1201 Pacific, 909 A Street Building, East 21st Street Bridge, East 34th Street Bridge, Hotel Murano, Key Bank Center, Pacific Towers, Port of Tacoma, Tacoma Dome, Tacoma Financial Center, Tacoma Municipal Building, True Blue Building, Washington Building, World Trade Center Tacoma. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Такома, Washington — город на северо-западе США, штат Вашингтон. Местоположение: Такома, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сопоставь контур купола, треугольные секции крыши и положение арены рядом с трассой. На реальном кадре часть нижней зоны закрывает дорожное ограждение.",
+    "realStory": "Tacoma Dome — многофункциональная арена в Такоме, штат Вашингтон. Её большая купольная крыша с треугольным рисунком хорошо видна с прилегающей Interstate 5.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Tacoma",
-    "findInGame": "Найди Tacoma на карте мира (дополнение Washington). Сверь название на карте и выбери городской участок дороги.",
+    "findInGame": "Найди Tacoma и проедь по автомагистрали I-5 возле городской арены. Белый купол выделяется на фоне низкой застройки.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Tacoma",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Tacoma_Washington_Aerial,_June_2025.jpg",
-    "realAuthor": "Spicypepper999",
-    "licenseName": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "realCaption": "Aerial photo of Tacoma, Washington",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Tacoma_Dome_2499.jpg",
+    "realAuthor": "Chris Light",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "realCaption": "Tacoma Dome с Interstate 5. Изображение уменьшено и преобразовано в WebP.",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ajmats_tacomacityscape.jpg",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Арена Tacoma Dome с автомагистрали, разные высота обзора и погода.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Такома — Tacoma Dome"
   },
   {
     "id": "ig-c0710",
@@ -31370,29 +32238,44 @@ const places = [
     "pic": "ig-c0725-wiki-game",
     "gallery": "",
     "realPic": "ref-real-09560cb193e61d",
-    "photoMode": "Отдельно",
-    "desc": "Vernal — локация дорожной сети American Truck Simulator в дополнении Utah. Через игровую карту города проходят маршруты US 40, US 191. В описании игровой локации отмечены ориентиры: Altitude Cycle, Ashley Trading Post, Basin Market Travel Plaza, Church of Jesus Christ of Latter-day Saints, Cobble Rock Park, Dinah the Pink Dinosaur, St. Paul's Episcopal Church, T-Rex, Uintah County Heritage Museum, Utah Field House of Natural History State Park Museum, Vernal City Welcomes You sign, Vernal Theatre.",
+    "photoMode": "Шторка",
+    "desc": "В American Truck Simulator на въезде в Вернал стоит большая розовая фигура длинношеего динозавра с приветственной табличкой. Рекламный ориентир хорошо виден с дороги.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q482828",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: Altitude Cycle, Ashley Trading Post, Basin Market Travel Plaza, Church of Jesus Christ of Latter-day Saints, Cobble Rock Park, Dinah the Pink Dinosaur, St. Paul's Episcopal Church, T-Rex, Uintah County Heritage Museum, Utah Field House of Natural History State Park Museum, Vernal City Welcomes You sign, Vernal Theatre. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Вернал, Utah — город, центр округа Юинта, Юта, США. Местоположение: Вернал, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни позу динозавра, его розовый цвет, табличку и каменистое основание. Игровое озеленение отличается от реальной фотографии.",
+    "realStory": "Дайна (Dinah the Pink Dinosaur) — знаменитая придорожная фигура в Вернале, штат Юта. Она встречает путешественников в регионе, известном палеонтологическими находками и Dinosaur National Monument.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Vernal",
-    "findInGame": "Найди Vernal на карте мира (дополнение Utah). Для ориентира используй дороги US 40, US 191.",
+    "findInGame": "В Юте открой Vernal и осмотри восточный подход к городу по US 40. Ищи розового длинношеего динозавра у дороги.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Vernal",
     "realSource": "https://commons.wikimedia.org/wiki/File:East_entry_to_Vernal,_Utah,_on_US-40_(7063605801).jpg",
     "realAuthor": "InSapphoWeTrust from Los Angeles, California, USA",
     "licenseName": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "realCaption": "The pink sauropod greets visitors to Vernal, the main population center in northeastern Utah.\nThis is indeed Utah's dinosaur country, because Dinosaur National Monument is only ten miles or so to the east, just north of the town of Jensen. It is also the only reason I decided to drive all the way ou",
+    "realCaption": "Розовый динозавр Дайна на въезде в Вернал.",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Vernal_entrance.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна придорожная фигура Дайны, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Вернал — динозавр Дайна"
   },
   {
     "id": "ig-c0726",
@@ -33225,7 +34108,7 @@ const places = [
     "pic": "ig-c0773-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f170c0669b44df",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Обновлённый Берлин в Euro Truck Simulator 2 передаёт несколько узнаваемых ориентиров центрального района Митте. В игровом кадре видны исторические фасады вдоль улицы и силуэт телебашни на горизонте.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BB%D0%B8%D0%BD",
@@ -33245,7 +34128,22 @@ const places = [
     "findInGame": "Выбери Берлин на карте Германии и проедь по центральной городской дороге, ориентируясь на телебашню.",
     "lookFor": "Сопоставь силуэт телебашни и общий характер исторической застройки. Ракурсы отличаются, это сравнение городской панорамы, а не одного перекрёстка.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0774",
@@ -33263,7 +34161,7 @@ const places = [
     "pic": "ig-c0774-landmark-game",
     "gallery": "",
     "realPic": "ref-real-0b4a0cf6569d70",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Euro Truck Simulator 2 представлен Bern. На игровом кадре — Федеральный дворец Берна с куполом на холме. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BD",
@@ -33284,7 +34182,22 @@ const places = [
     "realStory": "Федеральный дворец — здание швейцарского парламента в Берне. Его зелёный купол заметен в городском силуэте.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Bern",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0775",
@@ -37658,7 +38571,7 @@ const places = [
     "pic": "ig-c0887-landmark-game",
     "gallery": "",
     "realPic": "ref-real-d4d1b0369277fa",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Euro Truck Simulator 2 представлен Kavala. На игровом кадре — акведук Камарес в Кавале. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://en.wikipedia.org/wiki/Aqueduct_of_Kavala",
@@ -37679,7 +38592,22 @@ const places = [
     "realStory": "Камарес — исторический двухъярусный каменный акведук, протянувшийся вдоль центральной части греческого города Кавала.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Kavala",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0888",
@@ -37776,30 +38704,45 @@ const places = [
     "approx": true,
     "pic": "ig-c0890-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-8e8f8015212b6f",
-    "photoMode": "Отдельно",
-    "desc": "Kiruna — локация дорожной сети Euro Truck Simulator 2 в дополнении Nordic Horizons. Через игровую карту города проходят маршруты E10, 874. В описании игровой локации отмечены ориентиры: Block 1, Hjalmar Lundbohm School, Kiruna Church, Kiruna City Hall, Kiruna Clock Tower, Kiruna Mine, Kiruna Station, LKAB Office, Luossavaarabacken, Midnight Sun Bath, Scandic Kiruna, Tuolluvaara Mine Towers.",
+    "realPic": "ig-c0890-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В Euro Truck Simulator 2 новый центр Кируны воспроизведён с ажурной часовой башней, округлым зданием городской администрации и ступенчатым корпусом гостиницы.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q499474",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Kiruna_center.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Kiruna",
-    "findInGame": "Найди Kiruna на карте мира (дополнение Nordic Horizons). Для ориентира используй дороги E10, 874.",
-    "lookFor": "Проверь в игре следующие ориентиры: Block 1, Hjalmar Lundbohm School, Kiruna Church, Kiruna City Hall, Kiruna Clock Tower, Kiruna Mine, Kiruna Station, LKAB Office, Luossavaarabacken, Midnight Sun Bath, Scandic Kiruna, Tuolluvaara Mine Towers. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Кируна · Кируна, Швеция. Географическая привязка сверена по статье «Кируна». Подробное описание пока требует редактирования.",
+    "findInGame": "В северной Швеции найди Kiruna. Осмотри новый центр, ориентируясь на отдельно стоящую башню с часами и необычный силуэт гостиницы.",
+    "lookFor": "Сравни решётчатую башню, округлую ратушу и светлую ступенчатую гостиницу. Они видны с противоположных сторон площади.",
+    "realStory": "Из-за расширения горнодобывающих работ центр Кируны перенесён. В новом центре построена ратуша Kristallen, а ажурная часовая башня старой ратуши перенесена к новому зданию. Рядом расположена гостиница Scandic Kiruna.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Kiruna",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Kiruna_nya_stadshus_01.jpg",
-    "realAuthor": "Jan Ainali",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Kristallen_och_klocktornet.jpg",
+    "realAuthor": "Nalle&Lisa",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Kiruna nya stadshus",
+    "realCaption": "Ратуша Kristallen и перенесённая часовая башня, август 2022 года. Изображение уменьшено и преобразовано в WebP.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Новый центр Кируны, противоположные направления взгляда.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Кируна — новый центр"
   },
   {
     "id": "ig-c0891",
@@ -40130,7 +41073,7 @@ const places = [
     "pic": "ig-c0951-landmark-game",
     "gallery": "",
     "realPic": "ref-real-c582aeed314987",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Euro Truck Simulator 2 представлен Milano. На игровом кадре — Миланский собор на фоне панорамы города. Городская дорожная сеть и расстояния масштабированы.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD",
@@ -40151,7 +41094,22 @@ const places = [
     "realStory": "Миланский собор — огромное готическое сооружение в историческом центре Милана, известное множеством шпилей и белым мрамором.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Milano_(Metropolitan_Area)",
     "contextPair": true,
-    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться."
+    "pairNote": "Сверен один узнаваемый ориентир; положение камеры и масштаб игровой модели могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0952",
@@ -41623,29 +42581,44 @@ const places = [
     "pic": "ig-c0990-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bd0f76b77e8da6",
-    "photoMode": "Отдельно",
-    "desc": "Patreksfjörður — локация дорожной сети Euro Truck Simulator 2 в дополнении Iceland. Через игровую карту города проходят маршруты Route 62. В описании игровой локации отмечены ориентиры: Fishermen's Day 1995 Monument, Monument to French Sailors, Patreksfjörður Puffin, Requiem for British Fishermen.",
+    "photoMode": "Шторка",
+    "desc": "В Euro Truck Simulator 2 посёлок Патрексфьордюр показан с дороги вдоль узкой береговой зоны. За домами поднимается длинная гора с плоской вершиной и крутыми склонами.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q2297162",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Patreksfjordur_entrance.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Patreksfj%C3%B6r%C3%B0ur",
-    "findInGame": "Найди Patreksfjörður на карте мира (дополнение Iceland). Для ориентира используй дороги Route 62.",
-    "lookFor": "Проверь в игре следующие ориентиры: Fishermen's Day 1995 Monument, Monument to French Sailors, Patreksfjörður Puffin, Requiem for British Fishermen. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Патрексфьордюр · Патрексфьордюр, Исландия. Географическая привязка сверена по статье «Patreksfjörður». Подробное описание пока требует редактирования.",
+    "findInGame": "На карте Исландии найди Patreksfjörður. Подъезжая к посёлку, смотри в сторону берега и горы над домами.",
+    "lookFor": "Сопоставь плоский горный гребень, узкую полосу застройки у воды и изгиб берега. Реальный кадр снят выше и с другой стороны.",
+    "realStory": "Патрексфьордюр — населённый пункт и порт в регионе Западных фьордов Исландии. Посёлок вытянут вдоль берега фьорда под характерным горным массивом.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Patreksfj%C3%B6r%C3%B0ur",
     "realSource": "https://commons.wikimedia.org/wiki/File:Patreksfj%C3%B6r%C3%B0ur_25.07.2025.png",
     "realAuthor": "Vidirholm",
     "licenseName": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "realCaption": "Patreksfjörður from a drone",
+    "realCaption": "Вид с дрона на Патрексфьордюр и гору над посёлком.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Географическое сравнение одного фьорда; масштаб дороги и зданий изменён.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Патрексфьордюр"
   },
   {
     "id": "ig-c0991",
@@ -43974,29 +44947,44 @@ const places = [
     "pic": "ig-c1050-wiki-game",
     "gallery": "",
     "realPic": "ref-real-85ee77c17b3c94",
-    "photoMode": "Отдельно",
-    "desc": "Svolvær — локация дорожной сети Euro Truck Simulator 2 в дополнении Nordic Horizons. Через игровую карту города проходят маршруты E10, Ferry to Skutvik. В описании игровой локации отмечены ориентиры: Alti Svolvær, Fløya, Rema 1000.",
+    "photoMode": "Шторка",
+    "desc": "В Euro Truck Simulator 2 Свольвер показан как небольшой город среди высоких скалистых гор Лофотенских островов. На горизонте виден характерный зубчатый горный гребень.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q145948",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Svolvaer_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Svolv%C3%A6r",
-    "findInGame": "Найди Svolvær на карте мира (дополнение Nordic Horizons). Для ориентира используй дороги E10, Ferry to Skutvik.",
-    "lookFor": "Проверь в игре следующие ориентиры: Alti Svolvær, Fløya, Rema 1000. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Свольвер — административный центр коммуны Воган (Норвегия). Местоположение: Свольвер, Норвегия.",
+    "findInGame": "Найди Svolvær на Лофотенских островах. Осмотри город и горную панораму над портом.",
+    "lookFor": "Сравни очертания скалистых пиков на горизонте. На реальной фотографии горы заснежены, а на игровом кадре нет снега; порт и улицы видны с разных точек.",
+    "realStory": "Свольвер — портовый город на острове Ауствогёй, часть архипелага Лофотен в Норвегии. Город расположен между морем и крутыми горными склонами.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Svolv%C3%A6r",
     "realSource": "https://commons.wikimedia.org/wiki/File:Svolvaer,_Lofoten,_Norway.JPG",
     "realAuthor": "Vincent van Zeijst",
     "licenseName": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "realCaption": "Svolvaer, Vågan Municipality, Austvågøy Island, Lofoten, Nordland County, Norway",
+    "realCaption": "Гавань Свольвера на фоне заснеженных гор.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Горный силуэт и город, разный сезон и точка обзора.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Свольвер"
   },
   {
     "id": "ig-c1051",
@@ -45084,30 +46072,45 @@ const places = [
     "approx": true,
     "pic": "ig-c1079-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-6d8aaac04e1397",
-    "photoMode": "Отдельно",
-    "desc": "Uppsala — локация дорожной сети Euro Truck Simulator 2 в дополнении Scandinavia. Через игровую карту города проходят маршруты E4, 55. В описании игровой локации отмечены ориентиры: Boländerna Water Tower, Uppsala Castle, Uppsala Cathedral.",
+    "realPic": "ig-c1079-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В Euro Truck Simulator 2 при въезде в Уппсалу заметна водонапорная башня с широкой чашей и ребристой опорой. Вдалеке игра показывает силуэты городских шпилей.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q25286",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Uppsala_entrance.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Uppsala",
-    "findInGame": "Найди Uppsala на карте мира (дополнение Scandinavia). Для ориентира используй дороги E4, 55.",
-    "lookFor": "Проверь в игре следующие ориентиры: Boländerna Water Tower, Uppsala Castle, Uppsala Cathedral. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Уппсала — город в Швеции, административный центр одноимённого лена. Местоположение: Уппсала, Швеция.",
+    "findInGame": "Найди Uppsala на карте Швеции. У городских подъездов ищи широкую грибовидную водонапорную башню.",
+    "lookFor": "Сопоставь чашу резервуара, плавное сужение к основанию и вертикальные рёбра опоры. Реальный снимок крупнее и не показывает городской горизонт.",
+    "realStory": "Крупнейшая водонапорная башня Уппсалы находится в районе Boländerna. Её характерная расширяющаяся кверху форма хорошо заметна над низкой застройкой.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Uppsala",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Domkyrkan_i_Uppsalas_stadsbild.jpg",
-    "realAuthor": "This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released to the public domain. This gives you the right to use them in any way you like, without any kind of notification. This said, I would still appreciate to be mentioned as the origina",
-    "licenseName": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Uppsala Cathedral, seen from the other side of the Fyris river.",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Uppsala_Water_tower.jpg",
+    "realAuthor": "Variomaticdiesel",
+    "licenseName": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "realCaption": "Водонапорная башня в районе Boländerna, Уппсала. Изображение уменьшено и преобразовано в WebP.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна водонапорная башня; общий игровой и крупный реальный ракурсы.",
+    "align": {
+      "ratio": 1.25,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Уппсала — водонапорная башня"
   },
   {
     "id": "ig-c1080",
@@ -46304,29 +47307,44 @@ const places = [
     "pic": "ig-c1110-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b42a0dd7234da0",
-    "photoMode": "Отдельно",
-    "desc": "Ísafjörður — локация дорожной сети Euro Truck Simulator 2 в дополнении Iceland. Через игровую карту города проходят маршруты Route 60, Route 61. В описании игровой локации отмечены ориентиры: Ísafjörður Airport, Ísafjörður Church, Westfjords Healthcare Institute.",
+    "photoMode": "Шторка",
+    "desc": "В Euro Truck Simulator 2 Исафьордюр показан у воды, с портовыми зданиями и длинным плоским горным массивом над фьордом.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q106896",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Isafjordur_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/%C3%8Dsafj%C3%B6r%C3%B0ur",
-    "findInGame": "Найди Ísafjörður на карте мира (дополнение Iceland). Для ориентира используй дороги Route 60, Route 61.",
-    "lookFor": "Проверь в игре следующие ориентиры: Ísafjörður Airport, Ísafjörður Church, Westfjords Healthcare Institute. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Исафьордюр — город в Исландии, административный центр региона Вестфирдир. Местоположение: Исафьордюр, Исландия.",
+    "findInGame": "Найди Ísafjörður и осмотри прибрежные дороги и портовую зону. Смотри в сторону длинного горного склона за водой.",
+    "lookFor": "Сравни контур плоского горного массива, узкую линию застройки и положение города у воды. Реальная фотография сделана с высоты.",
+    "realStory": "Исафьордюр — город в Западных фьордах Исландии. Значительная часть центра расположена на низком полуострове в окружении высоких гор, порт выходит к заливу Skutulsfjörður.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/%C3%8Dsafj%C3%B6r%C3%B0ur",
     "realSource": "https://commons.wikimedia.org/wiki/File:Isafjordur.jpg",
     "realAuthor": "Aron ingi at English Wikipedia",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Исафьордюр",
+    "realCaption": "Исафьордюр и прибрежная застройка на фоне горы.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один горный ландшафт и фьорд; разные направления обзора.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Исафьордюр"
   },
   {
     "id": "ig-c1111",
@@ -46344,29 +47362,44 @@ const places = [
     "pic": "ig-c1111-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6543de9a8368c2",
-    "photoMode": "Отдельно",
-    "desc": "Ólafsvík — локация дорожной сети Euro Truck Simulator 2 в дополнении Iceland. Через игровую карту города проходят маршруты Route 574. В описании игровой локации отмечены ориентиры: Erró mural, Klif Community Center, Norðurtangi 1, Ólafsvík Church.",
+    "photoMode": "Шторка",
+    "desc": "В Euro Truck Simulator 2 Оулафсвик расположен в прибрежной низине. На игровом кадре видны защищённая молами гавань, дорога и крутой склон рядом с городом.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q292970",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Olafsvik_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/%C3%93lafsv%C3%ADk",
-    "findInGame": "Найди Ólafsvík на карте мира (дополнение Iceland). Для ориентира используй дороги Route 574.",
-    "lookFor": "Проверь в игре следующие ориентиры: Erró mural, Klif Community Center, Norðurtangi 1, Ólafsvík Church. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Оулафсвик — город и община в Исландии.",
+    "findInGame": "Найди Ólafsvík на карте Исландии. Осмотри гавань и дорогу, проходящую вдоль города.",
+    "lookFor": "Сравни изгибы гавани, молы и крутой склон над берегом. Панорама с воздуха передаёт общую географию, а не точное направление игрового кадра.",
+    "realStory": "Оулафсвик — рыболовный порт на северном побережье полуострова Снайфедльснес в западной Исландии. Застройка расположена между морем и горой Энни.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/%C3%93lafsv%C3%ADk",
     "realSource": "https://commons.wikimedia.org/wiki/File:1_%C3%93lafsv%C3%ADk_aerial_pano_2017.jpg",
     "realAuthor": "Chensiyuan",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "aerial panorama Ólafsvík iceland 2017",
+    "realCaption": "Аэропанорама Оулафсвика, 2017 год.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один порт и прибрежный ландшафт с разных точек наблюдения.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Оулафсвик"
   },
   {
     "id": "ig-c1112",
@@ -48151,7 +49184,7 @@ const places = [
     "pic": "ig-c1165-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2fa097e4243cd6",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed воспроизведён исторический объект: храм Гроба Господня в историческом Иерусалиме. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/15100/",
     "infoSource": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Sepulchre",
@@ -48172,7 +49205,22 @@ const places = [
     "credit": "Assassin's Creed · игровой материал, assassinscreed.fandom.com · загрузил Crookandcharlatan",
     "findInGame": "Найди храм в Jerusalem и посмотри на него с прилегающей крыши.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1166",
@@ -48253,7 +49301,7 @@ const places = [
     "pic": "ig-c1168-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1410c561f13748",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed воспроизведён исторический объект: крепость Масиаф на скалистом холме. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/15100/",
     "infoSource": "https://www.wikidata.org/wiki/Q602945",
@@ -48274,7 +49322,22 @@ const places = [
     "credit": "Assassin's Creed · игровой материал, assassinscreed.fandom.com · загрузил Kainzorus Prime",
     "findInGame": "Masyaf — основная крепость ассасинов; осмотри её с дороги к поселению.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1169",
@@ -48388,7 +49451,7 @@ const places = [
     "pic": "ig-c1172-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2abab09923ff77",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: аббатство Сан-Меркуриале с кирпичной колокольней. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://en.wikipedia.org/wiki/San_Mercuriale_Abbey",
@@ -48409,7 +49472,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
     "findInGame": "В Forlì направляйся на главную площадь и осмотри аббатство.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1173",
@@ -48467,7 +49545,7 @@ const places = [
     "pic": "ig-c1174-wiki-game",
     "gallery": "",
     "realPic": "ref-real-28483772da194d",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: базилика Сан-Марко с пятью куполами и арочным фасадом. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q172988",
@@ -48488,7 +49566,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Algonquin Bridge",
     "findInGame": "В Venezia направляйся на Piazza San Marco, посмотри на базилику со стороны площади.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1175",
@@ -48506,7 +49599,7 @@ const places = [
     "pic": "ig-c1175-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bf9ce6359bfa9b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: кампанила Святого Марка на площади в Венеции. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q754194",
@@ -48527,7 +49620,22 @@ const places = [
     "findInGame": "В Venezia найди Piazza San Marco и подойди к отдельно стоящей башне.",
     "lookFor": "Сравни кирпичный ствол, светлый ярус звонницы и пирамидальный шпиль.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1176",
@@ -48655,7 +49763,7 @@ const places = [
     "pic": "ig-c1179-wiki-game",
     "gallery": "",
     "realPic": "ref-real-8bb4aad853de82",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: колокольня Джотто рядом с флорентийским собором. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q1140023",
@@ -48676,7 +49784,22 @@ const places = [
     "findInGame": "В Firenze найди Piazza del Duomo, башня стоит рядом с собором.",
     "lookFor": "Сравни квадратные ярусы, цветные мраморные панели и вертикальные оконные проёмы.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1180",
@@ -48694,7 +49817,7 @@ const places = [
     "pic": "ig-c1180-wiki-game",
     "gallery": "",
     "realPic": "ref-real-35173dd149a0ab",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: Лоджия Ланци на площади Синьории. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q839746",
@@ -48715,7 +49838,22 @@ const places = [
     "findInGame": "Найди Piazza della Signoria и осмотри открытую галерею сбоку от дворца.",
     "lookFor": "Сравни три высокие арки, каменные опоры и пространство под сводами.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1181",
@@ -48733,7 +49871,7 @@ const places = [
     "pic": "ig-c1181-wiki-game",
     "gallery": "",
     "realPic": "ref-real-c82764b8345039",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: аббатство Монте-Оливето-Маджоре среди холмов. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q3603199",
@@ -48754,7 +49892,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
     "findInGame": "В регионе Toscana найди Monte Oliveto Maggiore и осмотри монастырь с возвышенности.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1182",
@@ -48805,29 +49958,44 @@ const places = [
     "pic": "ig-c1183-wiki-game",
     "gallery": "",
     "realPic": "ref-real-e3d70e14264369",
-    "photoMode": "Отдельно",
-    "desc": "«Ospedale degli Innocenti» — локация Assassin's Creed II, сопоставленная с местом «Ospedale degli Innocenti» (Флоренция). Игровой материал найден на странице «Ospedale degli Innocenti»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "Во Флоренции Assassin’s Creed II Эцио может исследовать аркады Ospedale degli Innocenti. На игровом кадре проход между колоннами обрамляет внутреннее открытое пространство.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://en.wikipedia.org/wiki/Ospedale_degli_Innocenti",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Ospedale degli Innocenti · Флоренция, Италия. Географическая привязка сверена по статье «Ospedale degli Innocenti». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Воспитательный дом на площади Сантиссима-Аннунциата — раннеренессансный комплекс, связанный с архитектором Филиппо Брунеллески. Его узнаваемая лоджия состоит из повторяющихся круглых арок.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-ii/ospedale-degli-innocenti/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg",
     "realAuthor": "MenkinAlRire",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Florence, Piazza Santissima Annunziata with Bruneleschi's Ospedale degli Innocenti (1419-39) and part of the SS Annunziata facade on the left by Giovanni Battista Caccini (1601)",
+    "realCaption": "Лоджия Воспитательного дома на площади Сантиссима-Аннунциата.",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:Ospedale_degli_innocenti.jpg",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Ospedale_degli_Innocenti",
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
-    "findInGame": "В Assassin's Creed II ищи локацию «Ospedale degli Innocenti». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В игровом центре Флоренции найди Ospedale degli Innocenti и пройди под его арочными галереями.",
+    "lookFor": "Сопоставь круглые арки, тонкие колонны и ритм пролётов. Фото показывает внешнюю лоджию со стороны площади, а не тот же двор.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один комплекс, разные его аркады; совпадения пиксель в пиксель нет.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Воспитательный дом во Флоренции"
   },
   {
     "id": "ig-c1184",
@@ -48845,7 +50013,7 @@ const places = [
     "pic": "ig-c1184-wiki-game",
     "gallery": "",
     "realPic": "ref-real-37c400ce77ad5b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: Дворец дожей у венецианской лагуны. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q189883",
@@ -48866,7 +50034,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
     "findInGame": "Направляйся к площади Сан-Марко и набережной у дворца.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1185",
@@ -48954,29 +50137,44 @@ const places = [
     "pic": "ig-c1187-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bad08152e351c0",
-    "photoMode": "Отдельно",
-    "desc": "«Palazzo della Signoria» — локация Assassin's Creed II, сопоставленная с местом «Palazzo Vecchio» (Флоренция). Игровой материал найден на странице «Palazzo della Signoria»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "Дворец Синьории возвышается над одноимённой площадью игровой Флоренции. Его массивный прямоугольный корпус и высокая башня служат заметным ориентиром для Эцио.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q271928",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Palazzo Vecchio — дворец во Флоренции, Италия. Местоположение: Флоренция, Италия.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Палаццо Веккьо — историческая ратуша Флоренции на площади Синьории. Зубчатое завершение фасада и башня Арнольфо определяют силуэт здания.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-ii/palazzo-della-signoria/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Piazza_della_signoria,_palazzo_vecchio,_veduta_01.jpg",
     "realAuthor": "Francesco Bini",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Palazzo Vecchio \n\n\nThis picture was uploaded via web-app \"Wiki Loves Monuments Italia\".",
+    "realCaption": "Палаццо Веккьо со стороны площади Синьории.",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:Database_Palazzo_Della_Signoria.png",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Palazzo_della_Signoria",
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил UJ112013",
-    "findInGame": "В Assassin's Creed II ищи локацию «Palazzo della Signoria». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В центре Флоренции найди Palazzo della Signoria, подойди к открытой площади и посмотри вверх на башню.",
+    "lookFor": "Сравни зубцы, каменную кладку, вытянутую башню и положение дворца относительно площади. Скульптуры и окружающие здания менялись.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Дворец со стороны площади; разные точки съёмки.",
+    "align": {
+      "ratio": 1.3,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Палаццо Веккьо"
   },
   {
     "id": "ig-c1188",
@@ -49029,7 +50227,7 @@ const places = [
     "pic": "ig-c1189-wiki-game",
     "gallery": "",
     "realPic": "ref-real-09c985041c4525",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: исторический мост Риальто через Большой канал. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q52505",
@@ -49050,7 +50248,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Algonquin Bridge",
     "findInGame": "В Venezia найди Rialto и осмотри переход через Grand Canal.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1190",
@@ -49098,7 +50311,7 @@ const places = [
     "pic": "ig-c1191-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d6ada4fe62df3a",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: церковь Сан-Джакомо-ди-Риальто с большими часами. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q922677",
@@ -49119,7 +50332,22 @@ const places = [
     "findInGame": "В Venezia направляйся к рынку и мосту Rialto.",
     "lookFor": "Сравни круглый циферблат, низкий портик и форму фронтона.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1192",
@@ -49247,7 +50475,7 @@ const places = [
     "pic": "ig-c1195-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0d547e4c25e385",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: церковь Сан-Дзаккария с историческим фасадом. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q794876",
@@ -49268,7 +50496,22 @@ const places = [
     "findInGame": "Найди San Zaccaria к востоку от площади Сан-Марко.",
     "lookFor": "Сравни структуру фасада и пропорции здания; игровой строительный этап отличается от завершённого облика.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1196",
@@ -49286,7 +50529,7 @@ const places = [
     "pic": "ig-c1196-wiki-game",
     "gallery": "",
     "realPic": "ref-real-17262c2af51945",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: базилика Санта-Кроче во Флоренции. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q51177",
@@ -49307,7 +50550,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
     "findInGame": "Найди Piazza Santa Croce и осмотри базилику с площади.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1197",
@@ -49325,29 +50583,44 @@ const places = [
     "pic": "ig-c1197-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b6c40f530d7819",
-    "photoMode": "Отдельно",
-    "desc": "«Santa Maria Assunta» — локация Assassin's Creed II, сопоставленная с местом «Collegiata di San Gimignano» (San Gimignano). Игровой материал найден на странице «Collegiata di Santa Maria Assunta»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Сан-Джиминьяно Assassin’s Creed II церковь показана среди средневековых башен и каменных домов. Перед ней открывается небольшая городская площадь.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://en.wikipedia.org/wiki/Collegiata_di_Santa_Maria_Assunta%2C_San_Gimignano",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Collegiata di San Gimignano · San Gimignano, Италия. Географическая привязка сверена по статье «Collegiata di Santa Maria Assunta, San Gimignano». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Колледжата Санта-Мария-Ассунта находится на площади Дуомо в Сан-Джиминьяно. Это романская церковь с лаконичным каменным фасадом и известными настенными росписями внутри.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-ii/santa-maria-assunta/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Duomo_(San_Gimignano).jpg",
     "realAuthor": "Fiat 500e",
     "licenseName": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "realCaption": "Duomo (San Gimignano)",
+    "realCaption": "Фасад коллегиальной церкви в Сан-Джиминьяно.",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:Santa_maria_assunta.jpg",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Collegiata_di_Santa_Maria_Assunta",
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
-    "findInGame": "В Assassin's Creed II ищи локацию «Collegiata di Santa Maria Assunta». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В Сан-Джиминьяно ищи Santa Maria Assunta у центральных площадей и поднимись к фасаду.",
+    "lookFor": "Сопоставь ступени, двускатный фронтон и круглые отверстия фасада. Игровая реконструкция декоративных деталей не совпадает с современной фотографией.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Историческая реконструкция одного храмового здания; детали фасада различаются.",
+    "align": {
+      "ratio": 1.2,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Коллегиальная церковь Санта-Мария-Ассунта"
   },
   {
     "id": "ig-c1198",
@@ -49398,7 +50671,7 @@ const places = [
     "pic": "ig-c1199-wiki-game",
     "gallery": "",
     "realPic": "ref-real-ecb6af15e40583",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: церковь Санта-Мария-Новелла. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q51175",
@@ -49419,7 +50692,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
     "findInGame": "Найди церковь на площади Santa Maria Novella в Firenze.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1200",
@@ -49437,7 +50725,7 @@ const places = [
     "pic": "ig-c1200-wiki-game",
     "gallery": "",
     "realPic": "ref-real-3bbc5584a59c86",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: церковь Санта-Мария-делла-Визитационе у канала. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q2223139",
@@ -49458,7 +50746,22 @@ const places = [
     "findInGame": "В Venezia найди церковь на южной стороне Dorsoduro у воды.",
     "lookFor": "Сравни каменный фасад, круглое окно и расположение у набережной.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1201",
@@ -49476,7 +50779,7 @@ const places = [
     "pic": "ig-c1201-wiki-game",
     "gallery": "",
     "realPic": "ref-real-45e82f80ea0385",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: церковь Санта-Тринита на флорентийской площади. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://en.wikipedia.org/wiki/Santa_Trinita",
@@ -49497,7 +50800,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Basilica of Santa Trinita — современный вид.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1202",
@@ -49581,7 +50899,7 @@ const places = [
     "pic": "ig-c1204-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f0f6150f1c7473",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: Скуола Гранде ди Сан-Марко у канала. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q1273362",
@@ -49602,7 +50920,22 @@ const places = [
     "findInGame": "Найди Campo San Giovanni e Paolo в Venezia и осмотри фасад.",
     "lookFor": "Сравни мраморные панели, центральный вход и полукруглые завершения фасада.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1205",
@@ -49620,7 +50953,7 @@ const places = [
     "pic": "ig-c1205-wiki-game",
     "gallery": "",
     "realPic": "ref-real-c33666718b6152",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: интерьер Сикстинской капеллы. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q2943",
@@ -49641,7 +50974,22 @@ const places = [
     "findInGame": "В Риме ищи Vatican и соответствующий сюжетный эпизод с доступом в капеллу.",
     "lookFor": "Сравни длинный прямоугольный зал, фрески на стенах и структуру свода; учитывать историческое время игры.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1206",
@@ -49659,7 +51007,7 @@ const places = [
     "pic": "ig-c1206-wiki-game",
     "gallery": "",
     "realPic": "ref-real-622c2e8f691ee7",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: башня Торре-Гросса среди средневековых башен Сан-Джиминьяно. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q3995190",
@@ -49680,7 +51028,22 @@ const places = [
     "findInGame": "Найди San Gimignano, осмотри башни на центральной площади.",
     "lookFor": "Сравни прямоугольный ствол высокой башни, верх с зубцами и соседние башни.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1207",
@@ -49698,7 +51061,7 @@ const places = [
     "pic": "ig-c1207-wiki-game",
     "gallery": "",
     "realPic": "ref-real-e8a8865d038511",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: Торре-дель-Дьяволо на площади Сан-Джиминьяно. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q3995411",
@@ -49719,7 +51082,22 @@ const places = [
     "findInGame": "В San Gimignano подойди к Piazza della Cisterna.",
     "lookFor": "Сравни форму верхних выступающих элементов, каменный ствол и соседние дома.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1208",
@@ -49737,7 +51115,7 @@ const places = [
     "pic": "ig-c1208-wiki-game",
     "gallery": "",
     "realPic": "ref-real-aaea154aff66aa",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed II воспроизведён исторический объект: часовая башня Святого Марка. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/33230/",
     "infoSource": "https://www.wikidata.org/wiki/Q966625",
@@ -49758,7 +51136,22 @@ const places = [
     "credit": "Assassin's Creed II · игровой материал, assassinscreed.fandom.com · загрузил Algonquin Bridge",
     "findInGame": "В Venezia направляйся на Piazza San Marco и найди проход под часовой башней.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1209",
@@ -49856,7 +51249,7 @@ const places = [
     "pic": "ig-c1211-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bb7e81ae391398",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Assassin’s Creed III показывает Лексингтон времён Американской революции; на кадре с реконструкцией исторической сцены видны открытая зелёная площадь и окружающие дома.",
     "url": "https://store.steampowered.com/app/911400/",
     "infoSource": "https://www.wikidata.org/wiki/Q4257679",
@@ -49877,7 +51270,22 @@ const places = [
     "findInGame": "Найди Lexington в регионе Frontier. Сверь площадь в соответствующем историческом эпизоде.",
     "lookFor": "Сравни открытую площадку, масштаб окружающих домов и исторический контекст. Не ожидай совпадения современного фасада с реконструкцией XVIII века.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1212",
@@ -50059,7 +51467,7 @@ const places = [
     "pic": "ig-c1217-wiki-game",
     "gallery": "",
     "realPic": "ref-real-43ebb134f513ea",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin's Creed IV Black Flag воспроизведён исторический объект: кафедральный собор Гаваны. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/242050/",
     "infoSource": "https://www.wikidata.org/wiki/Q15043487",
@@ -50080,7 +51488,22 @@ const places = [
     "credit": "Assassin's Creed IV Black Flag · игровой материал, assassinscreed.fandom.com · загрузил Crookandcharlatan",
     "findInGame": "Найди Cathedral of Havana в Habana и осмотри храм с площади.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1218",
@@ -50563,29 +51986,44 @@ const places = [
     "pic": "ig-c1232-wiki-game",
     "gallery": "",
     "realPic": "ref-real-383f614bba3e86",
-    "photoMode": "Отдельно",
-    "desc": "«Great Sphinx» в Assassin's Creed Origins сопоставляется с местом «Great Sphinx of Giza» (Giza). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Origins сфинкс изображён рядом с пирамидами Гизы — массивное тело льва и человеческая голова узнаются даже издали.",
     "url": "https://store.steampowered.com/app/582160/",
     "infoSource": "https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACO_Promotional_Screenshot_14.jpg",
     "credit": "Assassin's Creed Origins · игровой кадр, assassinscreed.fandom.com · загрузил Crookandcharlatan",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Great_Sphinx_of_Giza",
-    "findInGame": "В Assassin's Creed Origins ориентируйся на название «Great Sphinx of Giza»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Great Sphinx of Giza · Giza, Египет. Географическая привязка сверена по статье «Great Sphinx of Giza». Подробное описание пока требует редактирования.",
+    "findInGame": "Отправляйся в регион Гиза. На плато у пирамид найди сфинкса и обойди его переднюю часть.",
+    "realStory": "Большой сфинкс Гизы высечен в известняковой породе на плато рядом с пирамидами. Он представляет лежащего льва с человеческой головой.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-origins/great-sphinx/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Sphinx_with_the_third_pyramid.jpg",
     "realAuthor": "Hesham Ebaid",
     "licenseName": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "realCaption": "A sphinx (Ancient Greek: Σφίγξ [spʰíŋks], Boeotian: Φίξ [pʰíːks], plural sphinges) is a mythical creature with the head of a human and the body of a lion.\nIn Greek tradition, it has the head of a human, the haunches of a lion, and sometimes the wings of a bird. It is mythicised as treacherous and me",
-    "lookFor": "Найди общий ракурс для «Great Sphinx of Giza». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Большой сфинкс на фоне пирамиды.",
+    "lookFor": "Сравни голову, головной убор и вытянутое тело. В игре памятник реконструирован для древнеегипетской эпохи, в том числе с иначе выглядящим лицом.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один памятник до и после многовекового разрушения; ракурсы разные.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Большой сфинкс"
   },
   {
     "id": "ig-c1233",
@@ -51536,29 +52974,44 @@ const places = [
     "pic": "ig-c1261-wiki-game",
     "gallery": "",
     "realPic": "ref-real-58e4c862b9cc97",
-    "photoMode": "Отдельно",
-    "desc": "«Bayezid Mosque» — локация Assassin's Creed Revelations, сопоставленная с местом «Bayezid II Mosque» (Istanbul). Игровой материал найден на странице «Bayezid Mosque»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Константинополе Assassin’s Creed Revelations купол мечети Баязида и два минарета видны над городской застройкой.",
     "url": "https://store.steampowered.com/app/201870/",
     "infoSource": "https://www.wikidata.org/wiki/Q853064",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "Bayezid II Mosque — мечеть в Турции. Местоположение: Istanbul, Турция.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сопоставь купольный объём, два тонких минарета и их расположение. В игре перспективу определяют низкие старые кварталы.",
+    "realStory": "Мечеть Баязида II стоит в историческом центре Стамбула у площади Беязыт. Османский храмовый комплекс узнаваем по центральному куполу и двум минаретам.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-revelations/bayezid-mosque/",
     "realSource": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_5054.jpg",
     "realAuthor": "User:Darwinek",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "Sultan II. Beyazıt Camii in Fatih, İstanbul, Turkey",
+    "realCaption": "Мечеть Баязида II в Стамбуле.",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:Bayezid_Mosque_Database_image.png",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Bayezid_Mosque",
     "credit": "Assassin's Creed Revelations · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
-    "findInGame": "В Assassin's Creed Revelations ищи локацию «Bayezid Mosque». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "В районе Баязида на карте Константинополя найди Bayezid Mosque и осмотри её с открытого пространства.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна мечеть; различаются окружающая застройка и перспектива.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Мечеть Баязида II"
   },
   {
     "id": "ig-c1262",
@@ -51934,29 +53387,44 @@ const places = [
     "pic": "ig-c1273-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f746cbc3c2c446",
-    "photoMode": "Отдельно",
-    "desc": "«Little Hagia Sophia» — локация Assassin's Creed Revelations, сопоставленная с местом «Little Hagia Sophia Mosque» (Istanbul). Игровой материал найден на странице «Little Hagia Sophia»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Revelations храм показан как массивное купольное здание с арочной галереей. Это отдельная локация, не знаменитая большая Айя-София.",
     "url": "https://store.steampowered.com/app/201870/",
     "infoSource": "https://en.wikipedia.org/wiki/Little_Hagia_Sophia",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "Little Hagia Sophia Mosque · Istanbul, Турция. Географическая привязка сверена по статье «Little Hagia Sophia». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Смотри на низкий купол, арочные проёмы и пристроенную галерею. Реальная фотография снята под другим углом и включает минарет.",
+    "realStory": "Малая Айя-София в Стамбуле — бывшая византийская церковь Святых Сергия и Вакха, ныне мечеть Кючюк-Айясофья. Центральный объём перекрыт куполом.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-revelations/little-hagia-sophia/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Sergius_and_Bacchus.jpg",
     "realAuthor": "fusion-of-horizons",
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "realCaption": "former Church of St. Sergius and Bacchus, Constantinople\npresent Küçük Ayasofya Mosque [Little Hagia Sophia] Istanbul\nKüçük Ayasofya Camii\nKumkapı neighborhood, Fatih district, Istanbul\nwww.3dmekanlar.com/en/small-ayasofya-mosque-2.html\nEκκλησία τῶν Άγίων Σεργίου καί Βάκχου, Κωνσταντινούπολη \nΜικρή ",
+    "realCaption": "Мечеть Кючюк-Айясофья, бывшая церковь Сергия и Вакха.",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:Little_Hagia_Sophia_Mosque.jpg",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Little_Hagia_Sophia",
     "credit": "Assassin's Creed Revelations · игровой материал, assassinscreed.fandom.com · загрузил Andre982d",
-    "findInGame": "В Assassin's Creed Revelations ищи локацию «Little Hagia Sophia». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "На юге исторического Константинополя найди Little Hagia Sophia и обойди её снаружи.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Тот же храмовый комплекс, разные стороны.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Малая Айя-София"
   },
   {
     "id": "ig-c1274",
@@ -52147,29 +53615,44 @@ const places = [
     "pic": "ig-c1279-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5b3e050b0a6286",
-    "photoMode": "Отдельно",
-    "desc": "«Valens Aqueduct» — локация Assassin's Creed Revelations, сопоставленная с местом «Aqueduct of Valens (Bozdoğan Kemeri)» (Istanbul). Игровой материал найден на странице «Valens Aqueduct»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Revelations длинная каменная аркада акведука пересекает городские кварталы Константинополя. Она выделяется двумя ярусами арок.",
     "url": "https://store.steampowered.com/app/201870/",
     "infoSource": "https://www.wikidata.org/wiki/Q952924",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Aqueduct of Valens (Bozdoğan Kemeri) · Istanbul, Турция. Географическая привязка сверена по статье «Акведук Валента». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Акведук Валента, известный как Боздоган-Кемери, — сохранившаяся часть римской системы водоснабжения Стамбула. Сегодня под арками проходит городская магистраль.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-revelations/valens-aqueduct/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Unkapan%C4%B1_-%C4%B0stanbul_-_panoramio.jpg",
     "realAuthor": "HALUK COMERTEL",
     "licenseName": "CC BY 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-    "realCaption": "Unkapanı -İstanbul",
+    "realCaption": "Двухъярусная аркада акведука Валента.",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:Valens_Aqueduct_Database_image.png",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Valens_Aqueduct",
     "credit": "Assassin's Creed Revelations · игровой материал, assassinscreed.fandom.com · загрузил Lady Kyashira",
-    "findInGame": "В Assassin's Creed Revelations ищи локацию «Valens Aqueduct». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "Найди Valens Aqueduct на карте Константинополя и двигайся вдоль протяжённой аркады.",
+    "lookFor": "Сравни форму высоких полукруглых пролётов, второй ряд арок и толщину каменных опор. Дороги и дома относятся к разным эпохам.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна аркада, историческая и современная городская среда.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Акведук Валента"
   },
   {
     "id": "ig-c1280",
@@ -52815,30 +54298,45 @@ const places = [
     "approx": true,
     "pic": "ig-c1299-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-d5f3d1100abef0",
-    "photoMode": "Отдельно",
-    "desc": "«Kiyomizu-dera» — локация Assassin's Creed Shadows, сопоставленная с местом «Kiyomizu-dera» (Киото). Игровой материал найден на странице «Kiyomizu-dera»; конкретный ракурс требует сверки.",
+    "realPic": "ig-c1299-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Shadows Киёмидзу-дэра показан в историческом Киото. Игровой кадр выделяет многоярусную пагоду и её выступающие карнизы среди деревьев.",
     "url": "https://store.steampowered.com/app/3159330/",
     "infoSource": "https://en.wikipedia.org/wiki/Kiyomizu-dera",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realCaption": "Kiyomizu-dera · фотография из Wikimedia Commons.",
-    "realAuthor": "Jordy Meow",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Kiyomizu.jpg",
-    "licenseName": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realStory": "Kiyomizu-dera — реальное место в регионе Киото, Япония. Источник содержит географическую привязку объекта.",
+    "editorialStatus": "pair-checked",
+    "realCaption": "Современная трёхъярусная пагода Киёмидзу-дэра. Изображение уменьшено и преобразовано в WebP.",
+    "realAuthor": "Christophe95",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Three-storied_Pagoda,_Kiyomizu-dera.jpg",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "realStory": "Киёмидзу-дэра — буддийский храмовый комплекс в восточной части Киото, на склоне горы Отова. Трёхъярусная пагода — одна из узнаваемых построек комплекса.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-shadows/kiyomizu-dera/",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACSH_Kiyomizudera_Temple_2.jpg",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Kiyomizu-dera",
     "credit": "Assassin's Creed Shadows · игровой материал, assassinscreed.fandom.com · загрузил Batfan13",
-    "findInGame": "В Assassin's Creed Shadows ищи локацию «Kiyomizu-dera». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "На карте Киото найди Kiyomizu-dera в восточной части города. Осмотри территорию храма и подойди к многоярусной пагоде.",
+    "lookFor": "Сравни три яруса крыш, их выгнутые края и стройный силуэт пагоды. Реальная фотография показывает современную окраску и другой угол зрения.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Пагода одного комплекса, разные эпохи и направления съёмки.",
+    "align": {
+      "ratio": 1.25,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Киёмидзу-дэра"
   },
   {
     "id": "ig-c1300",
@@ -53602,29 +55100,44 @@ const places = [
     "pic": "ig-c1322-wiki-game",
     "gallery": "",
     "realPic": "ref-real-67fc75b06c178e",
-    "photoMode": "Отдельно",
-    "desc": "«Stonehenge» в Assassin's Creed Valhalla сопоставляется с местом «Stonehenge» (Amesbury). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Valhalla каменный круг возвышается на открытой равнине. Игровой снимок передаёт стоящие камни и положенные поверх пар опор перемычки.",
     "url": "https://store.steampowered.com/app/2208920/",
     "infoSource": "https://www.wikidata.org/wiki/Q39671",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACV_Promotional_Screenshot_26.jpg",
     "credit": "Assassin's Creed Valhalla · игровой кадр, assassinscreed.fandom.com · загрузил Lady Kyashira",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Stonehenge",
-    "findInGame": "В Assassin's Creed Valhalla ориентируйся на название «Stonehenge»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Stonehenge — внесённое в список Всемирного наследия каменное мегалитическое сооружение в графстве Уилтшир (Англия). Местоположение: Amesbury, Великобритания.",
+    "findInGame": "Ищи Stonehenge в регионе Hamtunscire и подойди к кругу по открытой равнине.",
+    "realStory": "Стоунхендж — мегалитический памятник на Солсберийской равнине в графстве Уилтшир, Англия. Его наиболее узнаваемые элементы — вертикальные камни и каменные перемычки.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-valhalla/stonehenge/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Stonehenge_Total.jpg",
     "realAuthor": "Stefan Kühn",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "realCaption": "Stonehenge, GB",
-    "lookFor": "Найди общий ракурс для «Stonehenge». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Каменный круг Стоунхенджа.",
+    "lookFor": "Сравни силуэты отдельно стоящих камней и трилитов; не все элементы сохранились одинаково. Игровой кадр снят издалека на закате.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один каменный круг; освещение и дистанция различаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Стоунхендж"
   },
   {
     "id": "ig-c1323",
@@ -54210,29 +55723,44 @@ const places = [
     "pic": "ig-c1339-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5e707aac8e3c18",
-    "photoMode": "Отдельно",
-    "desc": "«Parthenon» в Assassin’s Creed Odyssey сопоставляется с местом «Parthenon» (Афины). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Odyssey храм Афины стоит на вершине афинского Акрополя. Он представлен как сохранившее кровлю и декор античное сооружение.",
     "url": "https://store.steampowered.com/app/812140/",
     "infoSource": "https://www.wikidata.org/wiki/Q10288",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACOD_Parthenon.png",
     "credit": "Assassin’s Creed Odyssey · игровой кадр, assassinscreed.fandom.com · загрузил VilkaTheWolf",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Parthenon",
-    "findInGame": "В Assassin’s Creed Odyssey ориентируйся на название «Parthenon»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Parthenon — древнегреческий храм, расположенный в афинском Акрополе. Местоположение: Афины, Греция.",
+    "findInGame": "Поднимись на Акрополь в Афинах и найди Parthenon на верхней площадке. Обойди угловую часть колоннады.",
+    "realStory": "Парфенон — древнегреческий храм V века до н. э. на Акрополе в Афинах. Сегодня сохраняются колоннады и части стен, но храм сильно пострадал за прошедшие столетия.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-odyssey/parthenon/",
     "realSource": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
     "realAuthor": "Steve Swayne",
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "realCaption": "Parthenon, Athens Greece. Photo taken in 1978.",
-    "lookFor": "Найди общий ракурс для «Parthenon». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Парфенон, фотография 1978 года.",
+    "lookFor": "Сопоставь дорические колонны, треугольный фронтон и прямоугольную платформу. Кровля игровой реконструкции отсутствует на реальных руинах.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один храм в античной реконструкции и современном состоянии.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Парфенон"
   },
   {
     "id": "ig-c1340",
@@ -54389,7 +55917,7 @@ const places = [
     "pic": "ig-c1344-wiki-game",
     "gallery": "",
     "realPic": "ref-real-9aef1fe0ee822c",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin’s Creed Odyssey воспроизведён исторический объект: храм Гефеста в Афинах. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/812140/",
     "infoSource": "https://www.wikidata.org/wiki/Q756824",
@@ -54410,7 +55938,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "realCaption": "Temple of Hephaestus — современный вид.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1345",
@@ -54428,7 +55971,7 @@ const places = [
     "pic": "ig-c1345-wiki-game",
     "gallery": "",
     "realPic": "ref-real-84f78e3986652b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin’s Creed Odyssey воспроизведён исторический объект: храм Посейдона на мысе Сунион. Изображение относится к указанному памятнику.",
     "url": "https://store.steampowered.com/app/812140/",
     "infoSource": "https://en.wikipedia.org/wiki/Temple_of_Poseidon%2C_Sounion",
@@ -54449,7 +55992,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Temple of Poseidon at Sounion — современный вид.",
     "contextPair": true,
-    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться."
+    "pairNote": "Сверен памятник; состояние исторической модели и современная фотография могут различаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1346",
@@ -54530,7 +56088,7 @@ const places = [
     "pic": "ig-c1348-wiki-game",
     "gallery": "",
     "realPic": "ref-real-009febeb59add4",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Букингемский дворец в Assassin’s Creed Syndicate показан как резиденция монарха в Лондоне XIX века. В игровом кадре видны центральный корпус, ограда и парк перед фасадом.",
     "url": "https://store.steampowered.com/app/368500/",
     "infoSource": "https://www.wikidata.org/wiki/Q42182",
@@ -54551,7 +56109,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Букингемский дворец в современном Лондоне.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1349",
@@ -54602,7 +56175,7 @@ const places = [
     "pic": "ig-c1350-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2ae7dc105cb267",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin’s Creed Syndicate лондонский Тауэр расположен у Темзы. На игровом ночном кадре за береговой линией виден силуэт крепости и башен.",
     "url": "https://store.steampowered.com/app/368500/",
     "infoSource": "https://www.wikidata.org/wiki/Q62378",
@@ -54623,7 +56196,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Тауэр со стороны Темзы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1351",
@@ -54641,7 +56229,7 @@ const places = [
     "pic": "ig-c1351-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b1e45342c6ef71",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Assassin’s Creed Syndicate Вестминстерское аббатство узнаётся по западной части готического храма с двумя высокими башнями. Игровая модель передаёт объём собора в окружении исторического Лондона.",
     "url": "https://store.steampowered.com/app/368500/",
     "infoSource": "https://www.wikidata.org/wiki/Q5933",
@@ -54662,7 +56250,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Западный фасад Вестминстерского аббатства.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1352",
@@ -54680,7 +56283,7 @@ const places = [
     "pic": "ig-c1352-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bf401457f7f047",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В дополнении Dead Kings к Assassin’s Creed Unity представлена базилика Сен-Дени — крупный готический храм с протяжённым нефом и историческим силуэтом. Игровой вид показывает здание сбоку.",
     "url": "https://store.steampowered.com/app/289650/",
     "infoSource": "https://www.wikidata.org/wiki/Q184407",
@@ -54701,7 +56304,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Западный фасад базилики Сен-Дени.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1353",
@@ -54789,29 +56407,44 @@ const places = [
     "pic": "ig-c1355-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1cf4e470cc8fbf",
-    "photoMode": "Отдельно",
-    "desc": "«Hôtel de Ville» в Assassin’s Creed Unity сопоставляется с местом «Hôtel de Ville, Paris» (Париж). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Unity ратуша представлена в облике революционного Парижа. Многоярусный фасад с крышами и башенками выходит на городскую площадь.",
     "url": "https://store.steampowered.com/app/289650/",
-    "infoSource": "https://www.wikidata.org/wiki/Q640968",
-    "draft": true,
+    "infoSource": "https://ws-paris-v4.paris.fr/pages/l-histoire-de-l-hotel-de-ville-en-sept-dates-marquantes-7667",
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACU_Hotel_de_Ville.jpg",
     "credit": "Assassin’s Creed Unity · игровой кадр, assassinscreed.fandom.com · загрузил Crookandcharlatan",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/H%C3%B4tel_de_Ville",
-    "findInGame": "В Assassin’s Creed Unity ориентируйся на название «Hôtel de Ville»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Hôtel de Ville, Paris — парижская ратуша. Местоположение: Париж, Франция.",
+    "findInGame": "Найди Hôtel de Ville на правом берегу Сены и осмотри фасад со стороны площади.",
+    "realStory": "Парижская ратуша на площади Отель-де-Виль была уничтожена пожаром 1871 года и затем восстановлена с обращением к историческому облику. На фотографии — здание более поздней эпохи.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-unity/hotel-de-ville/",
     "realSource": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_fa%C3%A7ade_principale_Paris_11.jpg",
     "realAuthor": "Chabe01",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Façade principale de l'hôtel de ville de Paris.",
-    "lookFor": "Найди общий ракурс для «Hôtel de Ville, Paris». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Главный фасад современной парижской ратуши.",
+    "lookFor": "Сравни общий ритм фасада, центральную часть и высокие крыши. Не ищи точных совпадений всех окон: это разные исторические версии здания.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение исторической ратуши и её поздней реконструкции; не одно состояние фасада.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Парижская ратуша"
   },
   {
     "id": "ig-c1356",
@@ -54829,29 +56462,44 @@ const places = [
     "pic": "ig-c1356-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1d125229b15d89",
-    "photoMode": "Отдельно",
-    "desc": "«Panthéon» в Assassin’s Creed Unity сопоставляется с местом «Panthéon» (Париж). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "Пантеон в Assassin’s Creed Unity выделяется над улицами Парижа куполом и большим классическим портиком.",
     "url": "https://store.steampowered.com/app/289650/",
     "infoSource": "https://www.wikidata.org/wiki/Q188856",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACU_Pantheon.png",
     "credit": "Assassin’s Creed Unity · игровой кадр, assassinscreed.fandom.com · загрузил Crookandcharlatan",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Panth%C3%A9on",
-    "findInGame": "В Assassin’s Creed Unity ориентируйся на название «Panthéon»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Panthéon — усыпальница выдающихся людей Франции. Местоположение: Париж, Франция.",
+    "findInGame": "В южной части игрового Парижа найди Panthéon и подойди к колонному портику.",
+    "realStory": "Парижский Пантеон находится в Латинском квартале. Изначально задуманный как церковь Святой Женевьевы, он стал местом погребения выдающихся деятелей Франции.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-unity/pantheon/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Panth%C3%A9on,_Paris_25_March_2012.jpg",
     "realAuthor": "Camille Gévaudan",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "The Pantheon, Paris, France.",
-    "lookFor": "Найди общий ракурс для «Panthéon». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Пантеон в Париже, вид на портик.",
+    "lookFor": "Сравни колонны перед входом, треугольный фронтон и купол, возвышающийся позади портика. Различаются угол и высота камеры.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "То же сооружение с бокового и фронтального ракурсов.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Пантеон"
   },
   {
     "id": "ig-c1357",
@@ -54869,29 +56517,44 @@ const places = [
     "pic": "ig-c1357-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b8ba82bfc55f82",
-    "photoMode": "Отдельно",
-    "desc": "«Sainte-Chapelle» в Assassin’s Creed Unity сопоставляется с местом «Sainte-Chapelle» (Париж). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Assassin’s Creed Unity интерьер Сент-Шапель освещён через высокие витражи. Тонкие вертикальные опоры переходят в нервюры потолка.",
     "url": "https://store.steampowered.com/app/289650/",
     "infoSource": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://assassinscreed.fandom.com/wiki/File:ACU_Sainte-Chapelle_Interior.png",
     "credit": "Assassin’s Creed Unity · игровой кадр, assassinscreed.fandom.com · загрузил Bovkaffe",
     "gameArticle": "https://assassinscreed.fandom.com/wiki/Sainte-Chapelle",
-    "findInGame": "В Assassin’s Creed Unity ориентируйся на название «Sainte-Chapelle»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Sainte-Chapelle · Париж, Франция. Географическая привязка сверена по статье «Sainte-Chapelle». Подробное описание пока требует редактирования.",
+    "findInGame": "На острове Сите найди Sainte-Chapelle; сравнение относится к интерьеру верхней капеллы.",
+    "realStory": "Сент-Шапель — готическая часовня на острове Сите. Верхняя капелла особенно знаменита высокими витражными окнами, которые почти полностью заполняют стены.",
     "catalogEvidence": "https://pixelpilgrimage.com/assassins-creed-unity/sainte-chapelle/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
     "realAuthor": "Didier B (Sam67fr)",
     "licenseName": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "realCaption": "Sainte Chapelle - Upper Chapel, Paris, France",
-    "lookFor": "Найди общий ракурс для «Sainte-Chapelle». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Интерьер верхней капеллы Сент-Шапель.",
+    "lookFor": "Сопоставь стрельчатые окна, узкие колонны и свод. На игровом кадре освещение и декоративные детали отличаются от современной фотографии.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один интерьер; направление камеры и освещение отличаются.",
+    "align": {
+      "ratio": 1.2,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Сент-Шапель"
   },
   {
     "id": "ig-c1358",
@@ -54939,7 +56602,7 @@ const places = [
     "pic": "ig-c1359-metro-game",
     "gallery": "ig-c1359-metro-gallery-1,ig-c1359-metro-gallery-2",
     "realPic": "ref-real-d6086c4076c423",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Академическая» воспроизведена на Калужско-Рижской линии. В игровом зале видны ряды колонн и отделка путевых стен под балочным потолком.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE-%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%29",
@@ -54960,7 +56623,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Академическая», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1360",
@@ -54978,7 +56656,7 @@ const places = [
     "pic": "ig-c1360-metro-game",
     "gallery": "ig-c1360-metro-gallery-0,ig-c1360-metro-gallery-2",
     "realPic": "ref-real-621ba776052ec7",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Алексеевская» воспроизведена на Калужско-Рижской линии. В игровом зале видны пилоны и арочные переходы между центральным залом и платформами.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
@@ -54999,7 +56677,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Московское метро: станция «Алексеевская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1361",
@@ -55017,7 +56710,7 @@ const places = [
     "pic": "ig-c1361-metro-game",
     "gallery": "ig-c1361-metro-gallery-1",
     "realPic": "ref-real-5f53d9247717d4",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Бабушкинская» воспроизведена на Калужско-Рижской линии. В игровом зале видны единый белый свод с поперечными полосами освещения.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%91%D0%B0%D0%B1%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55038,7 +56731,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Бабушкинская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1362",
@@ -55056,7 +56764,7 @@ const places = [
     "pic": "ig-c1362-metro-game",
     "gallery": "ig-c1362-metro-gallery-1,ig-c1362-metro-gallery-2",
     "realPic": "ref-real-d3bb898cbe2796",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Беляево» воспроизведена на Калужско-Рижской линии. В игровом зале видны светлая колоннада под частыми поперечными балками.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D1%8F%D0%B5%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55077,7 +56785,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Беляево», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1363",
@@ -55095,7 +56818,7 @@ const places = [
     "pic": "ig-c1363-game",
     "gallery": "",
     "realPic": "ig-c1363-real",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станцию легко узнать по длинному ряду восьмигранных колонн тёплого оттенка, белой плитке путевых стен и балочному потолку. На кадре видны выход и надпись «Калужская».",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://nashemetro.ru/lines/6/",
@@ -55114,7 +56837,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "realCaption": "Платформа «Калужской», Москва.",
     "contextPair": true,
-    "pairNote": "Одна станция, разные ракурсы; фотография архивная."
+    "pairNote": "Одна станция, разные ракурсы; фотография архивная.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1364",
@@ -55132,7 +56870,7 @@ const places = [
     "pic": "ig-c1364-metro-gallery-2",
     "gallery": "ig-c1364-metro-game,ig-c1364-metro-gallery-1",
     "realPic": "ref-real-e4acfcf534cb1f",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 Китай-город представлен двумя станционными залами. На выбранном кадре — зал с прямоугольными пилонами, подсветкой вдоль центральной оси и тяжёлым каменным оформлением.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/Китай-город_(станция_метро)",
@@ -55153,7 +56891,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Зал «Гармошка» станции Китай-город.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1365",
@@ -55171,7 +56924,7 @@ const places = [
     "pic": "ig-c1365-metro-game",
     "gallery": "ig-c1365-metro-gallery-1",
     "realPic": "ref-real-c3c0a08566918e",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Коньково» воспроизведена на Калужско-Рижской линии. В игровом зале видны единый свод с металлическими дугами и подвесными светильниками.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%BD%D1%8C%D0%BA%D0%BE%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55192,7 +56945,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Коньково», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1366",
@@ -55210,7 +56978,7 @@ const places = [
     "pic": "ig-c1366-metro-game",
     "gallery": "ig-c1366-metro-gallery-1",
     "realPic": "ref-real-f8c12f870066e5",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Ленинский проспект» воспроизведена на Калужско-Рижской линии. В игровом зале видны два ряда прямоугольных светлых колонн и протяжённые светильники.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80%D0%BE%D1%81%D0%BF%D0%B5%D0%BA%D1%82_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
@@ -55231,7 +56999,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Ленинский проспект», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1367",
@@ -55249,7 +57032,7 @@ const places = [
     "pic": "ig-c1367-game",
     "gallery": "ig-c1367-game-train",
     "realPic": "ig-c1367-real",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "На южной конечной линии в Metro Simulator 2 видны красно-коричневые колонны, тёмная рельефная облицовка стен и витиеватая надпись «Новоясеневская». Дополнительный кадр показывает поезд у платформы.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://nashemetro.ru/lines/6/",
@@ -55268,7 +57051,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
     "realCaption": "Поезд на «Новоясеневской», 2010 год.",
     "contextPair": true,
-    "pairNote": "Одна станция, разные ракурсы; фотография архивная."
+    "pairNote": "Одна станция, разные ракурсы; фотография архивная.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1368",
@@ -55286,7 +57084,7 @@ const places = [
     "pic": "ig-c1368-metro-game",
     "gallery": "ig-c1368-metro-gallery-1",
     "realPic": "ref-real-78a5b2dca5356b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Новые Черёмушки» воспроизведена на Калужско-Рижской линии. В игровом зале видны прямоугольные колонны, красные полосы на стенах и цветная полоса по центру платформы.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D1%8B%D0%B5_%D0%A7%D0%B5%D1%80%D1%91%D0%BC%D1%83%D1%88%D0%BA%D0%B8_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55307,7 +57105,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Новые Черёмушки», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1369",
@@ -55325,7 +57138,7 @@ const places = [
     "pic": "ig-c1369-metro-game",
     "gallery": "ig-c1369-metro-gallery-1",
     "realPic": "ref-real-ee6fcbc2822248",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Октябрьская» воспроизведена на Калужско-Рижской линии. В игровом зале видны светлые пилоны, низкие проходы и непрерывная подсветка вдоль свода.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9E%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE-%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%29",
@@ -55346,7 +57159,22 @@ const places = [
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "realCaption": "Московское метро: станция «Октябрьская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1370",
@@ -55364,7 +57192,7 @@ const places = [
     "pic": "ig-c1370-metro-game",
     "gallery": "ig-c1370-metro-gallery-1",
     "realPic": "ref-real-cf21195cdda05c",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Профсоюзная» воспроизведена на Калужско-Рижской линии. В игровом зале видны серые колонны и ромбический рисунок плитки на путевой стене.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%84%D1%81%D0%BE%D1%8E%D0%B7%D0%BD%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0%29",
@@ -55385,7 +57213,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Профсоюзная», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1371",
@@ -55403,7 +57246,7 @@ const places = [
     "pic": "ig-c1371-metro-game",
     "gallery": "ig-c1371-metro-gallery-1,ig-c1371-metro-gallery-2",
     "realPic": "ref-real-268664c2d05fe4",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Рижская» воспроизведена на Калужско-Рижской линии. В игровом зале видны жёлтая облицовка пилонов с красно-коричневыми вставками под белыми сводами.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%2C_%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE-%D0%A0%D0%B8%D0%B6%D1%81%D0%BA%D0%B0%D1%8F_%D0%BB%D0%B8%D0%BD%D0%B8%D1%8F%29",
@@ -55424,7 +57267,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Московское метро: станция «Рижская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1372",
@@ -55442,7 +57300,7 @@ const places = [
     "pic": "ig-c1372-game",
     "gallery": "",
     "realPic": "ig-c1372-real",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В игре воссоздана платформа «Свиблово» с рядами светлых колонн и декоративным фризом над путями. На скриншоте отчётливо читается название станции.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://nashemetro.ru/lines/6/",
@@ -55461,7 +57319,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
     "realCaption": "«Свиблово»: фриз, колонны и лестница в торце.",
     "contextPair": true,
-    "pairNote": "Одна станция, разные ракурсы; фотография архивная."
+    "pairNote": "Одна станция, разные ракурсы; фотография архивная.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1373",
@@ -55479,7 +57352,7 @@ const places = [
     "pic": "ig-c1373-metro-game",
     "gallery": "ig-c1373-metro-gallery-1,ig-c1373-metro-gallery-2",
     "realPic": "ref-real-e5f71c037a5f40",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Сухаревская» воспроизведена на Калужско-Рижской линии. В игровом зале видны наклонные пилоны с каменной облицовкой и непрерывные линии светильников.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83%D1%85%D0%B0%D1%80%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55500,7 +57373,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Московское метро: станция «Сухаревская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1374",
@@ -55557,7 +57445,7 @@ const places = [
     "pic": "ig-c1375-metro-game",
     "gallery": "ig-c1375-metro-gallery-0,ig-c1375-metro-gallery-1",
     "realPic": "ref-real-512ea5f07aad9c",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Третьяковская» воспроизведена на Калужско-Рижской линии. В игровом зале видны светлые массивные пилоны и протяжённый световой карниз под сводом.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%B5%D1%82%D1%8C%D1%8F%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55578,7 +57466,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Московское метро: станция «Третьяковская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1376",
@@ -55596,7 +57499,7 @@ const places = [
     "pic": "ig-c1376-metro-game",
     "gallery": "ig-c1376-metro-gallery-1,ig-c1376-metro-gallery-2",
     "realPic": "ref-real-de7a824cec1400",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Тургеневская» воспроизведена на Калужско-Рижской линии. В игровом зале видны массивные гранёные пилоны и свет вдоль верхнего края зала.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%A2%D1%83%D1%80%D0%B3%D0%B5%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
@@ -55617,7 +57520,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Московское метро: станция «Тургеневская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1377",
@@ -55635,7 +57553,7 @@ const places = [
     "pic": "ig-c1377-metro-game",
     "gallery": "ig-c1377-metro-gallery-0",
     "realPic": "ref-real-18642146ea0a74",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Шаболовская» воспроизведена на Калужско-Рижской линии. В игровом зале видны белые арки центрального зала и световая полоса по оси свода.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BE%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F",
@@ -55656,7 +57574,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Шаболовская», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1378",
@@ -55674,7 +57607,7 @@ const places = [
     "pic": "ig-c1378-metro-game",
     "gallery": "ig-c1378-metro-gallery-1",
     "realPic": "ref-real-10d80afb3140ca",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Metro Simulator 2 станция «Ясенево» воспроизведена на Калужско-Рижской линии. В игровом зале видны зеленоватая рельефная облицовка путевых стен, цилиндрические колонны и светильники.",
     "url": "https://store.steampowered.com/app/1787480/",
     "infoSource": "https://ru.wikipedia.org/wiki/%D0%AF%D1%81%D0%B5%D0%BD%D0%B5%D0%B2%D0%BE_%28%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%BC%D0%B5%D1%82%D1%80%D0%BE%29",
@@ -55695,7 +57628,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Московское метро: станция «Ясенево», реальный станционный зал.",
     "contextPair": true,
-    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются."
+    "pairNote": "Сверены архитектура и название станции. Ракурсы и освещение отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1379",
@@ -57432,7 +59380,7 @@ const places = [
     "pic": "ig-c1433-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d9ddbabb3c1e4c",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Charleston Capitol Building в Fallout 76 изображён как монументальный комплекс с золотистым куполом на фоне разрушенного города.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://en.wikipedia.org/wiki/West_Virginia_State_Capitol",
@@ -57453,7 +59401,22 @@ const places = [
     "realCaption": "Капитолий Западной Виргинии, Чарлстон.",
     "lookFor": "Сопоставь купол, светлый каменный корпус и симметричные крылья. В игре здание окружено постапокалиптической застройкой.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1434",
@@ -57584,29 +59547,44 @@ const places = [
     "pic": "ig-c1437-wiki-game",
     "gallery": "",
     "realPic": "ref-real-c1e9463fa897a6",
-    "photoMode": "Отдельно",
-    "desc": "«Giant Teapot» — локация Fallout 76, сопоставленная с местом «Chester Teapot» (Chester). Игровой материал найден на странице «The Giant Teapot»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 76 красно-белый Giant Teapot выглядит как огромный чайник с носиком, ручкой и крышкой, установленный у дороги.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://en.wikipedia.org/wiki/Chester_teapot",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Chester Teapot · Chester, США. Географическая привязка сверена по статье «Chester teapot». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Chester Teapot — придорожная достопримечательность города Честер в Западной Виргинии. Необычная конструкция напоминает увеличенный бытовой чайник.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/giant-teapot/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Chesterteapot.jpg",
     "realAuthor": "Kurtsampsel",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Chester Teapot in Chester, WV.",
+    "realCaption": "Большой чайник в Честере.",
     "gameSource": "https://fallout.fandom.com/wiki/File:The_Giant_Teapot.png",
     "gameArticle": "https://fallout.fandom.com/wiki/The_Giant_Teapot",
     "credit": "Fallout 76 · игровой материал, fallout.fandom.com · загрузил L84tea",
-    "findInGame": "В Fallout 76 ищи локацию «The Giant Teapot». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В западной части игровой Аппалачии найди The Giant Teapot и осмотри круглый павильон снаружи.",
+    "lookFor": "Сопоставь цилиндрический корпус, носик и ручку. Игровая версия отличается красными полосами и окружающими постройками.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один придорожный ориентир в двух интерпретациях.",
+    "align": {
+      "ratio": 1.3,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Гигантский чайник"
   },
   {
     "id": "ig-c1438",
@@ -58000,29 +59978,44 @@ const places = [
     "pic": "ig-c1448-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6f5018892e8ded",
-    "photoMode": "Отдельно",
-    "desc": "«New River Gorge Bridge» в Fallout 76 сопоставляется с местом «New River Gorge Bridge» (Fayetteville). Игровой кадр найден на отдельной странице локации. По названию файла, на игровом кадре показан мост.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 76 длинный мост пересекает глубокое лесистое ущелье. Местами игровая дорожная поверхность повреждена.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://www.wikidata.org/wiki/Q1982908",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:FO76_New_River_Gorge_Bridge_full.png",
     "credit": "Fallout 76 · игровой кадр, fallout.fandom.com · загрузил CamelChip579208",
     "gameArticle": "https://fallout.fandom.com/wiki/New_River_Gorge_Bridge",
-    "findInGame": "В Fallout 76 ориентируйся на название «New River Gorge Bridge»; подробный путь и условия доступа ещё сверяются.",
-    "lookFor": "Сопоставь береговые опоры, количество пролётов и линию воды.",
-    "realStory": "New River Gorge Bridge · Fayetteville, США. Географическая привязка сверена по статье «Нью-Ривер-Гордж». Подробное описание пока требует редактирования.",
+    "findInGame": "На карте Аппалачии найди New River Gorge Bridge и осмотри сооружение со стороны ущелья.",
+    "lookFor": "Сравни прямую линию полотна, глубину долины и длинный арочный пролёт. На фото мост цел, камера расположена значительно ниже.",
+    "realStory": "Мост Нью-Ривер-Гордж в Западной Виргинии соединяет берега реки New River; под длинным дорожным полотном находится большая стальная арка.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/new-river-gorge-bridge/",
     "realSource": "https://commons.wikimedia.org/wiki/File:New_River_Gorge_Bridge_West_Virginia_244750516.jpg",
     "realAuthor": "James McCauley from Enon, OH, United States of America, upload by Herrick",
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "realCaption": "New River Gorge Bridge, West Virginia, USA. Arching gracefully across the New River, West Virginia, the bridge has the world's 2nd longest single arch steel span. At 876 feet above the New River, it is the second highest bridge in the United States.",
+    "realCaption": "Стальной арочный мост через New River.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один мост; панорама сверху и фотография из ущелья.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Мост Нью-Ривер-Гордж"
   },
   {
     "id": "ig-c1449",
@@ -58338,7 +60331,7 @@ const places = [
     "pic": "ig-c1457-wiki-game",
     "gallery": "",
     "realPic": "ref-real-610cbcbeae140b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "The Whitespring Resort в Fallout 76 — игровой курортный комплекс с длинным светлым корпусом, центральным портиком и парадной территорией.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://www.wikidata.org/wiki/Q473553",
@@ -58359,7 +60352,22 @@ const places = [
     "realCaption": "The Greenbrier — фасад реального курорта.",
     "lookFor": "Сравни центральный колонный портик, многоэтажные крылья и симметричный ансамбль. Игра художественно переосмысляет реальный курорт.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1458",
@@ -58637,7 +60645,7 @@ const places = [
     "pic": "ig-c1466-wiki-game",
     "gallery": "",
     "realPic": "ref-real-374d563f15dedc",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В The Division 2 Капитолий США расположен в Вашингтоне; на игровом кадре его купол и лестница служат фоном для персонажей.",
     "url": "https://store.steampowered.com/app/2221490/",
     "infoSource": "https://en.wikipedia.org/wiki/United_States_Capitol",
@@ -58658,7 +60666,22 @@ const places = [
     "findInGame": "Найди район Capitol Hill. Осмотри здание с доступного подхода к площади.",
     "lookFor": "Сравни центральный купол, колонный портик, лестницы и протяжённые крылья здания.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1467",
@@ -58709,29 +60732,44 @@ const places = [
     "pic": "ig-c1468-wiki-game",
     "gallery": "",
     "realPic": "ref-real-4bea423f54120e",
-    "photoMode": "Отдельно",
-    "desc": "«Lincoln Memorial» — локация Tom Clancy's The Division 2, сопоставленная с местом «Lincoln Memorial» (Вашингтон). Игровой материал найден на странице «Lincoln Memorial»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В The Division 2 мемориал Линкольна узнаваем по ряду массивных колонн и широкой лестнице, несмотря на укрепления вокруг здания.",
     "url": "https://store.steampowered.com/app/2221490/",
     "infoSource": "https://en.wikipedia.org/wiki/Lincoln_Memorial",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realCaption": "Lincoln Memorial · фотография из Wikimedia Commons.",
+    "editorialStatus": "pair-checked",
+    "realCaption": "Восточная сторона мемориала Линкольна.",
     "realAuthor": "Martin Falbisoner",
     "realSource": "https://commons.wikimedia.org/wiki/File:Lincoln_Memorial_east_side.JPG",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realStory": "Lincoln Memorial — реальное место в регионе Вашингтон, США. Источник содержит географическую привязку объекта.",
+    "realStory": "Мемориал Линкольна расположен в западной части Национальной аллеи Вашингтона. Белое здание напоминает античный храм; внутри находится статуя Авраама Линкольна.",
     "catalogEvidence": "https://pixelpilgrimage.com/tom-clancys-the-division-2/lincoln-memorial/",
     "gameSource": "https://thedivision.fandom.com/wiki/File:Lincon_Memorial.JPG",
     "gameArticle": "https://thedivision.fandom.com/wiki/Lincoln_Memorial",
     "credit": "Tom Clancy's The Division 2 · игровой материал, thedivision.fandom.com · загрузил Spectre10001",
-    "findInGame": "В Tom Clancy's The Division 2 ищи локацию «Lincoln Memorial». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "На карте Вашингтона найди Lincoln Memorial на западе Национальной аллеи. Посмотри на вход со стороны лестницы.",
+    "lookFor": "Сопоставь колоннаду, карниз и прямоугольный аттик. Заграждения игровой версии меняют вид переднего плана.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна восточная сторона мемориала; в игре добавлены укрепления.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Мемориал Линкольна"
   },
   {
     "id": "ig-c1469",
@@ -58811,30 +60849,45 @@ const places = [
     "approx": true,
     "pic": "ig-c1471-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-cc500e36da2fdc",
-    "photoMode": "Отдельно",
-    "desc": "«The White House» — локация Tom Clancy's The Division 2, сопоставленная с местом «The White House» (Вашингтон). Игровой материал найден на странице «D.C. Base of Operations»; конкретный ракурс требует сверки.",
+    "realPic": "ig-c1471-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В The Division 2 Белый дом служит штабом агентов. Игровая версия показывает длинный белый фасад, центральный полукруглый портик и южную часть территории.",
     "url": "https://store.steampowered.com/app/2221490/",
     "infoSource": "https://en.wikipedia.org/wiki/White_House",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "The White House · Вашингтон, США. Географическая привязка сверена по статье «White House». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Белый дом — официальная резиденция и рабочее место президента США в Вашингтоне. Южный фасад узнаваем по полукруглому выступу и колоннам, выходящим к газону.",
     "catalogEvidence": "https://pixelpilgrimage.com/tom-clancys-the-division-2/white-house/",
-    "realSource": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-    "realAuthor": "(top)Cezary p(bottom)MattWade",
-    "licenseName": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "The north (top) and south (bottom) sides of the White House in Washington, D.C.",
+    "realSource": "https://commons.wikimedia.org/wiki/File:White_House_South_Portico.jpg",
+    "realAuthor": "White House Photo Office",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "realCaption": "Южный портик Белого дома, архивная фотография. Изображение уменьшено и преобразовано в WebP.",
     "gameSource": "https://thedivision.fandom.com/wiki/File:The_White_House.JPG",
     "gameArticle": "https://thedivision.fandom.com/wiki/D.C._Base_of_Operations",
     "credit": "Tom Clancy's The Division 2 · игровой материал, thedivision.fandom.com · загрузил Spectre10001",
-    "findInGame": "В Tom Clancy's The Division 2 ищи локацию «D.C. Base of Operations». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "Найди главный штаб White House в Вашингтоне. Снаружи осмотри фасад со стороны южного газона.",
+    "lookFor": "Сопоставь центральный полукруглый портик, ритм окон и колонны. В игре прилегающая территория переоборудована под штаб.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Южный фасад Белого дома, разная высота и дистанция съёмки.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Белый дом"
   },
   {
     "id": "ig-c1472",
@@ -58852,7 +60905,7 @@ const places = [
     "pic": "ig-c1472-wiki-game",
     "gallery": "",
     "realPic": "ref-real-71f682aa720764",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Монумент Вашингтона в The Division 2 представлен как высокий светлый обелиск на открытом пространстве Национальной аллеи.",
     "url": "https://store.steampowered.com/app/2221490/",
     "infoSource": "https://en.wikipedia.org/wiki/Washington_Monument",
@@ -58873,7 +60926,22 @@ const places = [
     "findInGame": "В The Division 2 направляйся на National Mall к Washington Monument.",
     "lookFor": "Сравни строго вертикальный силуэт, четырёхгранный ствол, пирамидальную вершину и открытое пространство вокруг.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1473",
@@ -64709,29 +66777,44 @@ const places = [
     "pic": "ig-c1656-wiki-game",
     "gallery": "",
     "realPic": "ref-real-42fe608047f0d0",
-    "photoMode": "Отдельно",
-    "desc": "«Ambrose Theatre» — локация Watch Dogs, сопоставленная с местом «Chicago Theatre» (Чикаго). Игровой материал найден на странице «Ambrose Theatre»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Watch Dogs городской театр Ambrose Theatre стоит среди многоэтажек Чикаго. На фасаде находятся крупная арка и яркая вывеска.",
     "url": "https://store.steampowered.com/app/243470/",
     "infoSource": "https://en.wikipedia.org/wiki/Chicago_Theatre",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Chicago Theatre · Чикаго, США. Географическая привязка сверена по статье «Chicago Theatre». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Прототип — Chicago Theatre на North State Street, исторический кинотеатр и концертная площадка. Его фасад узнаваем по большой арке и вертикальной вывеске CHICAGO.",
     "catalogEvidence": "https://pixelpilgrimage.com/watch-dogs/ambrose-theatre/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Chicago_Theatre_blend.jpg",
     "realAuthor": "Daniel Schwen",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Chicago Theatre. Exposure blended from three shots.",
+    "realCaption": "Чикагский театр, фотография фасада.",
     "gameSource": "https://watchdogs.fandom.com/wiki/File:Ambrose_Theatre_1.jpg",
     "gameArticle": "https://watchdogs.fandom.com/wiki/Ambrose_Theatre",
     "credit": "Watch Dogs · игровой материал, watchdogs.fandom.com · загрузил Insomnibella",
-    "findInGame": "В Watch Dogs ищи локацию «Ambrose Theatre». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В центральной части игрового Чикаго найди Ambrose Theatre и посмотри на него с тротуара напротив.",
+    "lookFor": "Сравни центральную арку, боковой ряд окон и расположение навеса. Название на вывеске изменено в игре.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Игровая адаптация Chicago Theatre; здания сняты под разными углами.",
+    "align": {
+      "ratio": 1.3,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Театр Эмброуз"
   },
   {
     "id": "ig-c1657",
@@ -64748,30 +66831,45 @@ const places = [
     "approx": true,
     "pic": "ig-c1657-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-aa486caf797ed9",
-    "photoMode": "Отдельно",
-    "desc": "«Cermak Bridge» — локация Watch Dogs, сопоставленная с местом «Cermak Road Bridge» (Чикаго). Игровой материал найден на странице «Cermak Bridge»; конкретный ракурс требует сверки.",
+    "realPic": "ig-c1657-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В Watch Dogs через промышленный участок Чикаго проложен мост со стальными фермами над проезжей частью. В игре по его настилу можно проехать на автомобиле.",
     "url": "https://store.steampowered.com/app/243470/",
     "infoSource": "https://en.wikipedia.org/wiki/Cermak_Road_Bridge_Historic_District",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "Cermak Road Bridge · Чикаго, США. Географическая привязка сверена по статье «Cermak Road Bridge Historic District». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни массивные решётчатые фермы и настил между ними. На реальном снимке мост раскрыт, а в игре показан в опущенном состоянии.",
+    "realStory": "Cermak Road Bridge — разводной автомобильный мост через южный рукав реки Чикаго в историческом промышленном районе. Его две подъёмные фермы образуют сквозную металлическую конструкцию.",
     "catalogEvidence": "https://pixelpilgrimage.com/watch-dogs/cermak-bridge/",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Cermak_Road_Bridge_Historic_District.JPG",
-    "realAuthor": "Thshriver",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Cermak_Road_Bridge.jpg",
+    "realAuthor": "Arturo Duarte Jr.",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "Cermak Road Bridge Historic District",
+    "realCaption": "Разведённые пролёты Cermak Road Bridge над рекой Чикаго. Изображение уменьшено и преобразовано в WebP.",
     "gameSource": "https://watchdogs.fandom.com/wiki/File:Cermak_Bridge.jpg",
     "gameArticle": "https://watchdogs.fandom.com/wiki/Cermak_Bridge",
     "credit": "Watch Dogs · игровой материал, watchdogs.fandom.com · загрузил Insomnibella",
-    "findInGame": "В Watch Dogs ищи локацию «Cermak Bridge». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "Ищи Cermak Bridge в южной части игрового Чикаго. Проедь по мосту и посмотри на диагональные элементы стальных ферм.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один прототип моста: игровой вид с проезжей части и реальное раскрытое состояние.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Мост на Чермак-роуд"
   },
   {
     "id": "ig-c1658",
@@ -65001,7 +67099,7 @@ const places = [
     "pic": "ig-c1664-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d282660fcaf6bc",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Watch Dogs 2 вход в Чайна-таун Сан-Франциско воспроизведён как красно-зелёные ворота с многоярусными крышами над улицей.",
     "url": "https://store.steampowered.com/app/447040/",
     "infoSource": "https://www.wikidata.org/wiki/Q40729318",
@@ -65022,7 +67120,22 @@ const places = [
     "credit": "Watch Dogs 2 · игровой материал, watchdogs.fandom.com · загрузил Emmanuel Peniche",
     "findInGame": "Найди Chinatown в Сан-Франциско и направляйся к входным воротам со стороны городской улицы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1665",
@@ -65040,7 +67153,7 @@ const places = [
     "pic": "ig-c1665-wiki-game",
     "gallery": "",
     "realPic": "ref-real-7df4f1f9cf26fa",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Coit Tower в Watch Dogs 2 — светлая высокая башня на холме над Сан-Франциско.",
     "url": "https://store.steampowered.com/app/447040/",
     "infoSource": "https://en.wikipedia.org/wiki/Coit_Tower",
@@ -65061,7 +67174,22 @@ const places = [
     "credit": "Watch Dogs 2 · игровой материал, watchdogs.fandom.com · загрузил ShodaiMeesmothLarva",
     "findInGame": "В San Francisco направляйся к Telegraph Hill и подойди к Coit Tower.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1666",
@@ -65224,30 +67352,45 @@ const places = [
     "approx": true,
     "pic": "ig-c1670-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-06c33b3872c538",
-    "photoMode": "Отдельно",
-    "desc": "«Pier 39» — локация Watch Dogs 2, сопоставленная с местом «Pier 39» (Сан-Франциско). Игровой материал найден на странице «Pier 39»; конкретный ракурс требует сверки.",
+    "realPic": "ig-c1670-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В Watch Dogs 2 у пирса 39 в Сан-Франциско можно увидеть посетителей на набережной и морских львов на плавающих деревянных платформах в марине.",
     "url": "https://store.steampowered.com/app/447040/",
     "infoSource": "https://en.wikipedia.org/wiki/Pier_39",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Pier 39 · Сан-Франциско, США. Географическая привязка сверена по статье «Pier 39». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Pier 39 — туристический причал в районе Fisherman’s Wharf. Морские львы регулярно отдыхают на деревянных понтонах западной марины, где за ними наблюдают посетители.",
     "catalogEvidence": "https://pixelpilgrimage.com/watch-dogs-2/pier-39/",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Pier_39_in_2021.jpg",
-    "realAuthor": "Chris6d",
+    "realSource": "https://commons.wikimedia.org/wiki/File:California,_San_Francisco,_Pier_39,_sea_lions.jpg",
+    "realAuthor": "Jennyhjert",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Pier 39 in San Francisco, August 2021. Photo by Chris6d.",
+    "realCaption": "Морские львы на деревянных платформах возле Pier 39. Изображение уменьшено и преобразовано в WebP.",
     "gameSource": "https://watchdogs.fandom.com/wiki/File:Pier_39_2.jpg",
     "gameArticle": "https://watchdogs.fandom.com/wiki/Pier_39",
     "credit": "Watch Dogs 2 · игровой материал, watchdogs.fandom.com · загрузил Chris6d",
-    "findInGame": "В Watch Dogs 2 ищи локацию «Pier 39». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В Сан-Франциско найди Pier 39 на северной набережной. Подойди к деревянной ограде со стороны марины и посмотри на плавающие платформы.",
+    "lookFor": "Сопоставь деревянные настилы на воде и лежащих на них морских львов. Реальный снимок более крупный и не охватывает прилегающую панораму города.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна колония морских львов на понтонах; общий вид в игре и крупный реальный ракурс.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Пирс 39"
   },
   {
     "id": "ig-c1671",
@@ -65265,29 +67408,44 @@ const places = [
     "pic": "ig-c1671-wiki-game",
     "gallery": "",
     "realPic": "ref-real-eab6e3f94a418f",
-    "photoMode": "Отдельно",
-    "desc": "«Point Bonita Lighthouse» — локация Watch Dogs 2, сопоставленная с местом «Point Bonita Lighthouse» (Sausalito). Игровой материал найден на странице «Point Bonita Lighthouse»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Watch Dogs 2 маяк Пойнт-Бонита стоит на скалистом выступе у входа в залив Сан-Франциско. На игровом кадре выделяется его светящийся фонарь.",
     "url": "https://store.steampowered.com/app/447040/",
-    "infoSource": "https://en.wikipedia.org/wiki/Point_Bonita_Lighthouse",
-    "draft": true,
+    "infoSource": "https://www.nps.gov/places/000/point-bonita-lighthouse.htm",
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "Point Bonita Lighthouse · Sausalito, США. Географическая привязка сверена по статье «Point Bonita Lighthouse». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сопоставь фонарную башенку, положение на краю скалы и морской горизонт. Дистанция камеры и время суток отличаются.",
+    "realStory": "Point Bonita Lighthouse находится на северной стороне пролива Золотые Ворота, в округе Марин. Маяк служит ориентиром для судов у входа в залив.",
     "catalogEvidence": "https://pixelpilgrimage.com/watch-dogs-2/point-bonita-lighthouse/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Point_Bonita_Lighthouse_in_May_2018.jpg",
     "realAuthor": "Frank Schulenburg",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "Point Bonita Lighthouse, Marin County, in May 2018",
+    "realCaption": "Маяк на мысе Пойнт-Бонита, май 2018 года.",
     "gameSource": "https://watchdogs.fandom.com/wiki/File:Point_Bonita_lighthouse.jpg",
     "gameArticle": "https://watchdogs.fandom.com/wiki/Point_Bonita_Lighthouse",
     "credit": "Watch Dogs 2 · игровой материал, watchdogs.fandom.com · загрузил KommariSpurdo",
-    "findInGame": "В Watch Dogs 2 ищи локацию «Point Bonita Lighthouse». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "Отправляйся на северный берег залива, к Point Bonita, и осмотри маяк у окончания скалистого мыса.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один маяк, ночной крупный план и дневной общий вид.",
+    "align": {
+      "ratio": 1.3,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Маяк Пойнт-Бонита"
   },
   {
     "id": "ig-c1672",
@@ -65305,7 +67463,7 @@ const places = [
     "pic": "ig-c1672-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6372c69fcf0e90",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В игре Admiralty Arch показана как изогнутое монументальное здание с несколькими арочными проездами.",
     "url": "https://store.steampowered.com/app/2239550/",
     "infoSource": "https://www.wikidata.org/wiki/Q359256",
@@ -65326,7 +67484,22 @@ const places = [
     "findInGame": "Найди Admiralty Arch рядом с Trafalgar Square и осмотри проходы со стороны площади.",
     "lookFor": "Сравни вогнутый фасад, центральные арки и симметричные боковые объёмы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1673",
@@ -65344,7 +67517,7 @@ const places = [
     "pic": "ig-c1673-wiki-game",
     "gallery": "",
     "realPic": "ref-real-009febeb59add4",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Watch Dogs: Legion Букингемский дворец изображён в современном, художественно переосмысленном Лондоне. Ночной кадр подчёркивает симметричный центральный корпус и парадный фасад.",
     "url": "https://store.steampowered.com/app/2239550/",
     "infoSource": "https://www.wikidata.org/wiki/Q42182",
@@ -65365,7 +67538,22 @@ const places = [
     "credit": "Watch Dogs: Legion · игровой материал, watchdogs.fandom.com · загрузил Kollider231",
     "findInGame": "Найди Buckingham Palace на карте Westminster и осмотри главный фасад со стороны площади.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1674",
@@ -65515,29 +67703,44 @@ const places = [
     "pic": "ig-c1678-wiki-game",
     "gallery": "",
     "realPic": "ref-real-dc49c14c04931c",
-    "photoMode": "Отдельно",
-    "desc": "«The National Gallery» в Watch Dogs: Legion сопоставляется с местом «National Gallery» (Лондон). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Watch Dogs: Legion Национальная галерея занимает северную сторону Трафальгарской площади. На кадре видны центральный портик, купол и протяжённые крылья фасада.",
     "url": "https://store.steampowered.com/app/2239550/",
     "infoSource": "https://en.wikipedia.org/wiki/National_Gallery",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://watchdogs.fandom.com/wiki/File:WDL_The_National_Gallery_1.png",
     "credit": "Watch Dogs: Legion · игровой кадр, watchdogs.fandom.com",
     "gameArticle": "https://watchdogs.fandom.com/wiki/The_National_Gallery",
-    "findInGame": "В Watch Dogs: Legion ориентируйся на название «The National Gallery»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "National Gallery · Лондон, Великобритания. Географическая привязка сверена по статье «National Gallery». Подробное описание пока требует редактирования.",
+    "findInGame": "Отправляйся на Trafalgar Square в Вестминстере и посмотри на северную сторону площади, где находится National Gallery.",
+    "realStory": "Лондонская Национальная галерея — художественный музей на Трафальгарской площади. Центральный колонный портик и купол выделяются на длинном симметричном фасаде.",
     "catalogEvidence": "https://pixelpilgrimage.com/watch-dogs-legion/national-gallery/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG",
     "realAuthor": "Diego Delso",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "National Gallery, London, England\n\n\nThis is a photo of listed building number 1066236.",
-    "lookFor": "Найди общий ракурс для «National Gallery». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Национальная галерея со стороны Трафальгарской площади.",
+    "lookFor": "Сопоставь купол, центральную колоннаду, боковые крылья и ступени перед музеем. На игровом кадре добавлены элементы футуристического Лондона.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один фасад со стороны Трафальгарской площади; разная высота камеры.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Национальная галерея"
   },
   {
     "id": "ig-c1679",
@@ -65555,7 +67758,7 @@ const places = [
     "pic": "ig-c1679-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2ae7dc105cb267",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Watch Dogs: Legion воспроизводит Тауэр как обширную крепость в восточной части Лондона. На игровом виде различимы внутренние стены и Белая башня.",
     "url": "https://store.steampowered.com/app/2239550/",
     "infoSource": "https://www.wikidata.org/wiki/Q62378",
@@ -65576,7 +67779,22 @@ const places = [
     "credit": "Watch Dogs: Legion · игровой материал, watchdogs.fandom.com · загрузил Anonymous 682e27c333f3c1.59465523",
     "findInGame": "Найди Tower of London в восточном Лондоне у Темзы. Осмотри крепость сверху или с речной стороны.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1680",
@@ -65627,7 +67845,7 @@ const places = [
     "pic": "ig-c1681-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b1e45342c6ef71",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В Watch Dogs: Legion западный фасад Вестминстерского аббатства показан среди улиц современного Лондона. Игровой вид узнаётся по двум готическим башням.",
     "url": "https://store.steampowered.com/app/2239550/",
     "infoSource": "https://www.wikidata.org/wiki/Q5933",
@@ -65648,7 +67866,22 @@ const places = [
     "credit": "Watch Dogs: Legion · игровой материал, watchdogs.fandom.com · загрузил OnyxCrow22",
     "findInGame": "Найди Westminster Abbey в Westminster рядом с парламентским кварталом. Осмотри западную сторону с улицы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1682",
@@ -66803,7 +69036,7 @@ const places = [
     "pic": "ig-c1717-wiki-game",
     "gallery": "",
     "realPic": "ref-real-32cb1a248e79d1",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Lucky 38 в Fallout: New Vegas — башня-казино с высоким стволом и расширенной круглой площадкой наверху, заметная над Лас-Вегасом.",
     "url": "https://store.steampowered.com/app/22380/",
     "infoSource": "https://en.wikipedia.org/wiki/The_Strat",
@@ -66824,7 +69057,22 @@ const places = [
     "credit": "Fallout New Vegas · игровой материал, fallout.fandom.com",
     "findInGame": "На карте Мохаве направляйся к New Vegas Strip и найди Lucky 38. Посмотри на башню с улицы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1718",
@@ -71981,29 +74229,44 @@ const places = [
     "pic": "ig-c1876-wiki-game",
     "gallery": "",
     "realPic": "ref-real-7cf83e36af5d69",
-    "photoMode": "Отдельно",
-    "desc": "«Eastern Regional Penitentiary» в Fallout 76 сопоставляется с местом «West Virginia Penitentiary» (Moundsville). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 76 Eastern Regional Penitentiary представляет собой обширное каменное здание с башнями и зубчатыми стенами.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://www.wikidata.org/wiki/Q3411826",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:F76_ERP_Front.png",
     "credit": "Fallout 76 · игровой кадр, fallout.fandom.com · загрузил Pcjbot",
     "gameArticle": "https://fallout.fandom.com/wiki/Eastern_Regional_Penitentiary",
-    "findInGame": "В Fallout 76 ориентируйся на название «Eastern Regional Penitentiary»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "West Virginia Penitentiary · Moundsville, США. Географическая привязка сверена по статье «West Virginia Penitentiary». Подробное описание пока требует редактирования.",
+    "findInGame": "На карте Аппалачии ищи Eastern Regional Penitentiary и осматривай главный фасад за оградой.",
+    "realStory": "Западновиргинская государственная тюрьма в Маундсвилле — исторический комплекс с архитектурой, напоминающей готический замок. Характерный фасад имеет башенки и стрельчатые проёмы.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/eastern-regional-penitentiary/",
     "realSource": "https://commons.wikimedia.org/wiki/File:West_Virginia_State_Penitentiary.jpg",
     "realAuthor": "Tim Kiser (w:User:Malepheasant)",
     "licenseName": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "realCaption": "w:West Virginia State Penitentiary in w:Moundsville, West Virginia",
-    "lookFor": "Найди общий ракурс для «West Virginia Penitentiary». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Историческая государственная тюрьма Западной Виргинии.",
+    "lookFor": "Сравни парные башенки, зубцы крыши и центральную входную часть. В игре длина крыльев и планировка территории изменены.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один архитектурный прототип; игра увеличивает комплекс и меняет окружение.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Региональная тюрьма"
   },
   {
     "id": "ig-c1877",
@@ -72181,29 +74444,44 @@ const places = [
     "pic": "ig-c1881-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0da15530cb4fd4",
-    "photoMode": "Отдельно",
-    "desc": "«Pumpkin House» в Fallout 76 сопоставляется с местом «Kenova Pumpkin House» (Kenova). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 76 Pumpkin House — деревянный дом с верандой, вокруг которого разложены многочисленные тыквы.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://en.wikipedia.org/wiki/Joseph_S._Miller_House",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:Fo76_Pumpkin_house.jpg",
     "credit": "Fallout 76 · игровой кадр, fallout.fandom.com · загрузил Paynesky",
     "gameArticle": "https://fallout.fandom.com/wiki/Pumpkin_House",
-    "findInGame": "В Fallout 76 ориентируйся на название «Pumpkin House»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Kenova Pumpkin House · Kenova, США. Географическая привязка сверена по статье «Joseph S. Miller House». Подробное описание пока требует редактирования.",
+    "findInGame": "Ищи Pumpkin House на карте Аппалачии; подойди к дому со стороны двора с тыквами.",
+    "realStory": "Дом Джозефа С. Миллера в Кенове, Западная Виргиния, построен в 1891 году. Известен как Pumpkin House благодаря сезонному украшению тыквами.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/pumpkin-house/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Joseph_S._Miller_House_at_Kenova.jpg",
     "realAuthor": "Nyttend",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Front of the Joseph S. Miller House, located at 748 Beech Street in Kenova, West Virginia, United States.  Built in 1891, it is listed on the National Register of Historic Places.",
-    "lookFor": "Найди общий ракурс для «Kenova Pumpkin House». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Дом Джозефа С. Миллера в Кенове.",
+    "lookFor": "Сравни деревянную обшивку, многоугольную башенку и веранду. На реальном снимке нет праздничной экспозиции; видны другие стороны дома.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один дом в игровой интерпретации; сезон и направление съёмки отличаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Тыквенный дом"
   },
   {
     "id": "ig-c1882",
@@ -79808,7 +82086,7 @@ const places = [
     "pic": "ig-c2123-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0cc0afd4028e39",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Algonquin Bridge в GTA IV — подвесной мост с металлическими опорами и решётчатыми фермами через реку между игровыми районами.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q125050",
@@ -79829,7 +82107,22 @@ const places = [
     "credit": "Grand Theft Auto IV · игровой материал, gta.fandom.com",
     "findInGame": "Найди Algonquin Bridge между Algonquin и Broker. Посмотри на него сбоку от воды.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2124",
@@ -79993,7 +82286,7 @@ const places = [
     "pic": "ig-c2128-wiki-game",
     "gallery": "",
     "realPic": "ref-real-3b5b585ccced38",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Broker Bridge в GTA IV перекинут через реку, его опоры и подвесные тросы формируют силуэт Либерти-Сити.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q125006",
@@ -80014,7 +82307,22 @@ const places = [
     "credit": "Grand Theft Auto IV · игровой материал, gta.fandom.com",
     "findInGame": "Найди Broker Bridge на карте и осмотри его со стороны набережной.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2129",
@@ -80226,7 +82534,7 @@ const places = [
     "pic": "ig-c2135-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5a3c22e6381cf8",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Columbus Cathedral в GTA IV — неоготический храм в окружении высоток Алгонквина.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q624556",
@@ -80247,7 +82555,22 @@ const places = [
     "credit": "Grand Theft Auto IV · игровой материал, gta.fandom.com",
     "findInGame": "Направляйся в Algonquin к Columbus Cathedral. Осмотри здание с улицы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2136",
@@ -80540,29 +82863,44 @@ const places = [
     "pic": "ig-c2144-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f62bfc8f2dbb11",
-    "photoMode": "Отдельно",
-    "desc": "«LC24 Tower» — локация Grand Theft Auto IV, сопоставленная с местом «One Court Square» (Нью-Йорк). Игровой материал найден на странице «LC24 Tower»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В GTA IV стеклянная башня LC24 возвышается над невысокими кварталами Дьюкса и заметна с большого расстояния.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q781961",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
-    "realStory": "One Court Square · Нью-Йорк, США. Географическая привязка сверена по статье «Корт-сквер, 1». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сопоставь вертикальные полосы остекления, уступы верхней части и вытянутый объём. Цвет стекла и основание изменены в игре.",
+    "realStory": "One Court Square, ранее Citicorp Building, — стеклянный офисный небоскрёб в Лонг-Айленд-Сити, Куинс. Его сдержанная вытянутая форма стала прототипом LC24.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-iv/lc24-tower/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Citicorp_Building_by_David_Shankbone.jpg",
     "realAuthor": "David Shankbone",
     "licenseName": "CC BY 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-    "realCaption": "Citicorp Building, Queens, New York",
+    "realCaption": "Небоскрёб One Court Square в Куинсе.",
     "gameSource": "https://gta.fandom.com/wiki/File:LC24HQ-GTAIV.png",
     "gameArticle": "https://gta.fandom.com/wiki/LC24_Tower",
     "credit": "Grand Theft Auto IV · игровой материал, gta.fandom.com",
-    "findInGame": "В Grand Theft Auto IV ищи локацию «LC24 Tower». Точный маршрут и условия доступа ещё уточняются.",
+    "findInGame": "Отправляйся в East Island City, Dukes. Высокую одиночную башню легко заметить над низкой застройкой.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Архитектурный прототип, а не буквальная копия небоскрёба.",
+    "align": {
+      "ratio": 1.1,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Башня LC24"
   },
   {
     "id": "ig-c2145",
@@ -80580,7 +82918,7 @@ const places = [
     "pic": "ig-c2145-wiki-game",
     "gallery": "",
     "realPic": "ref-real-ad2bcbd9f4d951",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "В GTA IV комплекс Liberty State Pavilion Towers воспроизводит характерные высокие наблюдательные башни, стоящие рядом с выставочным павильоном.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://en.wikipedia.org/wiki/New_York_State_Pavilion",
@@ -80601,7 +82939,22 @@ const places = [
     "credit": "Grand Theft Auto IV · игровой материал, gta.fandom.com",
     "findInGame": "Направляйся в Meadows Park, Dukes. Найди большие выставочные сооружения и башни наблюдения.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2146",
@@ -80747,29 +83100,44 @@ const places = [
     "pic": "ig-c2150-wiki-game",
     "gallery": "",
     "realPic": "ref-real-fa517a66364f5d",
-    "photoMode": "Отдельно",
-    "desc": "«Monoglobe» в Grand Theft Auto IV сопоставляется с местом «Unisphere» (Нью-Йорк). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В GTA IV Monoglobe — крупный металлический глобус в Meadows Park, окружённый круглой площадкой.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q717956",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:Monoglobe-GTAIV.jpg",
     "credit": "Grand Theft Auto IV · игровой кадр, gta.fandom.com · загрузил Kamikatsu",
     "gameArticle": "https://gta.fandom.com/wiki/The_Monoglobe",
-    "findInGame": "В Grand Theft Auto IV ориентируйся на название «The Monoglobe»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Unisphere — стальная скульптура в Куинсе, Нью-Йорк. Местоположение: Нью-Йорк, США.",
+    "findInGame": "В Дьюксе найди Meadows Park и выйди к большой модели земного шара.",
+    "realStory": "Unisphere в парке Флашинг-Медоус — Корона, Куинс, создана для Всемирной выставки 1964 года. Стальная модель Земли окружена орбитальными кольцами.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-iv/monoglobe/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Unisphere_in_summer.jpg",
     "realAuthor": "Beyond My Ken",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "realCaption": "The Unisphere, built for the 1964 New York World's Fair, in Flushing Meadows Corona Park, Queens, New York City",
-    "lookFor": "Найди общий ракурс для «Unisphere». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Unisphere в парке Флашинг-Медоус — Корона.",
+    "lookFor": "Сравни сетку меридианов, очертания континентов, кольца и основание глобуса. Игровая площадка сухая, на реальном фото работают фонтаны.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один узнаваемый скульптурный прототип, разные стороны шара.",
+    "align": {
+      "ratio": 1.3,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Моноглобус"
   },
   {
     "id": "ig-c2151",
@@ -80900,7 +83268,7 @@ const places = [
     "pic": "ig-c2154-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f0fa0986bbb3c4",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Rotterdam Tower — одна из главных высоток Алгонквина в GTA IV. Ступенчатый силуэт и шпиль заметны в панораме Либерти-Сити.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q9188",
@@ -80921,7 +83289,22 @@ const places = [
     "realCaption": "Эмпайр-стейт-билдинг в Нью-Йорке.",
     "lookFor": "Сравни ступенчатое завершение небоскрёба, вертикальный ритм фасада и центральный шпиль. Масштаб города и окружение в игре изменены.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2155",
@@ -80939,7 +83322,7 @@ const places = [
     "pic": "ig-c2155-wiki-game",
     "gallery": "",
     "realPic": "ref-real-8dcdbd8c22d056",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Star Junction в GTA IV — оживлённый перекрёсток Алгонквина, заполненный большими светящимися рекламными панелями и высотками.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://en.wikipedia.org/wiki/Times_Square",
@@ -80960,7 +83343,22 @@ const places = [
     "credit": "Grand Theft Auto IV · игровой материал, gta.fandom.com · загрузил Monkeypolice188",
     "findInGame": "Найди Star Junction в центре Algonquin. Осмотри пространство между рекламными фасадами.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2156",
@@ -81166,7 +83564,7 @@ const places = [
     "pic": "ig-c2162-wiki-game",
     "gallery": "",
     "realPic": "ref-real-64d142851f710e",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Zirconium Building в GTA IV — небоскрёб с узнаваемым многоярусным металлическим завершением.",
     "url": "https://store.steampowered.com/app/12210/",
     "infoSource": "https://www.wikidata.org/wiki/Q11274",
@@ -81187,7 +83585,22 @@ const places = [
     "findInGame": "В Algonquin осмотри силуэт Zirconium Building с соседнего квартала.",
     "lookFor": "Сравни ступени металлической короны, высокую центральную иглу и вертикальный ритм фасада.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2163",
@@ -81245,7 +83658,7 @@ const places = [
     "pic": "ig-c2164-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6447c37ff0db2b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Badger Building в GTA: San Andreas — круглая многоэтажная башня в Лос-Сантосе, узнаваемая по горизонтальным кольцам этажей и шпилю.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://www.wikidata.org/wiki/Q2937482",
@@ -81265,7 +83678,22 @@ const places = [
     "findInGame": "В Лос-Сантосе найди район Vinewood и осмотри круглую башню Badger Building с улицы.",
     "lookFor": "Сравни круглый план, горизонтальные выступы этажей, верхнюю часть и шпиль. Прилегающая застройка в игре вымышлена.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2165",
@@ -81438,30 +83866,45 @@ const places = [
     "approx": true,
     "pic": "ig-c2170-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-be6848498b4b8c",
-    "photoMode": "Отдельно",
-    "desc": "«Kortz Center» в Grand Theft Auto V сопоставляется с местом «Getty Center» (Лос-Анджелес). Игровой кадр найден на отдельной странице локации. По названию файла, на игровом кадре показана центральная часть города.",
+    "realPic": "ig-c2170-real-editorial",
+    "photoMode": "Шторка",
+    "desc": "В GTA V музейный комплекс Kortz Center расположен на возвышенности над Лос-Сантосом. Видны многоуровневые светлые здания, открытые террасы и дорожки между корпусами.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://www.wikidata.org/wiki/Q29247",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:KortzCenter-GTAV-South.png",
     "credit": "Grand Theft Auto V · игровой кадр, gta.fandom.com · загрузил Matrexpingvin",
     "gameArticle": "https://gta.fandom.com/wiki/Kortz_Center",
-    "findInGame": "В Grand Theft Auto V ориентируйся на название «Kortz Center»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Центр Гетти — кампус Музея Гетти в Лос-Анджелесе, США.",
+    "findInGame": "Найди Kortz Center в северо-западной части Лос-Сантоса, к западу от Richman. Осмотри комплекс с высоты, чтобы увидеть его планировку.",
+    "realStory": "Getty Center в Лос-Анджелесе — комплекс художественного музея и исследовательских учреждений на вершине холма. Архитектуру разработал Ричард Мейер; здания облицованы светлым камнем.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-v/kortz-center/",
-    "realSource": "https://commons.wikimedia.org/wiki/File:2024_Getty_Center_07.jpg",
-    "realAuthor": "Derbrauni",
-    "licenseName": "CC BY 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "realCaption": "Getty Center",
-    "lookFor": "Найди общий ракурс для «Getty Center». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Aerial_Getty_Museum.jpg",
+    "realAuthor": "Jelson25",
+    "licenseName": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "realCaption": "Getty Center на холме, вид с воздуха. Изображение уменьшено и преобразовано в WebP.",
+    "lookFor": "Сопоставь светлые корпуса, террасы и расположение на склоне. Композиция игрового музея упрощена и не повторяет все здания.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Два обзорных вида с разных направлений: узнаваемый музейный ансамбль.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Центр Кортц"
   },
   {
     "id": "ig-c2171",
@@ -81642,7 +84085,7 @@ const places = [
     "pic": "ig-c2176-wiki-game",
     "gallery": "",
     "realPic": "ref-real-924aff283a1e6c",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Maze Bank Tower в GTA V — одна из высочайших построек Лос-Сантоса, с округлым ступенчатым завершением и вертикальным рисунком фасада.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://www.wikidata.org/wiki/Q57900",
@@ -81663,7 +84106,22 @@ const places = [
     "credit": "Grand Theft Auto V · игровой материал, gta.fandom.com",
     "findInGame": "Найди Maze Bank Tower в Pillbox Hill, Downtown Los Santos. Осмотри здание с соседних улиц или с высоты.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2177",
@@ -81681,7 +84139,7 @@ const places = [
     "pic": "ig-c2177-wiki-game",
     "gallery": "",
     "realPic": "ref-real-cf972aa191ce51",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Miriam Turner Overpass в GTA V — подвесной мост в портовой части Лос-Сантоса с двумя металлическими башнями.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://www.wikidata.org/wiki/Q496944",
@@ -81702,7 +84160,22 @@ const places = [
     "credit": "Grand Theft Auto V · игровой материал, gta.fandom.com",
     "findInGame": "Направляйся в портовую зону Los Santos и найди Miriam Turner Overpass. Осмотри мост с берега или соседней дороги.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2178",
@@ -81818,7 +84291,7 @@ const places = [
     "pic": "ig-c2181-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2a4860c06dca36",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Oriental Theater в GTA V расположен на Vinewood Boulevard. Его парадный вход украшен высокой крышей с загнутыми краями и декоративными колоннами.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://en.wikipedia.org/wiki/Grauman%27s_Chinese_Theatre",
@@ -81839,7 +84312,22 @@ const places = [
     "findInGame": "Направляйся на Vinewood Boulevard и найди Oriental Theater. Осмотри вход с тротуара напротив.",
     "lookFor": "Сравни центральную ступенчатую крышу, загнутые края, декоративные опоры и симметрию входа. Игровые названия и декор изменены.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2182",
@@ -81953,7 +84441,7 @@ const places = [
     "pic": "ig-c2185-wiki-game",
     "gallery": "",
     "realPic": "ref-real-557e43f50d734d",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Rancho Towers — группа тонких ажурных конструкций в районе Rancho, GTA V.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://www.wikidata.org/wiki/Q445256",
@@ -81974,7 +84462,22 @@ const places = [
     "credit": "Grand Theft Auto V · игровой материал, gta.fandom.com",
     "findInGame": "В GTA V направляйся в Rancho и осмотри башни со стороны улицы.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2186",
@@ -82381,7 +84884,7 @@ const places = [
     "pic": "ig-c2198-wiki-game",
     "gallery": "",
     "realPic": "ref-real-cb553dd0818e4d",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Vinewood Bowl в GTA V — открытый амфитеатр на склоне с веерообразными рядами мест.",
     "url": "https://store.steampowered.com/app/271590/",
     "infoSource": "https://www.wikidata.org/wiki/Q976218",
@@ -82402,7 +84905,22 @@ const places = [
     "findInGame": "Найди Vinewood Bowl в холмах Vinewood. Поднимись к верхним рядам, чтобы увидеть план амфитеатра.",
     "lookFor": "Сопоставь форму зрительного зала и расположение сцены на склоне; игровая сцена оформлена иначе.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2199",
@@ -83228,7 +85746,7 @@ const places = [
     "pic": "ig-c2224-wiki-game",
     "gallery": "",
     "realPic": "ref-real-9380409172d4d7",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Big Pointy Building — небоскрёб Сан-Фиерро в GTA: San Andreas. Его острый треугольный шпиль хорошо заметен среди прямоугольных высоток делового центра.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://en.wikipedia.org/wiki/Transamerica_Pyramid",
@@ -83248,7 +85766,22 @@ const places = [
     "findInGame": "В Сан-Фиерро найди деловой центр и поднимись на возвышенность либо соседнюю крышу, откуда виден шпиль.",
     "lookFor": "Сопоставь сужающийся кверху силуэт и выступающие элементы у верхней части фасада; окружающая застройка отличается.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2225",
@@ -83341,7 +85874,7 @@ const places = [
     "pic": "ig-c2227-wiki-game",
     "gallery": "",
     "realPic": "ref-real-e9138a84630c72",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Come-A-Lot в GTA San Andreas — казино в стилистике сказочного замка в Las Venturas.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://www.wikidata.org/wiki/Q1064873",
@@ -83362,7 +85895,22 @@ const places = [
     "findInGame": "На карте Las Venturas найди Come-A-Lot у главной полосы казино.",
     "lookFor": "Сравни башенки, конические завершения и общий замковый характер фасада.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2228",
@@ -83440,7 +85988,7 @@ const places = [
     "pic": "ig-c2230-wiki-game",
     "gallery": "",
     "realPic": "ref-real-55d156d2c98ac1",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Gant Bridge соединяет северную часть Сан-Фиерро с другой стороной залива. В игре подвесной мост легко узнаётся по красным башням и длинному пролёту над водой.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
@@ -83460,7 +86008,22 @@ const places = [
     "findInGame": "Из Сан-Фиерро направляйся к северной части города и найди Gant Bridge. Осмотри мост с берега или с подъездной дороги.",
     "lookFor": "Сравни форму башен, цвет конструкции, изгиб основных тросов и положение моста над проливом.",
     "contextPair": true,
-    "pairNote": "Игровая сцена и реальное место, разные ракурсы."
+    "pairNote": "Игровая сцена и реальное место, разные ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2231",
@@ -83670,29 +86233,44 @@ const places = [
     "pic": "ig-c2237-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2ecca6bed3f394",
-    "photoMode": "Отдельно",
-    "desc": "«Las Venturas Welcome Sign» в Grand Theft Auto: San Andreas сопоставляется с местом «Welcome to Fabulous Las Vegas sign» (Лас-Вегас). Игровой кадр найден на отдельной странице локации. По названию файла, на игровом кадре показан въезд в город.",
+    "photoMode": "Шторка",
+    "desc": "В GTA San Andreas табличка Welcome to Las Venturas встречает водителей характерным ромбовидным силуэтом и звездой над названием.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://www.wikidata.org/wiki/Q175665",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:LasVenturasWelcomeSign-GTASA.png",
     "credit": "Grand Theft Auto: San Andreas · игровой кадр, gta.fandom.com · загрузил Kamikatsu",
     "gameArticle": "https://gta.fandom.com/wiki/Las_Venturas_Welcome_Sign",
-    "findInGame": "В Grand Theft Auto: San Andreas ориентируйся на название «Las Venturas Welcome Sign»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Welcome to Fabulous Las Vegas sign · Лас-Вегас, США. Географическая привязка сверена по статье «Добро пожаловать в сказочный Лас-Вегас». Подробное описание пока требует редактирования.",
+    "findInGame": "На дорогах к Лас-Вентурасу найди придорожную надпись Welcome to Fabulous Las Venturas.",
+    "realStory": "Welcome to Fabulous Las Vegas — знаменитый дорожный знак на Лас-Вегас-Бульваре, установленный в 1959 году. Он выделяется звездой и вытянутым ромбом.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-san-andreas/las-venturas-welcome-sign/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Welcome_to_Fabulous_Las_Vegas.jpg",
     "realAuthor": "Thomas Wolf, www.foto-tw.de",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "Welcome to Fabulous Las Vegas sign in Las Vegas, Nevada",
-    "lookFor": "Найди общий ракурс для «Welcome to Fabulous Las Vegas sign». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Приветственная вывеска Лас-Вегаса.",
+    "lookFor": "Сравни красную звезду, белую форму вывески и голубые стойки. В игре название города изменено, а окружающие дороги упрощены.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Пародийная версия одного дорожного знака.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Приветственная вывеска Лас-Вентураса"
   },
   {
     "id": "ig-c2238",
@@ -83740,29 +86318,44 @@ const places = [
     "pic": "ig-c2239-wiki-game",
     "gallery": "",
     "realPic": "ref-real-ebe0b74ceff35e",
-    "photoMode": "Отдельно",
-    "desc": "«Los Santos City Hall» в Grand Theft Auto: San Andreas сопоставляется с местом «Los Angeles City Hall» (Лос-Анджелес). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В GTA San Andreas мэрия — высокая светлая башня со ступенчатым завершением среди городской застройки.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://en.wikipedia.org/wiki/Los_Angeles_City_Hall",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:LosSantosCityHall-GTASA.jpg",
     "credit": "Grand Theft Auto: San Andreas · игровой кадр, gta.fandom.com · загрузил Monkeypolice188",
     "gameArticle": "https://gta.fandom.com/wiki/Los_Santos_City_Hall",
-    "findInGame": "В Grand Theft Auto: San Andreas ориентируйся на название «Los Santos City Hall»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Los Angeles City Hall · Лос-Анджелес, США. Географическая привязка сверена по статье «Los Angeles City Hall». Подробное описание пока требует редактирования.",
+    "findInGame": "В центральных кварталах Лос-Сантоса найди City Hall, узнаваемую по высокой белой башне.",
+    "realStory": "Los Angeles City Hall — здание городской администрации в центре Лос-Анджелеса, известное вытянутой центральной башней и ступенчатой верхней частью.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-san-andreas/los-santos-city-hall/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Los_Angeles_City_Hall_2013.jpg",
     "realAuthor": "Michael J Fromholtz",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Los Angeles City Hall at sunset June 22nd 2013",
-    "lookFor": "Найди общий ракурс для «Los Angeles City Hall». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Ратуша Лос-Анджелеса, 2013 год.",
+    "lookFor": "Сопоставь ступенчатый силуэт, центральную башню и низкие крылья. Игра воспроизводит основные формы, но не все окна.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна архитектурная модель; разные высота камеры и освещение.",
+    "align": {
+      "ratio": 1.2,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Мэрия Лос-Сантоса"
   },
   {
     "id": "ig-c2240",
@@ -83780,29 +86373,44 @@ const places = [
     "pic": "ig-c2240-wiki-game",
     "gallery": "",
     "realPic": "ref-real-9933711fd791cb",
-    "photoMode": "Отдельно",
-    "desc": "«Los Santos Forum» в Grand Theft Auto: San Andreas сопоставляется с местом «Kia Forum (The Forum)» (Inglewood). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В GTA San Andreas арена Los Santos Forum представляет собой овальное здание с повторяющимися наружными опорами.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://www.wikidata.org/wiki/Q639129",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:LosSantosForum-GTASA.jpg",
     "credit": "Grand Theft Auto: San Andreas · игровой кадр, gta.fandom.com · загрузил ZS",
     "gameArticle": "https://gta.fandom.com/wiki/Los_Santos_Forum",
-    "findInGame": "В Grand Theft Auto: San Andreas ориентируйся на название «Los Santos Forum»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Kia Forum (The Forum) · Inglewood, США. Географическая привязка сверена по статье «Форум». Подробное описание пока требует редактирования.",
+    "findInGame": "Найди Los Santos Forum в городе и объедь арену по внешней дороге.",
+    "realStory": "Forum в Инглвуде — крытая арена в районе Большого Лос-Анджелеса. Здание известно кольцевой колоннадой и округлым планом.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-san-andreas/los-santos-forum/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Forum_Inglewood.JPG",
     "realAuthor": "Ritapepaj",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "realCaption": "The Forum in Inglewood, CA",
-    "lookFor": "Найди общий ракурс для «Kia Forum (The Forum)». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Арена Forum в Инглвуде.",
+    "lookFor": "Сопоставь овальный объём, наружную колоннаду и широкий верхний пояс. Игровая арена превращает тонкие опоры в крупные арочные проёмы.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Прототип узнаваем по общему силуэту, оформление фасада переработано.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Форум Лос-Сантоса"
   },
   {
     "id": "ig-c2241",
@@ -83850,7 +86458,7 @@ const places = [
     "pic": "ig-c2242-wiki-game",
     "gallery": "",
     "realPic": "ref-real-924aff283a1e6c",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Los Santos Tower в GTA San Andreas — высотное здание делового центра Лос-Сантоса с многоярусным верхом и светлым фасадом.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://www.wikidata.org/wiki/Q57900",
@@ -83871,7 +86479,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "U.S. Bank Tower в Лос-Анджелесе.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2243",
@@ -84235,29 +86858,44 @@ const places = [
     "pic": "ig-c2253-wiki-game",
     "gallery": "",
     "realPic": "ref-real-9bf283a1828e9b",
-    "photoMode": "Отдельно",
-    "desc": "«The Camel's Toe» в Grand Theft Auto: San Andreas сопоставляется с местом «Luxor Las Vegas» (Лас-Вегас). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В GTA San Andreas казино The Camel’s Toe в Лас-Вентурасе оформлено в египетском стиле: главное здание имеет пирамидальную форму, рядом стоят сфинкс и обелиск.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://en.wikipedia.org/wiki/Luxor_Las_Vegas",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:TheCamel%27sToe-GTASA-Day.jpg",
     "credit": "Grand Theft Auto: San Andreas · игровой кадр, gta.fandom.com · загрузил Kamikatsu",
     "gameArticle": "https://gta.fandom.com/wiki/The_Camel%27s_Toe",
-    "findInGame": "В Grand Theft Auto: San Andreas ориентируйся на название «The Camel's Toe»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Luxor Las Vegas · Лас-Вегас, США. Географическая привязка сверена по статье «Luxor Las Vegas». Подробное описание пока требует редактирования.",
+    "findInGame": "На Стрипе Лас-Вентураса ищи The Camel’s Toe по большой пирамиде. Обойди площадь перед ней.",
+    "realStory": "Отель Luxor на Лас-Вегас-Стрип — крупный гостиничный комплекс в форме тёмной стеклянной пирамиды с египетскими декоративными мотивами.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-san-andreas/the-camels-toe/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Luxor_(870133356).jpg",
     "realAuthor": "Rob Young from United Kingdom",
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "realCaption": "Luxor",
-    "lookFor": "Найди общий ракурс для «Luxor Las Vegas». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Пирамида гостиницы Luxor.",
+    "lookFor": "Сравни острые грани пирамиды и египетскую тематику. Цвет и окружающие гостиничные корпуса различаются.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Игровая пародия на Luxor, не точная архитектурная копия.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Казино-пирамида Camel’s Toe"
   },
   {
     "id": "ig-c2254",
@@ -84496,7 +87134,7 @@ const places = [
     "pic": "ig-c2260-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5ddae9523e8a5b",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "The Visage в GTA San Andreas — большой гостинично-казиношный комплекс в Las Venturas.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://www.wikidata.org/wiki/Q900983",
@@ -84517,7 +87155,22 @@ const places = [
     "findInGame": "Найди The Visage у главной улицы Las Venturas и осмотри высокий гостиничный корпус.",
     "lookFor": "Сравни композицию расходящихся крыльев и высотный объём. Игровое окружение и вывески изменены.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2261",
@@ -84535,7 +87188,7 @@ const places = [
     "pic": "ig-c2261-wiki-game",
     "gallery": "",
     "realPic": "ref-real-483eb2ddb6364e",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Unity Station в GTA San Andreas — железнодорожный вокзал с башней, арками и низким корпусом в Лос-Сантосе.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://en.wikipedia.org/wiki/Los_Angeles_Union_Station",
@@ -84556,7 +87209,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Union Station, Лос-Анджелес.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2262",
@@ -84667,7 +87335,7 @@ const places = [
     "pic": "ig-c2265-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1b23a80a5aef47",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Windy Windy Windy Windy Street в GTA San Andreas — короткая извилистая улица на крутом склоне Сан-Фиерро.",
     "url": "https://www.rockstargames.com/games/sanandreas",
     "infoSource": "https://www.wikidata.org/wiki/Q930276",
@@ -84688,7 +87356,22 @@ const places = [
     "credit": "Grand Theft Auto: San Andreas · игровой материал, gta.fandom.com",
     "findInGame": "В San Fierro найди Windy Windy Windy Windy Street и проедь её сверху вниз.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2266",
@@ -84706,7 +87389,7 @@ const places = [
     "pic": "ig-c2266-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f063ad56c6a586",
-    "photoMode": "Отдельно",
+    "photoMode": "Шторка",
     "desc": "Colon Hotel в GTA Vice City — гостиница на набережной Vice Beach, стилизованная под ар-деко, с вертикальной неоновой вывеской.",
     "url": "https://www.rockstargames.com/games/vicecity",
     "infoSource": "https://www.wikidata.org/wiki/Q116618411",
@@ -84727,7 +87410,22 @@ const places = [
     "realCaption": "Colony Hotel, Майами-Бич.",
     "lookFor": "Сравни вертикальные буквы вывески, горизонтальные полосы, угловой объём и симметрию окон.",
     "contextPair": true,
-    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться."
+    "pairNote": "Сверено соответствие реального объекта или его исторического прототипа. Ракурсы и архитектура могут отличаться.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c2267",
@@ -85174,29 +87872,44 @@ const places = [
     "pic": "ig-c2279-wiki-game",
     "gallery": "",
     "realPic": "ref-real-39ecca4025c3ab",
-    "photoMode": "Отдельно",
-    "desc": "«Vice City Lighthouse» в Grand Theft Auto: Vice City сопоставляется с местом «Cape Florida Light» (Key Biscayne). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В GTA Vice City тонкая белая башня маяка находится у воды на южной оконечности пляжной части города.",
     "url": "https://www.rockstargames.com/games/vicecity",
     "infoSource": "https://www.wikidata.org/wiki/Q3378203",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://gta.fandom.com/wiki/File:ViceCityLighthouse-GTAVC.png",
     "credit": "Grand Theft Auto: Vice City · игровой кадр, gta.fandom.com · загрузил Kamikatsu",
     "gameArticle": "https://gta.fandom.com/wiki/Vice_City_Lighthouse",
-    "findInGame": "В Grand Theft Auto: Vice City ориентируйся на название «Vice City Lighthouse»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Cape Florida Light · Key Biscayne, США. Географическая привязка сверена по статье «Cape Florida Light». Подробное описание пока требует редактирования.",
+    "findInGame": "На юге Vice Beach двигайся к выступу суши, где расположен Vice City Lighthouse.",
+    "realStory": "Cape Florida Light — исторический маяк на острове Ки-Бискейн, к югу от Майами-Бич. Его светлая цилиндрическая башня увенчана круглым фонарём.",
     "catalogEvidence": "https://pixelpilgrimage.com/grand-theft-auto-vice-city/vice-city-lighthouse/",
     "realSource": "https://commons.wikimedia.org/wiki/File:CapeFloridaLight.jpg",
     "realAuthor": "Dr Zak at English Wikipedia",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "realCaption": "Cape Florida Light on Key Biscayne, October 2006, taken by uploader",
-    "lookFor": "Найди общий ракурс для «Cape Florida Light». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Маяк Cape Florida, октябрь 2006 года.",
+    "lookFor": "Сравни стройный цилиндрический корпус, тёмную верхушку и выступающую площадку под фонарём. Игра меняет береговую линию.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Один прототип маяка, упрощённый рельеф.",
+    "align": {
+      "ratio": 1.2,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "aliases": "Маяк Вайс-Сити"
   },
   {
     "id": "ig-c2280",
