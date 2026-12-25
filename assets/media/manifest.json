@@ -784,6 +784,56 @@
     "source": null,
     "thumb": "f95198b9c5bc05777d4a0c5680bcef32ffe2948f1189d9b5d2752a22e0d2409c"
   },
+  "ig-c0207-game": {
+    "source": null,
+    "full": "20ed93695e0a70e2be5a9c30e8a91fc6e78b7ee940a7b1fb282970e98ff4cd8a",
+    "thumb": "3a7a788e445c14a5f893339ddaec58a02e4bbc8ea5dfc37de6cbe3a259234ce9"
+  },
+  "ig-c0207-real": {
+    "source": null,
+    "full": "5d5ab721f1684bfe2d949b06254224cd0ef82c5bca56b6001760f07f52d79936",
+    "thumb": "01f3e8e8e2c1cd2bfd617ee5488f434b544b298b4d6db1ccfc86067f81343193"
+  },
+  "ig-c0208-game": {
+    "source": null,
+    "full": "f88ec97475272945c8df7225a1388aa33bbdfe66e5c36f75072726f64aa5d232",
+    "thumb": "1bd291a0796afe6c5f8c0725cb72679c6414b97ab91ae9b66aa7e484275aca07"
+  },
+  "ig-c0208-real": {
+    "source": null,
+    "full": "35267cfae46b94147bf1f88f9d90621265bfc2af841594d2c9bec4ed79a435a8",
+    "thumb": "795724ef8c4d7d9599f0ad8ef320291417a748c0289739c18885ac48a11cb503"
+  },
+  "ig-c0211-game": {
+    "source": null,
+    "full": "19b4372a591bae7501281b031f5993130d8e301dd0bc870efd1a0601a015c39b",
+    "thumb": "7f10e46910c49d97ac41eb6d6311c411529e2868fa08bb31ff6e3982c8c36f41"
+  },
+  "ig-c0211-real": {
+    "source": null,
+    "full": "1a200e4ba7ae71ce7eea989b9caec44b3d264ea750afe4d18c025a443a437b3a",
+    "thumb": "0cd536cb87fe5a829a0c80edee040014d95b62c522b38c87e6196cb8fddf7f2d"
+  },
+  "ig-c0218-game": {
+    "source": null,
+    "full": "74dbe3ffd827dd722617eb7caf6926f16f6cc69d21c62446305dc9600c3a65a8",
+    "thumb": "78de0c17949aac7937698ddc14033277e9550720c9c13780f8b3137357728944"
+  },
+  "ig-c0218-real": {
+    "source": null,
+    "full": "b36818f9f74ab623a0f32de3cfc322972ac1eb7b780291443fafec351440763f",
+    "thumb": "9188eb1958d8eda9ff16334986cdecf00f82db561ad41243f537f3bb57a7e60b"
+  },
+  "ig-c0293-game": {
+    "source": null,
+    "full": "86c6db8a545d9eae053ddceeb22676d7081012d070460aede76f45bd310bf1ae",
+    "thumb": "e1dcd13701215f23e7ddcd8c3a14a4fe1b8fb12da10ea41e58bb2ad6340bbac6"
+  },
+  "ig-c0293-real": {
+    "source": null,
+    "full": "b80517932547da0d3194300f2a9dfe2ec7fd6f25483dc112ab250ad1e4ee1dbb",
+    "thumb": "66d38f65eb99c054d99a1d7f88d6fdab3b2038581930acc7102aeb2ec9e8bc3f"
+  },
   "ig-c0409-official-game": {
     "full": "f6c94197422cfd17deceb531c7a51bec13090fb67224f203826d1e4034306a55",
     "source": null,
@@ -6218,6 +6268,16 @@
     "full": "60357774b21cb742e89fb9923a25d9c167e1cd7953d8b5a9e7f6f82c1dc35d4c",
     "source": null,
     "thumb": "14daf37147bad1ef47f75527c6380ccbfe3e1d74c97828571f9efcf25f7e4018"
+  },
+  "ig-c2001-game": {
+    "source": null,
+    "full": "7c97cbb133c12845e133bc143f7d659f96d1bea5289d5e85a9160bd39267cd6b",
+    "thumb": "65312ea6e91fe62916beda34ca64e74aa3e012a92728c2aebfa3462208af0801"
+  },
+  "ig-c2001-real": {
+    "source": null,
+    "full": "2cb62f06aa1b7e57676e429e67706f5aa176e826258612d17e8c6b144d106243",
+    "thumb": "d6920c280e128a811366bd69c963217a85b874750416262bc0caa7ecd16e725f"
   },
   "ig-c2022-wiki-game": {
     "full": "e45c89dece8a33a307b2a952268ab51bf1baf0165c04be831a6e73bf70824d79",
@@ -12204,6 +12264,66 @@
     "source": null,
     "thumb": "a45c5f4412face0bbf688874f828ca0cc3584c34f27a7145d199bccbbc71a98d"
   },
+  "ru-ac-grozny-game": {
+    "source": null,
+    "full": "8ba86bd8cdece04591387fa3318ffe4c3041b239c84e70cd315851e493cbb80a",
+    "thumb": "0c631947a50f18189858d72b6ca92aad3d39c880d90d1398420210875073c3ad"
+  },
+  "ru-ac-grozny-real": {
+    "source": null,
+    "full": "5e314dcdd3c68bf1b6a23e3f4afdc584d1ae07bfa8dd60385eb78619d9671daf",
+    "thumb": "fc18e38e7da1d8ce82837ae555c047b16eac3d4397494e568db5fa0a9da37c85"
+  },
+  "ru-ac-igora-game": {
+    "source": null,
+    "full": "55a289bfbe0d4765d58a10ab3d7135f7091badc7d5bca1601621b3c8ec9a1692",
+    "thumb": "a65dda85881e4635424e7fae8b0babe54274a54f499915c98ecf7a2083901baa"
+  },
+  "ru-ac-igora-real": {
+    "source": null,
+    "full": "a30d4eedb72d95e12696d1f4aa8208325b49b8c9dae1de3343c4d6de7c4742bd",
+    "thumb": "1f9fdc1f164fa2d9c7b7c3b7cac7c638c3c4e4b18445e104bf027f7715200b91"
+  },
+  "ru-ac-kazanring-game": {
+    "source": null,
+    "full": "bf83e19934aaeaa369cbbe2a8e64cb8a2c8c04c03472370b5bf77b530fd56b24",
+    "thumb": "e999a720e5e6a9f5dad7ccc07c7977b59b95c2d74dec5467b4a65c279751d058"
+  },
+  "ru-ac-kazanring-real": {
+    "source": null,
+    "full": "ec18b5ddeadf5b7065364554ce846f1a7d0099f004c6fdb0f75d891db140e5ee",
+    "thumb": "aefd034504620f98729d53a7a5f6e0371e7ba5527516366920738e3c03c8f8b0"
+  },
+  "ru-ac-moscowraceway-game": {
+    "source": null,
+    "full": "c95f0b80c73304017c281763d1d9636720d350dd55c3c580960e7219da17f773",
+    "thumb": "6ee22d7f8d894c4287b65ac7ed548126a10e0aa2a2689041ef3d2515cad44a05"
+  },
+  "ru-ac-moscowraceway-real": {
+    "source": null,
+    "full": "46b9d632112e8bdbfc76285a15b582b9576932d12e7f76ec4127947c2b1624c2",
+    "thumb": "03fdd808495a52ee12fb7c7d8028b222169457a651b63c5650860034a38100b7"
+  },
+  "ru-ac-smolenskring-game": {
+    "source": null,
+    "full": "5254e59ca145ec35c946525d1d280fedf04c9f42c2c7a8edb854b76ab2311b23",
+    "thumb": "a2d12ebb92c5c7a302b10d2b0202a379975a31235c0641f9144a0eae783caf5b"
+  },
+  "ru-ac-smolenskring-real": {
+    "source": null,
+    "full": "31be73230249890567f6d8cab92db4864b6a6a94be8122b1ba6fc53de907cd31",
+    "thumb": "6fa666e3afe1f8b8795200c9014f0307f7accf83268b40564277eb229abac325"
+  },
+  "ru-ac-sochi-game": {
+    "source": null,
+    "full": "8f6a8f29620730d732fff0b00fd4985185bbcb15e8830ba48867d0b4302b5336",
+    "thumb": "c02b80c6e5bd1be50312c04704c5f4a98ee2a8ca878bc2d2285d305164fa7f44"
+  },
+  "ru-ac-sochi-real": {
+    "source": null,
+    "full": "adb55eedade240f91bf2d2a275d93dbf3c685819df7319b4ca7a400380887224",
+    "thumb": "2028b5dfc153715b1d0950a10d518c4fe3bd5fee446029760e96e73726ab192a"
+  },
   "ru-accr-moscow-st-basil-game": {
     "full": "5ce6c191b606687fcdfabdf10cd3c3341b03070c2a2c0aa603f4d7f1197706a0",
     "source": null,
@@ -12238,6 +12358,16 @@
     "full": "fb6327aa458c889ffeb0320115acc0d64e15417d6e26300c038c8c0252f2e7f4",
     "source": null,
     "thumb": "218b59abba77e773ac4524b54cc8ca12206c959fb0e8ad1858bd43fbc1df91f0"
+  },
+  "ru-cs-nn-strelka-game": {
+    "source": null,
+    "full": "85ad56ab4506cd2b4c8cdea344cee5898cfc04cbf699c103c0d8e3a4907acec9",
+    "thumb": "190eec0dfe9db1658763ae3c3128f1f34eb5ad0020c52cf51d2560827e5b7380"
+  },
+  "ru-cs-nn-strelka-real": {
+    "source": null,
+    "full": "398a9c6ec5c991e30d0f7c9cd99d30db5287d74a263e9d9ed20437ef3fd62880",
+    "thumb": "0d13d84f067ff8934658ac38528d196b74d015a4f8e3e7f0c79f0e78753b321a"
   },
   "ru-ets2-luga-memorial-game": {
     "full": "c4eecb8c9e01be3d30a6ccb6bafd9cff296235a6dcce14c0e9a35a0ab4b1da12",
@@ -12299,6 +12429,16 @@
     "source": null,
     "thumb": "469ba1000ce5bfa373536767547cc914540e241a115a48a3f932448660fa83cc"
   },
+  "ru-hitman-avtovo-game": {
+    "source": null,
+    "full": "b531a2ca3e9c6ba05f678d1b39cdf9b7579a5faa649cdb88d5d18b2f491ca9a2",
+    "thumb": "4a4a09379b8cbe2be494545a05e86cfd9617b0be121500922279480fe5ea92dd"
+  },
+  "ru-hitman-avtovo-real": {
+    "source": null,
+    "full": "bf634432c0fe8c744ea4865df36a33abdf2971190ed8f82ca86852559721588e",
+    "thumb": "1ddfd190b50e7f295774dae9bdd15f3586a7b3a08b5a716ba1478d8c7811595b"
+  },
   "ru-metro-novosib-lenin-game": {
     "full": "339e91939b4b7a01edfb40c26ab09ce9bec7f8dbf7cff21accb658bfa71a7b7e",
     "source": null,
@@ -12338,6 +12478,66 @@
     "full": "9387171dee1f9a72e0e3a01e130ec460005cd2321b2386f2d202d1f92348dda0",
     "source": null,
     "thumb": "213c2089ac4be4eb1b70a998d749adba8223adb519babefbcc06af15dd908266"
+  },
+  "ru-msfs-platov-game": {
+    "source": null,
+    "full": "b21f7761a829c948ef56aa5e85a49bd22dd310b775f723c2702d636678728426",
+    "thumb": "4f1fd76b1606aa9b4ad9027a329ac3cae69a7a26b45375916e14b4f8ab064891"
+  },
+  "ru-msfs-platov-real": {
+    "source": null,
+    "full": "9ef375fa4780b87a2723ed6aed6725cb7d4181101b2884d6656270782c1fb2a5",
+    "thumb": "23acbf888efed191f84795f42a13e80434ac581025abb425938ac0700a10ab3e"
+  },
+  "ru-msfs-strigino-game": {
+    "source": null,
+    "full": "45e837b656d6ac9fc0b4d68158c4732787700198ab4b867d81769461987efc09",
+    "thumb": "f1c3f0b9cee89debad83011272cd9c837f57b1959adf108de5a0466561f9e4ec"
+  },
+  "ru-msfs-strigino-real": {
+    "source": null,
+    "full": "487cb8d8d2fcd5cd2bae4839030696349df48d1fabd57d60b17cd66f1d1ddb6b",
+    "thumb": "5f06327a5b86777c9433489f0fe6ad99552ee91c5250226681f8dc1ca5a59c38"
+  },
+  "ru-pgr4-generalstaff-game": {
+    "source": null,
+    "full": "1037ef09725792da14502d4da10c411197c3d24243d2d1bf5d07d360d109761a",
+    "thumb": "0212de8738172af203d51a1ad472f81a7cdfc20e1e91d4071d8d2a5710bfcbd0"
+  },
+  "ru-pgr4-generalstaff-real": {
+    "source": null,
+    "full": "cb902ae51a74a6e58a561a6424dcab7d61b4d9336ca46a96a4248481c526fc95",
+    "thumb": "9fb65030efdba90110da87f6e1d368f098dd9e844de58e0bcd5738ef56bc9fd7"
+  },
+  "ru-pgr4-winter-game": {
+    "source": null,
+    "full": "6cb86c99bb7795e5141d1815d44aff9d31aa31afe0a7e1483623211d206021ab",
+    "thumb": "a37be194d774dabeaefb18ebae93ee63586927c5ae8f39c98a68c4b272c7e03b"
+  },
+  "ru-pgr4-winter-real": {
+    "source": null,
+    "full": "995a123cf0baa8d844a3ae29e732c51bfef1982de8012040dd2dfef33bc12186",
+    "thumb": "12c1697fdf4fcffa6aef26c35b2c153ec1735b7730945fdb06030b4297514dab"
+  },
+  "ru-ra3-peterpaul-game": {
+    "source": null,
+    "full": "6855d70a9c45bba3173d8d206b6705725f52e71d2b68814ba7162a35c6aca48e",
+    "thumb": "6b37aaf83310c2a320483e411b470c2816e151eb74605edac8834bdbd969a6f2"
+  },
+  "ru-ra3-peterpaul-real": {
+    "source": null,
+    "full": "887e43b1a35b4732dda2cddd269baf7d721277b0de10b9058eb8a7c7d05ca898",
+    "thumb": "8fff30f94f54de2e3bdf44d4da21b6b20a5b249a17a9cfac488400454923d5eb"
+  },
+  "ru-region-naval-game": {
+    "source": null,
+    "full": "04683e9c3ac17a9e1e21ab5f766b145841ace3544e916e66dac2bea62353d583",
+    "thumb": "02f7e0def194241e76bae6580be2c9906c6510cea984ac704dcfc2000fd00a8f"
+  },
+  "ru-region-naval-real": {
+    "source": null,
+    "full": "63c51791a9101d9bc5689c72d8d434434b4fa855459c904fdad7180ee52436c8",
+    "thumb": "e76c3496fc30411fbf654929bc377b59491545d3dc791851b96ec4c1b4c44ee7"
   },
   "ru-region-spb-isaac-game": {
     "full": "72746c8bcbec2c4c882668ba25fb868ada5d463b3f76abb3533592636dab9709",
@@ -12389,6 +12589,26 @@
     "source": null,
     "thumb": "488fa2b07c3aebd67090c95441cf28da83506e050040bb80eb4659015f331fda"
   },
+  "ru-ro2-elevator-game": {
+    "source": null,
+    "full": "9d41563a25fa0b64dfd7809aa531757603741dec50fb5f7c54eedf53bbaf3cea",
+    "thumb": "30c74eed63b8152c86b347d75da7b9475637b8475c23292b7d51ed2a385b8e87"
+  },
+  "ru-ro2-elevator-real": {
+    "source": null,
+    "full": "f3b32efbf96b2db702100762ec4bcbc984cb557fc285a0b40668d3d5e001db6d",
+    "thumb": "c132c60b872986c80dc58ee2ebb9c8dd94b864dbd03c9a56bf1348862e8260a0"
+  },
+  "ru-ro2-station-game": {
+    "source": null,
+    "full": "41af17ccc2150e1ac0676b44882b4c70958e4e456550eed502779f73055f2f2b",
+    "thumb": "37144937bf9e778257dfb35c39102a0ff91d1328fe5ccf5d2bf4f6c344a6e2d6"
+  },
+  "ru-ro2-station-real": {
+    "source": null,
+    "full": "b42342d2cd8b0e0fcdeb2f0ce67d436efed3f1b40f929fa6fcc1e0d67dbaa4f4",
+    "thumb": "5a5d8d08ea0a17bea232623810340c7010995401fd815dc31dda24e2b74e796b"
+  },
   "ru-rusmap-volgograd-motherland-game": {
     "full": "383d5a32d3d578020ef6e461de02e7439b7e1e33137a45449526d0463a0793c4",
     "source": null,
@@ -12408,6 +12628,76 @@
     "full": "545a0fe1e7e3e901328b76775b19a87118dadd9dad1bd11570fa1159a33b1078",
     "source": null,
     "thumb": "f82c7d11669c903313fa31d9ecf65976b9f0043bcc2caedcee92358b9250450e"
+  },
+  "ru-xp-krasnodar-game": {
+    "source": null,
+    "full": "9cd8c221acf9a84b572c181efc7eb0f26daada3832132d35d2cb024e01ef304b",
+    "thumb": "3842a448219aa569d2e4fb8a5df7ecca3fc6d5ecaa2c22b8cae184dc8359e3fe"
+  },
+  "ru-xp-krasnodar-real": {
+    "source": null,
+    "full": "a06d8378e0e1a18b63e4af13c6bb89e21ba2af4c0ebe28f78062d76b7b20b7b6",
+    "thumb": "328b193f5702c9cecf19b98fd7bfaccce807e4a9419e58f5fe6feb77344eb80b"
+  },
+  "ru-xp12-astrakhan-game": {
+    "source": null,
+    "full": "0b761347fcd00621f2341aef624e6f964ee9431c517feb411e2a5a60566122a3",
+    "thumb": "b0769524a7eac3398b83c6a5480025d372b2b45f866e2ed66a38170369de5387"
+  },
+  "ru-xp12-astrakhan-real": {
+    "source": null,
+    "full": "fce88f8db7d63a1f06493c2b1c7892e432f3a3735564aba3ffba7f6b00949591",
+    "thumb": "083ff0f37a0cd3e842f56c2ccb50d23649d8ef0280e932bf7379c7454c10ea6d"
+  },
+  "ru-xp12-makhachkala-game": {
+    "source": null,
+    "full": "2350e24114fcdbad41e2cca5232bc72147ad7a818e19cd9fe6eb3b29e41df675",
+    "thumb": "4df64e1f8a61fafab23bea2dd6c87ccc765be2060b93af088754ef38067e3e4f"
+  },
+  "ru-xp12-makhachkala-real": {
+    "source": null,
+    "full": "a449e196b3dc7d52173404c4183ed64646a5b3152f71f0563dd929adb50c7140",
+    "thumb": "8291407fce1686dcce1ded8bf6c92cddea4d6fa63c90608b530b9ba1c409ae66"
+  },
+  "ru-xp12-nalchik-game": {
+    "source": null,
+    "full": "23bfd7a3bccd1947b463797aaddd7a4945709a6f4293394be0c403df2822278c",
+    "thumb": "9aeb29174f5f45bb70b26119bf3c60ddadd4f295ba9473671b427cfdfcd037af"
+  },
+  "ru-xp12-nalchik-real": {
+    "source": null,
+    "full": "9296583f64ded24696eb20fd53da72de101c4e6319c5b4b79d8318ce1943e9db",
+    "thumb": "f42f8356b93288e6ed294254d15ce4bab8a99da0cfc412332f9d3af086bf0aff"
+  },
+  "ru-xp12-ufa-game": {
+    "source": null,
+    "full": "ed835164af48ed666249f8639516b76d4ee5fc53b7f7caa7e82d96e630491aac",
+    "thumb": "366f02afecbb510320d9da3729cc1e95f09dc6be85d87c2561aebea4c15c4160"
+  },
+  "ru-xp12-ufa-real": {
+    "source": null,
+    "full": "4923041ed045e0c86eaabc981701a88d3df604d8c2feb14123ff244a64182373",
+    "thumb": "404cd4c3cca0a3d1cf3c01138289e1f2ef9cd5475942367db5f426711da5f86b"
+  },
+  "ru-xp12-ulyanovsk-game": {
+    "source": null,
+    "full": "479ad3176de1bd3c3a99cf1979d304432d138eec4e8061d640be25b8f620c8fb",
+    "thumb": "f03301c84cc8b0b2245de23c09554bf87ab6ee1ecbaf9283cbb8bc6199619742"
+  },
+  "ru-xp12-ulyanovsk-real": {
+    "source": null,
+    "full": "e3d7a7ab4114686922b839379a69b44403aa90e5eb08d9f29db509daa3f98a4a",
+    "thumb": "30a3c1eea94bcb4bbee802ea1862dfdc9c4d1e3746cae648098939b42f6d88ec"
+  },
+  "ru-xp12-volgograd-game": {
+    "source": null,
+    "full": "35b2b7b4d2a003e4ae202536694f2c643f7967a04042b7346ec3db593a13e588",
+    "thumb": "1304c671016446b97c037a69993ad401a0d6bdd6f6b73fa524b7269001db8548"
+  },
+  "ru-xp12-volgograd-real": {
+    "source": null,
+    "full": "707fc4e2f0bfb0add21b113468fa28fdeb85def976cc00efb8f50549cd52543e",
+    "thumb": "4fc09b1d9b42e69949654349841be8826422dc412960f7665f50451f2623d01b"
   },
   "screen-ac-odyssey-acropolis": {
     "full": "493e3565c145ad5e83383e4c62b318c5ce444e1020dc87b16f9197276fff2955",
