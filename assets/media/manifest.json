@@ -99,6 +99,36 @@
     "source": null,
     "thumb": "d4e06260f0b2e56e97fb3e9a0de64b5afe7b22ac5a1fca397b739aeb25ee559e"
   },
+  "blackbook-cherdyn-game": {
+    "source": null,
+    "full": "3662340909f594de0aad0fe9d427ee856e81e183165dfdbe9c2f62648b422a5a",
+    "thumb": "082c44294c742ec7a4d6be2ff3b59732c935acbda8e355876fc9c0296d1307c0"
+  },
+  "blackbook-cherdyn-real": {
+    "source": null,
+    "full": "d2932157fa86cfad46f299d96a8e7720f3e3a393a562312299566126fbcccfcb",
+    "thumb": "15230b51ddfe807282773112dd773c2b36c6f6b9fb7d6472c33176c701ee2065"
+  },
+  "borodino-fleches-game": {
+    "source": null,
+    "full": "16a10eadffeadd45fc7628459eff2039a96e9788dca60495e8dddd43fef9cab9",
+    "thumb": "61b21b6f3a78f8fa5321fe133a3c816f377accb30f5183d42af8711bf88593ab"
+  },
+  "borodino-fleches-real": {
+    "source": null,
+    "full": "599ae025d8f0c89a5721c4dce7af2ee08430e31fa4aca07f196cbe3f8d76a20d",
+    "thumb": "697c08259467ee07ad21a5f68b2cf12f1aa78ce66b35bb8ad3625052b51b679a"
+  },
+  "cod-mw-bank-game": {
+    "source": null,
+    "full": "c71a09bdfbe4ef8e2e805dc6ee13468984b07399b3c0ef98027063aa8bbeefd2",
+    "thumb": "bc9f05645895b4e56b5d462e62ab6134d53f742d23016e502577263dfb058c84"
+  },
+  "cod-mw-bank-real": {
+    "source": null,
+    "full": "5a49885403046c9704a45372cb83624d3e8dbc317093d3b32e3083c331f885c8",
+    "thumb": "444cd7637e2886354c6e4dc85e8fe9a73cfe731d78ef1ce0797e8149b032cb95"
+  },
   "cover-107410": {
     "full": "ec1a1d24707267394165358639cd10fe70e2460fe7fa51fdd087b5bbf2c85572",
     "source": null,
@@ -188,6 +218,11 @@
     "full": "f424b22de24a5dfd12f6335c9e48480010447f106bda6623379a9ac5174d9647",
     "source": null,
     "thumb": "aab3fa794045dd4b49b3e94da2fdc244c6d311ebb0033af12a1138be57232444"
+  },
+  "f12020-sochi-game": {
+    "source": null,
+    "full": "24084c5c830c32bc56a6bc15ee558e5a189ff540810a4c5da72c93974229bdde",
+    "thumb": "c45c5f8a67eaeb3607708761c16c4f1751ca051757932c68b617833a8856508f"
   },
   "game-ac-brotherhood-colosseum": {
     "full": "842d227ea4a9b6bac55ce84101fbf3e3a6d902eb2eaf1a23a2a6142c4f4b48d5",
@@ -353,6 +388,16 @@
     "full": "0bc34efd430f845a638a35b00f65970ce00baeda7d7c1567111bcbdecab0f125",
     "source": "c49569c8d31d552395d2740ea9d91d01f4144d87215dfbd6d71280c0a1e0e7a5",
     "thumb": "38ffa2fa655c4d39992b4122d5353056c25abe3d1483d24f4d48c462eae19e26"
+  },
+  "ig-c0035-game": {
+    "source": null,
+    "full": "3307b358b166bd90cb964fa74927e735d4eafd632354c1f0c8c5ef46a7f07bfb",
+    "thumb": "e043a82e1feecc3c8d3284f6e990833e59b17e277037e5d175422c8048888cd2"
+  },
+  "ig-c0035-real": {
+    "source": null,
+    "full": "33bd5c79e03e6f25952b876bcd90abf38db3f62424730fa89937610c9d6af345",
+    "thumb": "3e018b7a2cb5a20578061a008f77ea40f1849b07d9c871bb72ed123b88fabd96"
   },
   "ig-c0037-wiki-game": {
     "full": "3e12e5a83a1eeb3750b9d778060bb0cf23ece96755b7314595db81d27b3a3329",
@@ -4204,6 +4249,16 @@
     "source": null,
     "thumb": "dee0a405f60ee7b44714c4fa8cc086be72dd3b86d4a86b3917a9cbd3ed3e0fcc"
   },
+  "ig-c1161-game": {
+    "source": null,
+    "full": "051768ae93ed810e2557c0e20e2cec73aba565152368ad77f2140235c7c782e8",
+    "thumb": "d79c758af341a9c67de2c6648bad5208f46c089a4ff0d99a8f71e2ab7b733690"
+  },
+  "ig-c1161-real": {
+    "source": null,
+    "full": "cb8cafa76d4a1f55d00c6716a1127965a580c42f4b86214ffea5434c076bc969",
+    "thumb": "5f100b81d03c15d92d84623bf8e76c129e7327dda80f6d16ff7e20cd6c14a677"
+  },
   "ig-c1164-wiki-game": {
     "full": "50286ed01bd2c96bd7451e6559f90d0808f6e1707bbc77e7eb0b1124a9a45772",
     "source": null,
@@ -5619,6 +5674,16 @@
     "source": null,
     "thumb": "eb58e306720449effa9dbd0681bacb5a0d6ab9ccacd78c516e3da9fbb4863d66"
   },
+  "ig-c1568-game": {
+    "source": null,
+    "full": "fccf3a43ccc72a8b05396893e916ad9c88da53a5ef98c28ff5f4dc16963f4b28",
+    "thumb": "734b9fb8c4710519e81e729d8812e3b0bd5610a7aae3541f66e3bc20898ba5a8"
+  },
+  "ig-c1568-real": {
+    "source": null,
+    "full": "e2b7a8e0c23d4edc81fb24f3524f9bfd223063404f161fe91c1922afe9c81f70",
+    "thumb": "3440d485ba3573e9ccf354cc4ddfb928194e6143a598f121103986e7bd10b3df"
+  },
   "ig-c1574-wiki-game": {
     "full": "224cc4cdf4eddc11f108ca648ae78400964ac0657e3374407c6915b895e39470",
     "source": null,
@@ -5679,6 +5744,16 @@
     "source": null,
     "thumb": "c752cd6c2eea7d43fc65074481ea8613f779e2c4ffbfec0120939e7a958262de"
   },
+  "ig-c1614-game": {
+    "source": null,
+    "full": "f71276607b57cc839483fd965e81e609bdc3497893e76c671754858c597d44dd",
+    "thumb": "e845bb330eabc10f6c138e9e8d090b10047957150ab0225f096d666912b7d50a"
+  },
+  "ig-c1614-real": {
+    "source": null,
+    "full": "c47396b50a9de958997c7b0c45b69588b3ff85aba9d436a74643bb1593513c6d",
+    "thumb": "36a5230e13dfc733c0cd08676e0dd73cf938ce6a3e1e4bfa23b4e29c4ddcf07e"
+  },
   "ig-c1615-real-editorial": {
     "full": "931d5582306a7042b1781cfb4014062cf85167a7d3f68941fc6649a9619a198b",
     "source": null,
@@ -5698,6 +5773,26 @@
     "full": "d19b8d2147425e22f9101727001378ca6268be745174529a63986f35c9b31d92",
     "source": null,
     "thumb": "040cca36a983f83d7be586459adaed1c8508c70e926226fff779778793348e50"
+  },
+  "ig-c1618-game": {
+    "source": null,
+    "full": "8746979efbff16f7014b8e8658cce3f1ec30ba49798def060caa017d86bd9485",
+    "thumb": "7debad24e3df5f024de46e12a4ca97d91e717df9e1d1d2e3b1db9cfa4f9461fd"
+  },
+  "ig-c1618-real": {
+    "source": null,
+    "full": "4aef319c3607ad914a799d00ebb89ce9b73af2e8d717c4b0d9a5b066ff6c5a8b",
+    "thumb": "0c5d21f41dc670afb7e78c2381b9372074b1eb0e77bf525d06d1b27d34a83ac9"
+  },
+  "ig-c1621-game": {
+    "source": null,
+    "full": "a124d1d093bbfc356163bb5f05b8f3daaed5cb6eb32df18a6d4a7a7e4854c56a",
+    "thumb": "86039c9ddff7dc0b89ed2e0ec40356781680c46783bd870d7f966eb111e05fcf"
+  },
+  "ig-c1621-real": {
+    "source": null,
+    "full": "15fe55004bc749c54b895ef0dcbfa5b626574e5dc6ad7931c73ce8d1a366608b",
+    "thumb": "c6cef4eb73c3d9b5a55f3000181a4004158f2f28b1e6497515248d31e7045f39"
   },
   "ig-c1622-game": {
     "full": "cdab4deb78ce347cf3ac84bd00ebfe2f94a14b2c801dccb58e314ccbac9840f9",
@@ -5723,6 +5818,16 @@
     "full": "59749d60c361d369ee18c29ce0f60f7238da32cb3d985c434b31b63b717b70d7",
     "source": null,
     "thumb": "ec12de15cda3851c7a05f098e432b9b10f136023e8d242af192d2ef262f31b28"
+  },
+  "ig-c1627-game": {
+    "source": null,
+    "full": "5cc963e2c9faeeaa45a17833a0a0c532a251bca7db0440ce1814f87c6dc37405",
+    "thumb": "2a849ca689e9bba0c4de423a395b7f8e487b9361d65a8c6948d4279706f2edb3"
+  },
+  "ig-c1627-real": {
+    "source": null,
+    "full": "bbe2f1bd02d10d52ad935b35cd5a59df94d6e69d9038831668f9ee0489f31743",
+    "thumb": "52fb7a572fac33835acb786546823c1056c44906abba4d0037b8bc1c8be78a96"
   },
   "ig-c1629-wiki-game": {
     "full": "961b6753441d8c50be65788642efd39cc0aac10e25abad45e47fdd2b79d5bc1b",
@@ -6189,6 +6294,16 @@
     "source": null,
     "thumb": "534e801b7065c8a3c9720ce20119e0e1dc403e4519c9cdb6f708de30f9828e69"
   },
+  "ig-c1775-game": {
+    "source": null,
+    "full": "e4139d74436f8013db44454aa87fcf7f4ef1b07340b94e915f6d1652f47cc086",
+    "thumb": "ac5deb2c2c6f40a75922ef15c6bfbf6f8b7724e9025a7138ec4072e66e730c7d"
+  },
+  "ig-c1775-real": {
+    "source": null,
+    "full": "304f07ed83b0b7d229ae323e13988a9eb29ab37f4cdba7dc55dde12583e02516",
+    "thumb": "f3d15d6935f8cf92c619bd919b3e02c6b6807c7b6e046987e724067889ec89c5"
+  },
   "ig-c1850-wiki-game": {
     "full": "13523f278afbdc6d868a9ed0a77ec15bc0419d44ecda2afcbc9d061e204f7e4b",
     "source": null,
@@ -6294,6 +6409,16 @@
     "source": null,
     "thumb": "fe5f89d350c0b4af2fcae0eb1719e6ae372feff20d8c3d36a8557ef801bf5e77"
   },
+  "ig-c1894-game": {
+    "source": null,
+    "full": "7825e2813b8d72f42137c8dfd37e31ba1788f0b9153b1be18a83d3017d0bd90e",
+    "thumb": "e50fa0bbdb94d7a096f9c977c5a6a10a00f89eef6ffc59755f028d7a7771f0de"
+  },
+  "ig-c1894-real": {
+    "source": null,
+    "full": "7e6bf10398c52557e5baa526ca5f298fbe89ca54feac15fccae2746f11a75e3f",
+    "thumb": "3117c3923a078ddd6290812315755a584708b3489c395f9aefe9f64e6a121e48"
+  },
   "ig-c1911-wiki-game": {
     "full": "749998b269f52b56a12f3e9ebc91978430e999027c809be175069e7080344eba",
     "source": null,
@@ -6318,6 +6443,36 @@
     "full": "5c11461dd8a7ae5172972dc52397b0ccb5454d68b12a2c03e3c5b7ea1d09da18",
     "source": null,
     "thumb": "bd66d8faea911786b2cf64685b8c9d081e4ef283a4cf2daab92c0b32230a1968"
+  },
+  "ig-c1943-game": {
+    "source": null,
+    "full": "67e36a192960ac52d8275fc3dbe74e38624c629fa8a77986d99a4e34080f5d80",
+    "thumb": "664fd42692e992cf1b70446cffcacf19aca877d55690e9008edc76adb605d84c"
+  },
+  "ig-c1943-real": {
+    "source": null,
+    "full": "333b8a7198e98721512344dd8ded2ef24b7629fe960b41e98dbbc912906d1924",
+    "thumb": "1639d2e09367df5bb0f681febf665217a9b5e882ae3dd939717b53fb5254d97d"
+  },
+  "ig-c1944-game": {
+    "source": null,
+    "full": "f57f3c28a975524d57303de61ca58e854e0a47fc3e7c00f3c068663e8f1e7273",
+    "thumb": "bad72599a0185c23a447488308f88236ccf252168cb8bff1676e018143b6ae28"
+  },
+  "ig-c1944-real": {
+    "source": null,
+    "full": "fbc74229e83ac32ce917e8bdfe5ed70047c51c51403742f1193a758a9fc7d64b",
+    "thumb": "3fdfaf43410ec250984c98194b88f95efbe2f4b464238f5f26d700899c480945"
+  },
+  "ig-c1945-game": {
+    "source": null,
+    "full": "c284c8968531ab002fd0c4cb0eac4dff14f3d341287a1fb3bc25a32b755ddc03",
+    "thumb": "b7b53e3196b22e14b7e34e0c09b77a00a4912bfba61c1ff3a1a38fe3a5576eca"
+  },
+  "ig-c1945-real": {
+    "source": null,
+    "full": "4b8ad1ef7d2a92927838b9fc9ffae70a49ba73031c4639cd91359f7a5287c9fc",
+    "thumb": "d4e8f70fa6e75f5b188b2823c4faa8d938df3740f3125bf13374f35ab9d75947"
   },
   "ig-c1949-wiki-game": {
     "full": "c3054fed6a3866ed2d8de6c93b7fcdc5a27d5d30e59a4db38af8b71543217c7c",
@@ -6498,6 +6653,16 @@
     "full": "52b69c46b1f37c596dec8975b979a67ab65c99eaddc7d17bb133a47fe4fccd83",
     "source": null,
     "thumb": "c7efccdf6905b75d64b885ae7598d7bffadf00cdaedaaf962136ee7312b73088"
+  },
+  "ig-c2078-game": {
+    "source": null,
+    "full": "df354b481faf9fa92dcd27a1daf1ed1d79cf5151a1b78921eb53c6b2cd060ace",
+    "thumb": "ab3b703c250053e35c958e4518db80c62e5a490fab04ff38cc6b53e59a11911f"
+  },
+  "ig-c2078-real": {
+    "source": null,
+    "full": "82e72e0a018544ff228a4da0ea4c5e207d48db26bf1caad2fd9f32f7faba87ce",
+    "thumb": "bed5443a056c67522f0a6e5cecf050a341f47988d6ff2f8b40da4db8bc943cd6"
   },
   "ig-c2106-real-editorial2": {
     "source": null,
@@ -7159,6 +7324,16 @@
     "source": null,
     "thumb": "84e9e0c6bbd6826de2edc78576d048d130a04e6e829a2e27eb2c2f1985170b2f"
   },
+  "il2-volgograd-pavlov-game": {
+    "source": null,
+    "full": "ac803666febbe011011d55b087797693df31b04f5c5fb1f8c80053948f19bb93",
+    "thumb": "4b4b7dc99b23008034fd3bf31099e2c71e20ebf53199fd39d1a6bdc00b89a651"
+  },
+  "il2-volgograd-pavlov-real": {
+    "source": null,
+    "full": "2cb62f06aa1b7e57676e429e67706f5aa176e826258612d17e8c6b144d106243",
+    "thumb": "d6920c280e128a811366bd69c963217a85b874750416262bc0caa7ecd16e725f"
+  },
   "metro-ostankino": {
     "full": "585674e6479e6b444e0f260593b9337a4fecb7f362a31b25cc4cb620877d1e37",
     "source": null,
@@ -7168,6 +7343,226 @@
     "full": "8fdc6ba9553afccc15e26b789436f2ec53a0a0d854539f95262c7ab151b267ca",
     "source": null,
     "thumb": "0f727ae3b983862b1e24fb4016eda0e5752f7c80fd72bbfeb8ed1ab9b69e2831"
+  },
+  "msfs-kras-cathedral-game": {
+    "source": null,
+    "full": "72bca24e6c17c74874210c6bfd416eb2f37b4a12021e8ec2e7c9a6072881965f",
+    "thumb": "ada1074fcaa0305dc111bfff33ad6a32f4b240846f47e33e4ec2fcb7f4366684"
+  },
+  "msfs-kras-cathedral-real": {
+    "source": null,
+    "full": "5a6949bb095edbc8a2c6a5f70d0c9fcfbabd6f6fffc7c1a160caa1dae0870bb4",
+    "thumb": "c5c6f81ad3edba1a0debaec7fdb8f144d142c445f3b7cc6c3b757bdb78639bc3"
+  },
+  "msfs-kras-chapel-game": {
+    "source": null,
+    "full": "57556a66952ab59d6fa72b3922e3409cedaf682730017b157fcb4d4266cec12f",
+    "thumb": "b952f5d8c3e6601698e3afb1da2021c3af0f384ba4260face7d4e5cc2156d56d"
+  },
+  "msfs-kras-chapel-real": {
+    "source": null,
+    "full": "c208cf0b26acdbc3c0a176508db415970813188303a1a828de501b53a625ffdf",
+    "thumb": "20267ec2d0944023c045873ad690839341892ecc6f75ca7033655ec5a37712b2"
+  },
+  "msfs-kras-city-game": {
+    "source": null,
+    "full": "e2b5630e70364541c0390aee88885c9fe0a2391c5951a7072eb97f9fc849ca2a",
+    "thumb": "49c089cee1e176e3dbca55d60ee3339f66eea0189323536039af13543cb13610"
+  },
+  "msfs-kras-city-real": {
+    "source": null,
+    "full": "30693ce475c0883e8e452f8e803cda947a9448a060b8f29f092d7b90f28b86b2",
+    "thumb": "ac09685c6909582e5f7b721919576dfee24194bb9ee13e5a5a9b6955e672856a"
+  },
+  "msfs-kras-clock-game": {
+    "source": null,
+    "full": "59a347d22be954b1fb8ad8716192a30556faacaa810287bf893bcacf2fc00dff",
+    "thumb": "9751d7be63723d8cbae75c11e76ad7605f07836b78d314f27b8116207be4c3d4"
+  },
+  "msfs-kras-clock-real": {
+    "source": null,
+    "full": "a6f41fa7fe715cf2f39ce91348ff4f15143385ce08fdf14aa5ccb5f2febc4635",
+    "thumb": "4519ca2916b3224bd391756afe391c6165bc4f26c04320b5c1f9ce47fe4785a7"
+  },
+  "msfs-kras-communal-game": {
+    "source": null,
+    "full": "953d3418f91b2f5f5c0e2b691d1caf25b70af72e44f8f11f0de6b8a14138d25d",
+    "thumb": "0ba5621ee9a0cc86d51dfe1cc625ca14018797747353522e63d00ff13023b59d"
+  },
+  "msfs-kras-communal-real": {
+    "source": null,
+    "full": "841d620167518867deab1654145238a7a8b28b3d4b9b1b321f6cfabff5666a95",
+    "thumb": "3e6129632e37a564ac1c645b85e3b615a4a03953ac72c4d2a86dcba2a3ab5482"
+  },
+  "msfs-kras-river-game": {
+    "source": null,
+    "full": "0182b9c1ea3e965bd90be9a28b585ef05f5b67ccef3b0d52823e3cae46aadbbc",
+    "thumb": "00a7478ead4cfea3989f0f7d37c21c369086aa8f693fb71868ff98f7a7a7c384"
+  },
+  "msfs-kras-river-real": {
+    "source": null,
+    "full": "4026ee724b7e7905199235be7b6bbf1546aa196b3f6c0e5c48657eac04ea8ea5",
+    "thumb": "6cf4112277e5bbb7d6cba83b892633ee32cb5fce4d0e56b3dbe83fc147dc3099"
+  },
+  "msfs-novo-arc-game": {
+    "source": null,
+    "full": "b187d019c4c60dc9b636971c5584a1ad1d644b9d5b84dd2499ea6806def1f93a",
+    "thumb": "75e3a496293106b17df21924b746a2a987a4ef7a3f4dde0d3cfcc55bdbc3952c"
+  },
+  "msfs-novo-arc-real": {
+    "source": null,
+    "full": "e3d8448c4e1659fa862ec284f87eaa9818e0a1d47960af581ea2b00b584e9fd3",
+    "thumb": "9b45eac4b54c77f2a0d74869dc20535a518e3bddffe04cf189ecf35aa086e5c5"
+  },
+  "msfs-novo-arena-game": {
+    "source": null,
+    "full": "fb2dd7304a4404bd753e8a4cb2f5659c7539a46f1829ca4c7e1963f047a7ad04",
+    "thumb": "a2fc6a37b807257ba91fd2419039b117972960fef69ea9a8bcaee7db493ac737"
+  },
+  "msfs-novo-arena-real": {
+    "source": null,
+    "full": "ad66a81a1b83fd6736b8b7b4eeae895d4a94dc41b4055eb83c0991dcef16ddb4",
+    "thumb": "5d783adc981861cfeea9afa4af2a26c6ca13909411d8bd0977d1166b5fab28a0"
+  },
+  "msfs-novo-bridge-game": {
+    "source": null,
+    "full": "24c179c2b34dc48b88308cfb8938eebdfc996e61322dd21f63de0373fbc84f36",
+    "thumb": "016399ba1dd1e44dd986041dd58dcb97aebddf9a298e9bd5d21e13e2b74a04e4"
+  },
+  "msfs-novo-bridge-real": {
+    "source": null,
+    "full": "7425e58547820fa290a37ed33514d171bf5507d68232e6060fdff12ba9d2c07b",
+    "thumb": "532231b49b7fe23ba65f128ebe11f70711b5dd4f2f52960e2bd76c25b4ad4f78"
+  },
+  "msfs-novo-circus-game": {
+    "source": null,
+    "full": "a17ccfb6b1b608cf0e641b5d02af0ce9fd39878b24c220f51da7cf3f66d43d5b",
+    "thumb": "61046cf7c34e258610fa13da713c0f3ed05fa5ffde0753e7fba1fb5f3ac44a7b"
+  },
+  "msfs-novo-circus-real": {
+    "source": null,
+    "full": "c6009907d58df0d165129e9ededb6f276be933720963c32179f8b729a8983914",
+    "thumb": "21361b47a62c43ba27bedd9914977ed2cea2bcc606f1553a1c5df5a14134b9ff"
+  },
+  "msfs-novo-opera-game": {
+    "source": null,
+    "full": "d43dfd69e9591d369cc4458a34fc3a88d96fc26675aa3415999a9d0668737979",
+    "thumb": "7889d64e8980f6a9181cf755cb4c1175f86c6507b7c1ba640c7846410f1aeae1"
+  },
+  "msfs-novo-opera-real": {
+    "source": null,
+    "full": "1869381d9eff1c9209f6bd4b5296a294fdc20c63fe73b56188a01b843a5dfe1a",
+    "thumb": "882ac40335b6b863f54a594ad6780916d461753fa126562cea8a0fe1c2107418"
+  },
+  "msfs-novo-rail-game": {
+    "source": null,
+    "full": "6aec1107667311fa9a803166bfd4bb093e3f4d96b2061d702967bff60c6aeca7",
+    "thumb": "cd21b3ab1db3b8be4936d6fc9adb0ea36e539d2ab88bb29006069098d368726d"
+  },
+  "msfs-novo-rail-real": {
+    "source": null,
+    "full": "3c9652eb0319124162fdf2729755a4d86081204df85754f789bf7f96132193e7",
+    "thumb": "985190f848e8398ab9366bfd9145de2f290f7d9718b99ec4b8c1f13e2f0f3b58"
+  },
+  "msfs-vlad-cathedral-game": {
+    "source": null,
+    "full": "8d0613a55d5ddee9d144eb7dba97d373a9630afa18656070fda10edce1f99898",
+    "thumb": "037c69872dc15f52b60e1fbab1b4ff2beece49113c92f2d630065388783022ce"
+  },
+  "msfs-vlad-cathedral-real": {
+    "source": null,
+    "full": "998dc44a7fb04087dc36a6472faaded18d1245fadac655269d41c97d6572eba5",
+    "thumb": "fff5b13e89f7f58e5a603f9de9233da28868376bde2d022b4578c0db435d3585"
+  },
+  "msfs-vlad-gold-game": {
+    "source": null,
+    "full": "91c654fb8af3782d9bfb0d8d63fdf5731e02fb5f3cb94b8911661cfc69954af8",
+    "thumb": "bb9423aa84c20b2868e0c13af9ac2ab7b5c441dc6f3d32461cb3a3e115017215"
+  },
+  "msfs-vlad-gold-real": {
+    "source": null,
+    "full": "d146576f93470c20884b4470eb8e9f69ee3a3d3f4c744b48a09450c344444757",
+    "thumb": "6efe0725df748ad13778afcf8bb0467506ba8c7b97086699835907306e2ca3c7"
+  },
+  "msfs-vlad-lighthouse-game": {
+    "source": null,
+    "full": "3fd3b106bbf3d58334f8ea54c38f0c6aa71aaedb1c481098b538cade0abb0eb0",
+    "thumb": "018162f3351b15339b61ededd2827e46a7d04b0f5bd771b3041c85f3559d6fbc"
+  },
+  "msfs-vlad-lighthouse-real": {
+    "source": null,
+    "full": "38f6077e0fccc362bf2b4b17a7c891dbc8c0b93f3a5010676c782738106b3130",
+    "thumb": "d8d36aa2cbfaec2d27a150ba2f04f73173e4d606710edfe8732d805bb983b4e6"
+  },
+  "msfs-vlad-mariinsky-game": {
+    "source": null,
+    "full": "ef2249be244e6b9184747a46fe10f60725ef0f0c6d189484961a896e9374d14c",
+    "thumb": "595766abdc9f4686cfc515182dc12897862ab1e80d1c9bf09619ed165b9291c5"
+  },
+  "msfs-vlad-mariinsky-real": {
+    "source": null,
+    "full": "945475f26ea3120ba8b90b55e73896ed7270d607de2dabc96621e2f8e44eed77",
+    "thumb": "de2d129ebaa8210fc52800ec1058b4b45d672a7ca93028521c9cb452dc683ac4"
+  },
+  "msfs-vlad-monument-game": {
+    "source": null,
+    "full": "40fe2517652750c5affe799aad30d123d5ab54849b9623e918e3e20a800ed2f1",
+    "thumb": "149a0a34761015fe6cd47842f83de96978e63b1ff195fcd5b34e8edb5e1c88c7"
+  },
+  "msfs-vlad-monument-real": {
+    "source": null,
+    "full": "d5dbdf3dcfd8f4be30c9b091663c07df9c048521f8076e720c6bc01a3c562569",
+    "thumb": "0476ae18e648da13400f09ae7fc0b85c33662c82a95751ad538adca5a141d6db"
+  },
+  "msfs-vlad-ocean-game": {
+    "source": null,
+    "full": "7b3db80cc28bc55794cb878c17041158abf9695d0ec48308e19aa36510786eb4",
+    "thumb": "a78a2a5c51be96b7e13d19a2347bd7420282f063129eeac197341af26d101e69"
+  },
+  "msfs-vlad-ocean-real": {
+    "source": null,
+    "full": "6cf198c42280b3f55d7703d4ba9a4b3637bd43829e1c9a78456c9bee60be5031",
+    "thumb": "f7f2ad93f280bfe91b03a9ef8d10696a9e67fedb1087cea56091d88fe500a63c"
+  },
+  "msfs-vlad-russky-game": {
+    "source": null,
+    "full": "577884831165ac0de2c43e686d101aed37d02678e1dee69168d4a7ad92449f10",
+    "thumb": "98d4f55149b71ad83b6f5e5c7d2e1c8d2bf028b00567848c1497740fb4360121"
+  },
+  "msfs-vlad-russky-real": {
+    "source": null,
+    "full": "f93485be511235b883d793659f1c9b114dee00fdedcb5a90b9738ea8b160740a",
+    "thumb": "a1765feff5cd32677dfcd88818afe06ffc67b291e9b6e2ffefefb80535e67e34"
+  },
+  "msfs-vlad-sea-game": {
+    "source": null,
+    "full": "187cb90b8f6e0172fe4b59f15d23eea89ccf1345b656b089b8fdb9d8abde9779",
+    "thumb": "d45c65a6e4c0fd11ed0e21bbcaf4e53d8b8b4822f60da54c02c3572975ba81bc"
+  },
+  "msfs-vlad-sea-real": {
+    "source": null,
+    "full": "e1f50e5dfe1fe66d12445a40dfc98101fa4225c45ac0c6849197c32d457f4911",
+    "thumb": "2d1b7982d5ea5671ef1e26aea370db250f77dd6964683422f89bfc156512d888"
+  },
+  "norgame-october-game": {
+    "source": null,
+    "full": "ae9f6fcddbedc64b93dab12434ab6431d6ef38f1243de2c9fcfb5fac669f91ec",
+    "thumb": "5cf029def53a39770c398d231ec04bb680f0abb360e8062d12bd36bc621a508b"
+  },
+  "norgame-october-real": {
+    "source": null,
+    "full": "52129c688eaf18cecf9a534cacf1eb7bdd8480697cd8e1c3cb48a69b94883777",
+    "thumb": "72bff0af0d38395855bb0b1cbcb433c9857a7ba54d97d86dab2bb35e631182ae"
+  },
+  "omsi-tver-starovolzhsky-game": {
+    "source": null,
+    "full": "4fe17325c35c73d0f54e6b70ef136e7b7e5b89f67c7381e3b895a229bcb8c87b",
+    "thumb": "fae702bf9405b293389ea96b610eacca2ba7cd4cff2a31db524f295f99537ac6"
+  },
+  "omsi-tver-starovolzhsky-real": {
+    "source": null,
+    "full": "67905420e6d654d71fc7f44ddae1c771fc9ad0139cdf7dab1bc06f5e4a24f23a",
+    "thumb": "0cfa725a39ca5168036c6a76874eb2ab890e1352ba69773df6dc1948f366e4e9"
   },
   "pending-photo": {
     "full": "79c1ddcbd6bc1abf43d74be1912d72eabcd8faf039c8ec313b5ab47ae896ab5a",
@@ -12494,6 +12889,31 @@
     "source": null,
     "thumb": "63ddaf6976dcab0bac1339b5f3eef10125708019598d55cd038827f0d43c077c"
   },
+  "ru-bus-murom-train-game": {
+    "source": null,
+    "full": "7a81c6ca26ec1ae146f990f383be2200363328cc90b7be06326b566c6584b898",
+    "thumb": "bbb369ad1bae8363b661f54e62354d093b3c2cc1e1ecd1d215ff026b05722c64"
+  },
+  "ru-bus-murom-train-real": {
+    "source": null,
+    "full": "b680539a228aeb7bfe0f64a6bd9e551f225c62e2185047fb7ebb98006cc7c588",
+    "thumb": "428db52a2b740956e049d74b4fa111b60ce64a662797ee13c8337c5f0e01962b"
+  },
+  "ru-bus-solnechnogorsk-game": {
+    "source": null,
+    "full": "7e3f969b11f4a9ec3f7f97914cc5edf93d63c0442b8824f6c750dc4a9334f1b2",
+    "thumb": "c1764b28225f556835d3951c8a155adccf2fe0f51ee1a2e96fc4412406919958"
+  },
+  "ru-bus-solnechnogorsk-real": {
+    "source": null,
+    "full": "3492269ec45e11205b2813fe5a31e169a36cba8e55ac6b009819e67d91c893a3",
+    "thumb": "b83081772e96a2cc914b414892068136846ab46483e58a591b918e6dc50d4cfc"
+  },
+  "ru-cod-mw-isaac-game": {
+    "source": null,
+    "full": "2c0028d465ea40fca88901cd6ea9d278935654be277e778c1d05e98d9d1cc70e",
+    "thumb": "2810460c0553da651260df440a99efa991194c41f7fdd2934c0b9fb640812b92"
+  },
   "ru-crossout-yekat-circus-game": {
     "full": "79248e54b6080a0b0ccadae1873100d6e027b9fc810501639988e41036f18aff",
     "source": null,
@@ -12684,6 +13104,16 @@
     "source": null,
     "thumb": "213c2089ac4be4eb1b70a998d749adba8223adb519babefbcc06af15dd908266"
   },
+  "ru-msfs-novo-hydro-game": {
+    "source": null,
+    "full": "45b9077b33e065e57a4def9e0117f997aa71b8b88318a7a03de02c7d7b80c7cb",
+    "thumb": "d864a69d387d8fb99d58a7d16303eb91b48e1fd238d3dc3cf991f89b991b5edf"
+  },
+  "ru-msfs-novo-hydro-real": {
+    "source": null,
+    "full": "c4b4066375788d3f1ba7e4e2872dc25a0b0d9818d889ada8412ba6b69214fb22",
+    "thumb": "98224565e439f8eb9e684db6cdbc1a0ade49fd4e182c640f54d0ee0e22b54e13"
+  },
   "ru-msfs-platov-game": {
     "source": null,
     "full": "b21f7761a829c948ef56aa5e85a49bd22dd310b775f723c2702d636678728426",
@@ -12824,6 +13254,16 @@
     "full": "f3b32efbf96b2db702100762ec4bcbc984cb557fc285a0b40668d3d5e001db6d",
     "thumb": "c132c60b872986c80dc58ee2ebb9c8dd94b864dbd03c9a56bf1348862e8260a0"
   },
+  "ru-ro2-gerhardt-mill-game": {
+    "source": null,
+    "full": "52859c5368c74d80c72cb07a952346018d4342260de40e1a55a9f906f07318c8",
+    "thumb": "c12720517423a0e5463e088c1742ca8bf55d57c8ae608bfdaab978782898b5c9"
+  },
+  "ru-ro2-gerhardt-mill-real": {
+    "source": null,
+    "full": "dc4b8e2bb22587947b93910ed5ba6161715485d9edfa160a3ce81a8efd0d86af",
+    "thumb": "77fbba3f44dbd380c2fcd1f35e8131eaac3867a1c6e2db9fd9c4ef683fcb309e"
+  },
   "ru-ro2-station-game": {
     "source": null,
     "full": "41af17ccc2150e1ac0676b44882b4c70958e4e456550eed502779f73055f2f2b",
@@ -12879,6 +13319,11 @@
     "full": "573c0ce3d274c24bcaf522484690d48acd172dc00d7e3f8121e5b70711628ca3",
     "thumb": "6e6422690e90ed7b0e150629dde463fe3b76c8b4e68415f8c197b97879f2a0bc"
   },
+  "ru-wows-vlad-port-game": {
+    "source": null,
+    "full": "eb2b60fccbbb0b17ba60c33d6171317cf92ba97ef0d6319eae928ed4e55dbba3",
+    "thumb": "bf13e7b22dbe0d5ffb758528dd134983ef2d780819c173668baf39c9f43526e2"
+  },
   "ru-xp-krasnodar-game": {
     "source": null,
     "full": "9cd8c221acf9a84b572c181efc7eb0f26daada3832132d35d2cb024e01ef304b",
@@ -12919,6 +13364,16 @@
     "full": "9296583f64ded24696eb20fd53da72de101c4e6319c5b4b79d8318ce1943e9db",
     "thumb": "f42f8356b93288e6ed294254d15ce4bab8a99da0cfc412332f9d3af086bf0aff"
   },
+  "ru-xp12-orenburg-game": {
+    "source": null,
+    "full": "aba6aa82ef7018fd1ec8b5b3833f4cc22aa8d57953e1ae95543cd6d7643a4043",
+    "thumb": "8f444105ffdfc9696aff038234d31aa0d0fbb582f3d35045ad6fa4e125a36b6f"
+  },
+  "ru-xp12-orenburg-real": {
+    "source": null,
+    "full": "54219191ddec6e2ed4e0c1bfc927a67ed570797e0412c9276170c188fac983be",
+    "thumb": "f220926c295ce4247004cba98a2ceedf128dbf6adb4cbfa24bb96525b353c097"
+  },
   "ru-xp12-ufa-game": {
     "source": null,
     "full": "ed835164af48ed666249f8639516b76d4ee5fc53b7f7caa7e82d96e630491aac",
@@ -12948,6 +13403,16 @@
     "source": null,
     "full": "707fc4e2f0bfb0add21b113468fa28fdeb85def976cc00efb8f50549cd52543e",
     "thumb": "4fc09b1d9b42e69949654349841be8826422dc412960f7665f50451f2623d01b"
+  },
+  "ru-xplane-saratov-game": {
+    "source": null,
+    "full": "6b39e9cde4ef9bc4d22943f73ab24c2b5813c59821d18acc021767d991242026",
+    "thumb": "a8095c97f3136936107314256843ac245ac8dff5ffc74e4aea400a3db44a368c"
+  },
+  "ru-xplane-saratov-real": {
+    "source": null,
+    "full": "3d9fe50f246143ea70b29fad5b7225bd2277ad4e962873bc20b442552431543e",
+    "thumb": "b5ebe1ddf974b3021eaa98c293083deadcfe3fc010b23b4e157dbcb0ba3742b8"
   },
   "screen-ac-odyssey-acropolis": {
     "full": "493e3565c145ad5e83383e4c62b318c5ce444e1020dc87b16f9197276fff2955",
@@ -13004,6 +13469,36 @@
     "source": null,
     "thumb": "88263afc65feed02a64287e7ec6747108b0ef354d91808349e5f873372952112"
   },
+  "snowrunner-imandra-game": {
+    "source": null,
+    "full": "7f07073687c00cee9fa47c4f49cb1254e7a53a34453d135fdb99b6be139348d7",
+    "thumb": "e9d52f0a751bd5ea96c26d98f481ab9335ae894b0cbbe6b96f68b1d3bfe55581"
+  },
+  "snowrunner-imandra-real": {
+    "source": null,
+    "full": "c61620e1b464f9d998570935dffd2064673672c62d5487841e6f71ef0a0c34e8",
+    "thumb": "93f5a95f1a5c6f90cb774bffb555f6b39f2c7a99e0d72c6711077366a23180e9"
+  },
+  "sosuli-moika-game": {
+    "source": null,
+    "full": "452c4b0ff03148edfc3f8c1aff1bce8e63a313b1a15470d91b7dc940ee97354b",
+    "thumb": "2ffec107e38cb365757670de290415a3ec37e12c324f74250eb83aed73cac861"
+  },
+  "sosuli-moika-real": {
+    "source": null,
+    "full": "0de7b93c8e085d9220dc94507eb8075db7adc400b6215a3bce424d2c4fe26c9b",
+    "thumb": "b5681ac7cd4de8fdc3bc4a5188fa91b7bc368c60129bfb1ad769fe1dec9dd34d"
+  },
+  "sosuli-rubinstein-game": {
+    "source": null,
+    "full": "3aacd16891d13e756e2b08e9ed907f27484165195e62aceb522579faf7d26e72",
+    "thumb": "e21b124a222aa6cfccb97872bc9be950d58dd50cc854112738ddf82139dd1845"
+  },
+  "sosuli-rubinstein-real": {
+    "source": null,
+    "full": "23751f59eae6dd59e38d3ce6f8f17bc942205d39062790525743f256a248f921",
+    "thumb": "0c326a1e30ac3ce0d96187c90240b9b42c64a4b88d646bdf43cd345c3f9da22f"
+  },
   "sub-cab": {
     "full": "c553182932f6521a6cb438a4310113c14d12fb0baaad8c97f695f0bd906034ad",
     "source": null,
@@ -13018,6 +13513,86 @@
     "full": "9e365e053b99554b202fcbf938f4ed1c6acdaded755d5146241e852a4773ae97",
     "source": null,
     "thumb": "b4665f8a200414fdbeb1b7c58746260a8b3659cd77571f436dff5324aacd8004"
+  },
+  "trainz-ekb-bot-game": {
+    "source": null,
+    "full": "16168493cb66794d62a0d6010c07a06b85f890f5f70a7bd8d3ce379fc467570d",
+    "thumb": "e088aa40e1d283d4429d3cf00780af5a603c07afc62d7a23a7949ba18eb9dd4e"
+  },
+  "trainz-ekb-bot-real": {
+    "source": null,
+    "full": "7a5233d3f7e2c8c48c906a518bf8f279850fff589e578e0063f84d227d4fb878",
+    "thumb": "bc383a52013feb82ab33414cef569517ff9d42f020d83a78b972c0745b12e3e5"
+  },
+  "trainz-ekb-kosm-game": {
+    "source": null,
+    "full": "bdf32d97e6b290dd27594571329ac48cd2fe661a3af6f74fabf36339e535f4d3",
+    "thumb": "7643f0af768a03a8f9a11bef9797cea272a53bbe78c0ff77abb2611af021f934"
+  },
+  "trainz-ekb-kosm-real": {
+    "source": null,
+    "full": "915281f42ac33c4ffa1ba2ec8d9459056e35e463be0a0df401f2b7c53d3c853c",
+    "thumb": "85fd45db64b5949eb852c3ca6c9929d41864fbe8f1955aba95f25210087b3a4c"
+  },
+  "trainz-ekb-mashin-game": {
+    "source": null,
+    "full": "947b9f5f840df76c3b4a5e065e3b5f9bc80b89df315fb0ae87b455b09490ac12",
+    "thumb": "6739ffbe2ca15f4fcaad1d3cd0a14cd4d0366ac2cee0e15d7cf089571effdf02"
+  },
+  "trainz-ekb-mashin-real": {
+    "source": null,
+    "full": "2c1b8178af71c729fb11e89a4744aef0652b8261533d9a08660d5652d0f38d6c",
+    "thumb": "68a4b9e66f986c6fd68fd7dfe6627111bda9afa48ee5dabe88fc960ec9df5ee0"
+  },
+  "trainz-ekb-uralsk-game": {
+    "source": null,
+    "full": "3834e3f9d7728084be33d71da0dcf52771bd63658233dd4c2f638d2dae7fd0bf",
+    "thumb": "8d2cee9a8b4c0492256e8a86cfc2a89575dc4ddd6063bcde724c97de1eea9e02"
+  },
+  "trainz-ekb-uralsk-real": {
+    "source": null,
+    "full": "b29d0a2cc435a05e291ad6829c0f41046a62d2b84d0a817c82bc7cd86ac7b2ea",
+    "thumb": "7c25e790cfbdf9ae52f4978a9512e14526549d7175a5ce630f3f390b63257378"
+  },
+  "trainz-inzer-game": {
+    "source": null,
+    "full": "a4906c3e0fadce7cb95e2b7e9628042f1ce8ffd07bb854f06c049ca89d229c0f",
+    "thumb": "a0816d2d8f06c057232a5de6d90d595b5b2d4604170200f6dbe2973ce8f15394"
+  },
+  "trainz-inzer-real": {
+    "source": null,
+    "full": "cb53c532380111d9b5d7c6f54f003b095c99b482bbbbab6b8eb7b3037fd461fe",
+    "thumb": "7c6c5680dc669dbf70a8611d9e89d3fb694874411dc18caa4608e91153180aa5"
+  },
+  "trainz-msk-koms-game": {
+    "source": null,
+    "full": "b0c271f4e6543932b54eb56a5e1ac951b35ed9c5a21808e418613d45b2862b32",
+    "thumb": "b56a4378039e04adf63304b42fae87dba1bc203f90926f10865f6a8675121128"
+  },
+  "trainz-msk-koms-real": {
+    "source": null,
+    "full": "8aaa635e6437ef97fa0b7a4c21bc752e859c43a6e4aa9953eac4045c73296fea",
+    "thumb": "88d5cc09709060f5c77503228d77acb80bfc93c26927f3efa45637281f5a18f7"
+  },
+  "trainz-msk-maya-game": {
+    "source": null,
+    "full": "d6f767efa49d19d9fd7f458d2490ae03188aa3f66842a0aac0213f6b9413cc14",
+    "thumb": "9298ed3b936477af12d460e5f95813ad6e9e75dd1b5ae5b0e44298c36634e888"
+  },
+  "trainz-msk-maya-real": {
+    "source": null,
+    "full": "a1ba3dedbc69cab961d04df0bc7584d764f09a735c9da1283085c3cb7fc1aede",
+    "thumb": "91d0d43dcd03fb9eac648cc179732a689e3ab9fae9c5d8c1c8fd288dc3e66c87"
+  },
+  "trainz-priokskaya-game": {
+    "source": null,
+    "full": "3b02a53b6ef659087b3ec6aa16bcfc10635088d7a40418ff20e6bb709e7b74ca",
+    "thumb": "29a373edbf1c5a5f5bc547fc95b670bbe0b648d973f7166d93dbca79f1ebe332"
+  },
+  "trainz-priokskaya-real": {
+    "source": null,
+    "full": "63998e4b669181b804ac48150a8a56b58eb89b5339648f770609a59d59cb4f80",
+    "thumb": "67c3961e238deb05cb6819937647f89a2ae3d85657109c858cec3a55fa10f783"
   },
   "vice-city": {
     "full": "0b99d352ead9971c1f85caefeb61a338bd5a4894d05ff3f43084a1eeb911ff49",
@@ -13054,415 +13629,15 @@
     "source": null,
     "thumb": "0d830e1922a90cce3445483674632f7e1e65cbb1556254aeb3c84031934c7610"
   },
-  "trainz-ekb-kosm-game": {
+  "wows-spb-palacebridge-game": {
     "source": null,
-    "full": "bdf32d97e6b290dd27594571329ac48cd2fe661a3af6f74fabf36339e535f4d3",
-    "thumb": "7643f0af768a03a8f9a11bef9797cea272a53bbe78c0ff77abb2611af021f934"
+    "full": "72ab8be0635aa7047f3959384c3b8985609b94dc4bf209834313a308ceceb62d",
+    "thumb": "17eae314b68da9f8616785e85e6b33578eb88ecc037b1f6fae4989428aacf362"
   },
-  "trainz-ekb-kosm-real": {
+  "wows-spb-palacebridge-real": {
     "source": null,
-    "full": "915281f42ac33c4ffa1ba2ec8d9459056e35e463be0a0df401f2b7c53d3c853c",
-    "thumb": "85fd45db64b5949eb852c3ca6c9929d41864fbe8f1955aba95f25210087b3a4c"
-  },
-  "trainz-ekb-bot-game": {
-    "source": null,
-    "full": "16168493cb66794d62a0d6010c07a06b85f890f5f70a7bd8d3ce379fc467570d",
-    "thumb": "e088aa40e1d283d4429d3cf00780af5a603c07afc62d7a23a7949ba18eb9dd4e"
-  },
-  "trainz-ekb-bot-real": {
-    "source": null,
-    "full": "7a5233d3f7e2c8c48c906a518bf8f279850fff589e578e0063f84d227d4fb878",
-    "thumb": "bc383a52013feb82ab33414cef569517ff9d42f020d83a78b972c0745b12e3e5"
-  },
-  "trainz-ekb-mashin-game": {
-    "source": null,
-    "full": "947b9f5f840df76c3b4a5e065e3b5f9bc80b89df315fb0ae87b455b09490ac12",
-    "thumb": "6739ffbe2ca15f4fcaad1d3cd0a14cd4d0366ac2cee0e15d7cf089571effdf02"
-  },
-  "trainz-ekb-mashin-real": {
-    "source": null,
-    "full": "2c1b8178af71c729fb11e89a4744aef0652b8261533d9a08660d5652d0f38d6c",
-    "thumb": "68a4b9e66f986c6fd68fd7dfe6627111bda9afa48ee5dabe88fc960ec9df5ee0"
-  },
-  "trainz-ekb-uralsk-game": {
-    "source": null,
-    "full": "3834e3f9d7728084be33d71da0dcf52771bd63658233dd4c2f638d2dae7fd0bf",
-    "thumb": "8d2cee9a8b4c0492256e8a86cfc2a89575dc4ddd6063bcde724c97de1eea9e02"
-  },
-  "trainz-ekb-uralsk-real": {
-    "source": null,
-    "full": "b29d0a2cc435a05e291ad6829c0f41046a62d2b84d0a817c82bc7cd86ac7b2ea",
-    "thumb": "7c25e790cfbdf9ae52f4978a9512e14526549d7175a5ce630f3f390b63257378"
-  },
-  "trainz-msk-koms-game": {
-    "source": null,
-    "full": "b0c271f4e6543932b54eb56a5e1ac951b35ed9c5a21808e418613d45b2862b32",
-    "thumb": "b56a4378039e04adf63304b42fae87dba1bc203f90926f10865f6a8675121128"
-  },
-  "trainz-msk-koms-real": {
-    "source": null,
-    "full": "8aaa635e6437ef97fa0b7a4c21bc752e859c43a6e4aa9953eac4045c73296fea",
-    "thumb": "88d5cc09709060f5c77503228d77acb80bfc93c26927f3efa45637281f5a18f7"
-  },
-  "trainz-msk-maya-game": {
-    "source": null,
-    "full": "d6f767efa49d19d9fd7f458d2490ae03188aa3f66842a0aac0213f6b9413cc14",
-    "thumb": "9298ed3b936477af12d460e5f95813ad6e9e75dd1b5ae5b0e44298c36634e888"
-  },
-  "trainz-msk-maya-real": {
-    "source": null,
-    "full": "a1ba3dedbc69cab961d04df0bc7584d764f09a735c9da1283085c3cb7fc1aede",
-    "thumb": "91d0d43dcd03fb9eac648cc179732a689e3ab9fae9c5d8c1c8fd288dc3e66c87"
-  },
-  "trainz-priokskaya-game": {
-    "source": null,
-    "full": "3b02a53b6ef659087b3ec6aa16bcfc10635088d7a40418ff20e6bb709e7b74ca",
-    "thumb": "29a373edbf1c5a5f5bc547fc95b670bbe0b648d973f7166d93dbca79f1ebe332"
-  },
-  "trainz-priokskaya-real": {
-    "source": null,
-    "full": "63998e4b669181b804ac48150a8a56b58eb89b5339648f770609a59d59cb4f80",
-    "thumb": "67c3961e238deb05cb6819937647f89a2ae3d85657109c858cec3a55fa10f783"
-  },
-  "ig-c1161-game": {
-    "source": null,
-    "full": "051768ae93ed810e2557c0e20e2cec73aba565152368ad77f2140235c7c782e8",
-    "thumb": "d79c758af341a9c67de2c6648bad5208f46c089a4ff0d99a8f71e2ab7b733690"
-  },
-  "ig-c1161-real": {
-    "source": null,
-    "full": "cb8cafa76d4a1f55d00c6716a1127965a580c42f4b86214ffea5434c076bc969",
-    "thumb": "5f100b81d03c15d92d84623bf8e76c129e7327dda80f6d16ff7e20cd6c14a677"
-  },
-  "trainz-inzer-game": {
-    "source": null,
-    "full": "a4906c3e0fadce7cb95e2b7e9628042f1ce8ffd07bb854f06c049ca89d229c0f",
-    "thumb": "a0816d2d8f06c057232a5de6d90d595b5b2d4604170200f6dbe2973ce8f15394"
-  },
-  "trainz-inzer-real": {
-    "source": null,
-    "full": "cb53c532380111d9b5d7c6f54f003b095c99b482bbbbab6b8eb7b3037fd461fe",
-    "thumb": "7c6c5680dc669dbf70a8611d9e89d3fb694874411dc18caa4608e91153180aa5"
-  },
-  "omsi-tver-starovolzhsky-game": {
-    "source": null,
-    "full": "4fe17325c35c73d0f54e6b70ef136e7b7e5b89f67c7381e3b895a229bcb8c87b",
-    "thumb": "fae702bf9405b293389ea96b610eacca2ba7cd4cff2a31db524f295f99537ac6"
-  },
-  "omsi-tver-starovolzhsky-real": {
-    "source": null,
-    "full": "67905420e6d654d71fc7f44ddae1c771fc9ad0139cdf7dab1bc06f5e4a24f23a",
-    "thumb": "0cfa725a39ca5168036c6a76874eb2ab890e1352ba69773df6dc1948f366e4e9"
-  },
-  "il2-volgograd-pavlov-game": {
-    "source": null,
-    "full": "ac803666febbe011011d55b087797693df31b04f5c5fb1f8c80053948f19bb93",
-    "thumb": "4b4b7dc99b23008034fd3bf31099e2c71e20ebf53199fd39d1a6bdc00b89a651"
-  },
-  "il2-volgograd-pavlov-real": {
-    "source": null,
-    "full": "2cb62f06aa1b7e57676e429e67706f5aa176e826258612d17e8c6b144d106243",
-    "thumb": "d6920c280e128a811366bd69c963217a85b874750416262bc0caa7ecd16e725f"
-  },
-  "wt-volgograd-tractor-game": {
-    "source": null,
-    "full": "f65f80ed0d24531bc73a6c85a8add00ef508d5b6eecfda49e4e00989687691f2",
-    "thumb": "add421ca23be0411f2e7236ba0dd18233e0b9bb7348d0d3833514a2fb73a2c87"
-  },
-  "wt-volgograd-tractor-real": {
-    "source": null,
-    "full": "07dfcd5a629e8b619ea2d6a3a7a46c167e452920fbba89008d75958bce0be2fe",
-    "thumb": "8f7d4689f784b1dc7b5fe2cdfed94cfe5347b032879c6f22a09c9abee1a8b01c"
-  },
-  "msfs-vlad-gold-game": {
-    "source": null,
-    "full": "91c654fb8af3782d9bfb0d8d63fdf5731e02fb5f3cb94b8911661cfc69954af8",
-    "thumb": "bb9423aa84c20b2868e0c13af9ac2ab7b5c441dc6f3d32461cb3a3e115017215"
-  },
-  "msfs-vlad-gold-real": {
-    "source": null,
-    "full": "d146576f93470c20884b4470eb8e9f69ee3a3d3f4c744b48a09450c344444757",
-    "thumb": "6efe0725df748ad13778afcf8bb0467506ba8c7b97086699835907306e2ca3c7"
-  },
-  "msfs-vlad-russky-game": {
-    "source": null,
-    "full": "577884831165ac0de2c43e686d101aed37d02678e1dee69168d4a7ad92449f10",
-    "thumb": "98d4f55149b71ad83b6f5e5c7d2e1c8d2bf028b00567848c1497740fb4360121"
-  },
-  "msfs-vlad-russky-real": {
-    "source": null,
-    "full": "f93485be511235b883d793659f1c9b114dee00fdedcb5a90b9738ea8b160740a",
-    "thumb": "a1765feff5cd32677dfcd88818afe06ffc67b291e9b6e2ffefefb80535e67e34"
-  },
-  "msfs-vlad-lighthouse-game": {
-    "source": null,
-    "full": "3fd3b106bbf3d58334f8ea54c38f0c6aa71aaedb1c481098b538cade0abb0eb0",
-    "thumb": "018162f3351b15339b61ededd2827e46a7d04b0f5bd771b3041c85f3559d6fbc"
-  },
-  "msfs-vlad-lighthouse-real": {
-    "source": null,
-    "full": "38f6077e0fccc362bf2b4b17a7c891dbc8c0b93f3a5010676c782738106b3130",
-    "thumb": "d8d36aa2cbfaec2d27a150ba2f04f73173e4d606710edfe8732d805bb983b4e6"
-  },
-  "msfs-vlad-monument-game": {
-    "source": null,
-    "full": "40fe2517652750c5affe799aad30d123d5ab54849b9623e918e3e20a800ed2f1",
-    "thumb": "149a0a34761015fe6cd47842f83de96978e63b1ff195fcd5b34e8edb5e1c88c7"
-  },
-  "msfs-vlad-monument-real": {
-    "source": null,
-    "full": "d5dbdf3dcfd8f4be30c9b091663c07df9c048521f8076e720c6bc01a3c562569",
-    "thumb": "0476ae18e648da13400f09ae7fc0b85c33662c82a95751ad538adca5a141d6db"
-  },
-  "msfs-vlad-cathedral-game": {
-    "source": null,
-    "full": "8d0613a55d5ddee9d144eb7dba97d373a9630afa18656070fda10edce1f99898",
-    "thumb": "037c69872dc15f52b60e1fbab1b4ff2beece49113c92f2d630065388783022ce"
-  },
-  "msfs-vlad-cathedral-real": {
-    "source": null,
-    "full": "998dc44a7fb04087dc36a6472faaded18d1245fadac655269d41c97d6572eba5",
-    "thumb": "fff5b13e89f7f58e5a603f9de9233da28868376bde2d022b4578c0db435d3585"
-  },
-  "msfs-vlad-ocean-game": {
-    "source": null,
-    "full": "7b3db80cc28bc55794cb878c17041158abf9695d0ec48308e19aa36510786eb4",
-    "thumb": "a78a2a5c51be96b7e13d19a2347bd7420282f063129eeac197341af26d101e69"
-  },
-  "msfs-vlad-ocean-real": {
-    "source": null,
-    "full": "6cf198c42280b3f55d7703d4ba9a4b3637bd43829e1c9a78456c9bee60be5031",
-    "thumb": "f7f2ad93f280bfe91b03a9ef8d10696a9e67fedb1087cea56091d88fe500a63c"
-  },
-  "msfs-vlad-sea-game": {
-    "source": null,
-    "full": "187cb90b8f6e0172fe4b59f15d23eea89ccf1345b656b089b8fdb9d8abde9779",
-    "thumb": "d45c65a6e4c0fd11ed0e21bbcaf4e53d8b8b4822f60da54c02c3572975ba81bc"
-  },
-  "msfs-vlad-sea-real": {
-    "source": null,
-    "full": "e1f50e5dfe1fe66d12445a40dfc98101fa4225c45ac0c6849197c32d457f4911",
-    "thumb": "2d1b7982d5ea5671ef1e26aea370db250f77dd6964683422f89bfc156512d888"
-  },
-  "msfs-vlad-mariinsky-game": {
-    "source": null,
-    "full": "ef2249be244e6b9184747a46fe10f60725ef0f0c6d189484961a896e9374d14c",
-    "thumb": "595766abdc9f4686cfc515182dc12897862ab1e80d1c9bf09619ed165b9291c5"
-  },
-  "msfs-vlad-mariinsky-real": {
-    "source": null,
-    "full": "945475f26ea3120ba8b90b55e73896ed7270d607de2dabc96621e2f8e44eed77",
-    "thumb": "de2d129ebaa8210fc52800ec1058b4b45d672a7ca93028521c9cb452dc683ac4"
-  },
-  "msfs-kras-chapel-game": {
-    "source": null,
-    "full": "57556a66952ab59d6fa72b3922e3409cedaf682730017b157fcb4d4266cec12f",
-    "thumb": "b952f5d8c3e6601698e3afb1da2021c3af0f384ba4260face7d4e5cc2156d56d"
-  },
-  "msfs-kras-chapel-real": {
-    "source": null,
-    "full": "c208cf0b26acdbc3c0a176508db415970813188303a1a828de501b53a625ffdf",
-    "thumb": "20267ec2d0944023c045873ad690839341892ecc6f75ca7033655ec5a37712b2"
-  },
-  "msfs-kras-cathedral-game": {
-    "source": null,
-    "full": "72bca24e6c17c74874210c6bfd416eb2f37b4a12021e8ec2e7c9a6072881965f",
-    "thumb": "ada1074fcaa0305dc111bfff33ad6a32f4b240846f47e33e4ec2fcb7f4366684"
-  },
-  "msfs-kras-cathedral-real": {
-    "source": null,
-    "full": "5a6949bb095edbc8a2c6a5f70d0c9fcfbabd6f6fffc7c1a160caa1dae0870bb4",
-    "thumb": "c5c6f81ad3edba1a0debaec7fdb8f144d142c445f3b7cc6c3b757bdb78639bc3"
-  },
-  "msfs-kras-communal-game": {
-    "source": null,
-    "full": "953d3418f91b2f5f5c0e2b691d1caf25b70af72e44f8f11f0de6b8a14138d25d",
-    "thumb": "0ba5621ee9a0cc86d51dfe1cc625ca14018797747353522e63d00ff13023b59d"
-  },
-  "msfs-kras-communal-real": {
-    "source": null,
-    "full": "841d620167518867deab1654145238a7a8b28b3d4b9b1b321f6cfabff5666a95",
-    "thumb": "3e6129632e37a564ac1c645b85e3b615a4a03953ac72c4d2a86dcba2a3ab5482"
-  },
-  "msfs-kras-city-game": {
-    "source": null,
-    "full": "e2b5630e70364541c0390aee88885c9fe0a2391c5951a7072eb97f9fc849ca2a",
-    "thumb": "49c089cee1e176e3dbca55d60ee3339f66eea0189323536039af13543cb13610"
-  },
-  "msfs-kras-city-real": {
-    "source": null,
-    "full": "30693ce475c0883e8e452f8e803cda947a9448a060b8f29f092d7b90f28b86b2",
-    "thumb": "ac09685c6909582e5f7b721919576dfee24194bb9ee13e5a5a9b6955e672856a"
-  },
-  "msfs-kras-clock-game": {
-    "source": null,
-    "full": "59a347d22be954b1fb8ad8716192a30556faacaa810287bf893bcacf2fc00dff",
-    "thumb": "9751d7be63723d8cbae75c11e76ad7605f07836b78d314f27b8116207be4c3d4"
-  },
-  "msfs-kras-clock-real": {
-    "source": null,
-    "full": "a6f41fa7fe715cf2f39ce91348ff4f15143385ce08fdf14aa5ccb5f2febc4635",
-    "thumb": "4519ca2916b3224bd391756afe391c6165bc4f26c04320b5c1f9ce47fe4785a7"
-  },
-  "msfs-kras-river-game": {
-    "source": null,
-    "full": "0182b9c1ea3e965bd90be9a28b585ef05f5b67ccef3b0d52823e3cae46aadbbc",
-    "thumb": "00a7478ead4cfea3989f0f7d37c21c369086aa8f693fb71868ff98f7a7a7c384"
-  },
-  "msfs-kras-river-real": {
-    "source": null,
-    "full": "4026ee724b7e7905199235be7b6bbf1546aa196b3f6c0e5c48657eac04ea8ea5",
-    "thumb": "6cf4112277e5bbb7d6cba83b892633ee32cb5fce4d0e56b3dbe83fc147dc3099"
-  },
-  "msfs-novo-opera-game": {
-    "source": null,
-    "full": "d43dfd69e9591d369cc4458a34fc3a88d96fc26675aa3415999a9d0668737979",
-    "thumb": "7889d64e8980f6a9181cf755cb4c1175f86c6507b7c1ba640c7846410f1aeae1"
-  },
-  "msfs-novo-opera-real": {
-    "source": null,
-    "full": "1869381d9eff1c9209f6bd4b5296a294fdc20c63fe73b56188a01b843a5dfe1a",
-    "thumb": "882ac40335b6b863f54a594ad6780916d461753fa126562cea8a0fe1c2107418"
-  },
-  "msfs-novo-rail-game": {
-    "source": null,
-    "full": "6aec1107667311fa9a803166bfd4bb093e3f4d96b2061d702967bff60c6aeca7",
-    "thumb": "cd21b3ab1db3b8be4936d6fc9adb0ea36e539d2ab88bb29006069098d368726d"
-  },
-  "msfs-novo-rail-real": {
-    "source": null,
-    "full": "3c9652eb0319124162fdf2729755a4d86081204df85754f789bf7f96132193e7",
-    "thumb": "985190f848e8398ab9366bfd9145de2f290f7d9718b99ec4b8c1f13e2f0f3b58"
-  },
-  "msfs-novo-circus-game": {
-    "source": null,
-    "full": "a17ccfb6b1b608cf0e641b5d02af0ce9fd39878b24c220f51da7cf3f66d43d5b",
-    "thumb": "61046cf7c34e258610fa13da713c0f3ed05fa5ffde0753e7fba1fb5f3ac44a7b"
-  },
-  "msfs-novo-circus-real": {
-    "source": null,
-    "full": "c6009907d58df0d165129e9ededb6f276be933720963c32179f8b729a8983914",
-    "thumb": "21361b47a62c43ba27bedd9914977ed2cea2bcc606f1553a1c5df5a14134b9ff"
-  },
-  "msfs-novo-arc-game": {
-    "source": null,
-    "full": "b187d019c4c60dc9b636971c5584a1ad1d644b9d5b84dd2499ea6806def1f93a",
-    "thumb": "75e3a496293106b17df21924b746a2a987a4ef7a3f4dde0d3cfcc55bdbc3952c"
-  },
-  "msfs-novo-arc-real": {
-    "source": null,
-    "full": "e3d8448c4e1659fa862ec284f87eaa9818e0a1d47960af581ea2b00b584e9fd3",
-    "thumb": "9b45eac4b54c77f2a0d74869dc20535a518e3bddffe04cf189ecf35aa086e5c5"
-  },
-  "msfs-novo-arena-game": {
-    "source": null,
-    "full": "fb2dd7304a4404bd753e8a4cb2f5659c7539a46f1829ca4c7e1963f047a7ad04",
-    "thumb": "a2fc6a37b807257ba91fd2419039b117972960fef69ea9a8bcaee7db493ac737"
-  },
-  "msfs-novo-arena-real": {
-    "source": null,
-    "full": "ad66a81a1b83fd6736b8b7b4eeae895d4a94dc41b4055eb83c0991dcef16ddb4",
-    "thumb": "5d783adc981861cfeea9afa4af2a26c6ca13909411d8bd0977d1166b5fab28a0"
-  },
-  "msfs-novo-bridge-game": {
-    "source": null,
-    "full": "24c179c2b34dc48b88308cfb8938eebdfc996e61322dd21f63de0373fbc84f36",
-    "thumb": "016399ba1dd1e44dd986041dd58dcb97aebddf9a298e9bd5d21e13e2b74a04e4"
-  },
-  "msfs-novo-bridge-real": {
-    "source": null,
-    "full": "7425e58547820fa290a37ed33514d171bf5507d68232e6060fdff12ba9d2c07b",
-    "thumb": "532231b49b7fe23ba65f128ebe11f70711b5dd4f2f52960e2bd76c25b4ad4f78"
-  },
-  "ig-c1943-game": {
-    "source": null,
-    "full": "67e36a192960ac52d8275fc3dbe74e38624c629fa8a77986d99a4e34080f5d80",
-    "thumb": "664fd42692e992cf1b70446cffcacf19aca877d55690e9008edc76adb605d84c"
-  },
-  "ig-c1943-real": {
-    "source": null,
-    "full": "333b8a7198e98721512344dd8ded2ef24b7629fe960b41e98dbbc912906d1924",
-    "thumb": "1639d2e09367df5bb0f681febf665217a9b5e882ae3dd939717b53fb5254d97d"
-  },
-  "ig-c1945-game": {
-    "source": null,
-    "full": "c284c8968531ab002fd0c4cb0eac4dff14f3d341287a1fb3bc25a32b755ddc03",
-    "thumb": "b7b53e3196b22e14b7e34e0c09b77a00a4912bfba61c1ff3a1a38fe3a5576eca"
-  },
-  "ig-c1945-real": {
-    "source": null,
-    "full": "4b8ad1ef7d2a92927838b9fc9ffae70a49ba73031c4639cd91359f7a5287c9fc",
-    "thumb": "d4e8f70fa6e75f5b188b2823c4faa8d938df3740f3125bf13374f35ab9d75947"
-  },
-  "ig-c1944-game": {
-    "source": null,
-    "full": "f57f3c28a975524d57303de61ca58e854e0a47fc3e7c00f3c068663e8f1e7273",
-    "thumb": "bad72599a0185c23a447488308f88236ccf252168cb8bff1676e018143b6ae28"
-  },
-  "ig-c1944-real": {
-    "source": null,
-    "full": "fbc74229e83ac32ce917e8bdfe5ed70047c51c51403742f1193a758a9fc7d64b",
-    "thumb": "3fdfaf43410ec250984c98194b88f95efbe2f4b464238f5f26d700899c480945"
-  },
-  "ig-c1775-game": {
-    "source": null,
-    "full": "e4139d74436f8013db44454aa87fcf7f4ef1b07340b94e915f6d1652f47cc086",
-    "thumb": "ac5deb2c2c6f40a75922ef15c6bfbf6f8b7724e9025a7138ec4072e66e730c7d"
-  },
-  "ig-c1775-real": {
-    "source": null,
-    "full": "304f07ed83b0b7d229ae323e13988a9eb29ab37f4cdba7dc55dde12583e02516",
-    "thumb": "f3d15d6935f8cf92c619bd919b3e02c6b6807c7b6e046987e724067889ec89c5"
-  },
-  "snowrunner-imandra-game": {
-    "source": null,
-    "full": "7f07073687c00cee9fa47c4f49cb1254e7a53a34453d135fdb99b6be139348d7",
-    "thumb": "e9d52f0a751bd5ea96c26d98f481ab9335ae894b0cbbe6b96f68b1d3bfe55581"
-  },
-  "snowrunner-imandra-real": {
-    "source": null,
-    "full": "c61620e1b464f9d998570935dffd2064673672c62d5487841e6f71ef0a0c34e8",
-    "thumb": "93f5a95f1a5c6f90cb774bffb555f6b39f2c7a99e0d72c6711077366a23180e9"
-  },
-  "ig-c1894-game": {
-    "source": null,
-    "full": "7825e2813b8d72f42137c8dfd37e31ba1788f0b9153b1be18a83d3017d0bd90e",
-    "thumb": "e50fa0bbdb94d7a096f9c977c5a6a10a00f89eef6ffc59755f028d7a7771f0de"
-  },
-  "ig-c1894-real": {
-    "source": null,
-    "full": "7e6bf10398c52557e5baa526ca5f298fbe89ca54feac15fccae2746f11a75e3f",
-    "thumb": "3117c3923a078ddd6290812315755a584708b3489c395f9aefe9f64e6a121e48"
-  },
-  "cod-mw-bank-game": {
-    "source": null,
-    "full": "c71a09bdfbe4ef8e2e805dc6ee13468984b07399b3c0ef98027063aa8bbeefd2",
-    "thumb": "bc9f05645895b4e56b5d462e62ab6134d53f742d23016e502577263dfb058c84"
-  },
-  "cod-mw-bank-real": {
-    "source": null,
-    "full": "5a49885403046c9704a45372cb83624d3e8dbc317093d3b32e3083c331f885c8",
-    "thumb": "444cd7637e2886354c6e4dc85e8fe9a73cfe731d78ef1ce0797e8149b032cb95"
-  },
-  "ig-c2078-game": {
-    "source": null,
-    "full": "df354b481faf9fa92dcd27a1daf1ed1d79cf5151a1b78921eb53c6b2cd060ace",
-    "thumb": "ab3b703c250053e35c958e4518db80c62e5a490fab04ff38cc6b53e59a11911f"
-  },
-  "ig-c2078-real": {
-    "source": null,
-    "full": "82e72e0a018544ff228a4da0ea4c5e207d48db26bf1caad2fd9f32f7faba87ce",
-    "thumb": "bed5443a056c67522f0a6e5cecf050a341f47988d6ff2f8b40da4db8bc943cd6"
-  },
-  "ig-c1568-game": {
-    "source": null,
-    "full": "fccf3a43ccc72a8b05396893e916ad9c88da53a5ef98c28ff5f4dc16963f4b28",
-    "thumb": "734b9fb8c4710519e81e729d8812e3b0bd5610a7aae3541f66e3bc20898ba5a8"
-  },
-  "ig-c1568-real": {
-    "source": null,
-    "full": "e2b7a8e0c23d4edc81fb24f3524f9bfd223063404f161fe91c1922afe9c81f70",
-    "thumb": "3440d485ba3573e9ccf354cc4ddfb928194e6143a598f121103986e7bd10b3df"
+    "full": "19d098125d56ea410dcb892d7d31eef1e53ac68dea3a1b3936b25e647ac75707",
+    "thumb": "d50dcc0b77fddbabaeebfb4652618d2f5fd7ac2a4db2c3cda96a96000b435e00"
   },
   "wows-spb-stock-game": {
     "source": null,
@@ -13479,119 +13654,14 @@
     "full": "a89816886b526055d83a4d3e9aba6292b35a1645bf9994963f654d75f33dd9fd",
     "thumb": "140dce21c69b57132f6412e0232c5642618a721855ae2b9243e5085b5ea3a53d"
   },
-  "wows-spb-palacebridge-game": {
+  "wt-volgograd-tractor-game": {
     "source": null,
-    "full": "72ab8be0635aa7047f3959384c3b8985609b94dc4bf209834313a308ceceb62d",
-    "thumb": "17eae314b68da9f8616785e85e6b33578eb88ecc037b1f6fae4989428aacf362"
+    "full": "f65f80ed0d24531bc73a6c85a8add00ef508d5b6eecfda49e4e00989687691f2",
+    "thumb": "add421ca23be0411f2e7236ba0dd18233e0b9bb7348d0d3833514a2fb73a2c87"
   },
-  "wows-spb-palacebridge-real": {
+  "wt-volgograd-tractor-real": {
     "source": null,
-    "full": "19d098125d56ea410dcb892d7d31eef1e53ac68dea3a1b3936b25e647ac75707",
-    "thumb": "d50dcc0b77fddbabaeebfb4652618d2f5fd7ac2a4db2c3cda96a96000b435e00"
-  },
-  "norgame-october-game": {
-    "source": null,
-    "full": "ae9f6fcddbedc64b93dab12434ab6431d6ef38f1243de2c9fcfb5fac669f91ec",
-    "thumb": "5cf029def53a39770c398d231ec04bb680f0abb360e8062d12bd36bc621a508b"
-  },
-  "norgame-october-real": {
-    "source": null,
-    "full": "52129c688eaf18cecf9a534cacf1eb7bdd8480697cd8e1c3cb48a69b94883777",
-    "thumb": "72bff0af0d38395855bb0b1cbcb433c9857a7ba54d97d86dab2bb35e631182ae"
-  },
-  "sosuli-rubinstein-game": {
-    "source": null,
-    "full": "3aacd16891d13e756e2b08e9ed907f27484165195e62aceb522579faf7d26e72",
-    "thumb": "e21b124a222aa6cfccb97872bc9be950d58dd50cc854112738ddf82139dd1845"
-  },
-  "sosuli-rubinstein-real": {
-    "source": null,
-    "full": "23751f59eae6dd59e38d3ce6f8f17bc942205d39062790525743f256a248f921",
-    "thumb": "0c326a1e30ac3ce0d96187c90240b9b42c64a4b88d646bdf43cd345c3f9da22f"
-  },
-  "sosuli-moika-game": {
-    "source": null,
-    "full": "452c4b0ff03148edfc3f8c1aff1bce8e63a313b1a15470d91b7dc940ee97354b",
-    "thumb": "2ffec107e38cb365757670de290415a3ec37e12c324f74250eb83aed73cac861"
-  },
-  "sosuli-moika-real": {
-    "source": null,
-    "full": "0de7b93c8e085d9220dc94507eb8075db7adc400b6215a3bce424d2c4fe26c9b",
-    "thumb": "b5681ac7cd4de8fdc3bc4a5188fa91b7bc368c60129bfb1ad769fe1dec9dd34d"
-  },
-  "f12020-sochi-game": {
-    "source": null,
-    "full": "24084c5c830c32bc56a6bc15ee558e5a189ff540810a4c5da72c93974229bdde",
-    "thumb": "c45c5f8a67eaeb3607708761c16c4f1751ca051757932c68b617833a8856508f"
-  },
-  "borodino-fleches-game": {
-    "source": null,
-    "full": "16a10eadffeadd45fc7628459eff2039a96e9788dca60495e8dddd43fef9cab9",
-    "thumb": "61b21b6f3a78f8fa5321fe133a3c816f377accb30f5183d42af8711bf88593ab"
-  },
-  "borodino-fleches-real": {
-    "source": null,
-    "full": "599ae025d8f0c89a5721c4dce7af2ee08430e31fa4aca07f196cbe3f8d76a20d",
-    "thumb": "697c08259467ee07ad21a5f68b2cf12f1aa78ce66b35bb8ad3625052b51b679a"
-  },
-  "blackbook-cherdyn-game": {
-    "source": null,
-    "full": "3662340909f594de0aad0fe9d427ee856e81e183165dfdbe9c2f62648b422a5a",
-    "thumb": "082c44294c742ec7a4d6be2ff3b59732c935acbda8e355876fc9c0296d1307c0"
-  },
-  "blackbook-cherdyn-real": {
-    "source": null,
-    "full": "d2932157fa86cfad46f299d96a8e7720f3e3a393a562312299566126fbcccfcb",
-    "thumb": "15230b51ddfe807282773112dd773c2b36c6f6b9fb7d6472c33176c701ee2065"
-  },
-  "ig-c1618-game": {
-    "source": null,
-    "full": "8746979efbff16f7014b8e8658cce3f1ec30ba49798def060caa017d86bd9485",
-    "thumb": "7debad24e3df5f024de46e12a4ca97d91e717df9e1d1d2e3b1db9cfa4f9461fd"
-  },
-  "ig-c1618-real": {
-    "source": null,
-    "full": "4aef319c3607ad914a799d00ebb89ce9b73af2e8d717c4b0d9a5b066ff6c5a8b",
-    "thumb": "0c5d21f41dc670afb7e78c2381b9372074b1eb0e77bf525d06d1b27d34a83ac9"
-  },
-  "ig-c1614-game": {
-    "source": null,
-    "full": "f71276607b57cc839483fd965e81e609bdc3497893e76c671754858c597d44dd",
-    "thumb": "e845bb330eabc10f6c138e9e8d090b10047957150ab0225f096d666912b7d50a"
-  },
-  "ig-c1614-real": {
-    "source": null,
-    "full": "c47396b50a9de958997c7b0c45b69588b3ff85aba9d436a74643bb1593513c6d",
-    "thumb": "36a5230e13dfc733c0cd08676e0dd73cf938ce6a3e1e4bfa23b4e29c4ddcf07e"
-  },
-  "ig-c1621-game": {
-    "source": null,
-    "full": "a124d1d093bbfc356163bb5f05b8f3daaed5cb6eb32df18a6d4a7a7e4854c56a",
-    "thumb": "86039c9ddff7dc0b89ed2e0ec40356781680c46783bd870d7f966eb111e05fcf"
-  },
-  "ig-c1621-real": {
-    "source": null,
-    "full": "15fe55004bc749c54b895ef0dcbfa5b626574e5dc6ad7931c73ce8d1a366608b",
-    "thumb": "c6cef4eb73c3d9b5a55f3000181a4004158f2f28b1e6497515248d31e7045f39"
-  },
-  "ig-c0035-game": {
-    "source": null,
-    "full": "3307b358b166bd90cb964fa74927e735d4eafd632354c1f0c8c5ef46a7f07bfb",
-    "thumb": "e043a82e1feecc3c8d3284f6e990833e59b17e277037e5d175422c8048888cd2"
-  },
-  "ig-c0035-real": {
-    "source": null,
-    "full": "33bd5c79e03e6f25952b876bcd90abf38db3f62424730fa89937610c9d6af345",
-    "thumb": "3e018b7a2cb5a20578061a008f77ea40f1849b07d9c871bb72ed123b88fabd96"
-  },
-  "ig-c1627-game": {
-    "source": null,
-    "full": "5cc963e2c9faeeaa45a17833a0a0c532a251bca7db0440ce1814f87c6dc37405",
-    "thumb": "2a849ca689e9bba0c4de423a395b7f8e487b9361d65a8c6948d4279706f2edb3"
-  },
-  "ig-c1627-real": {
-    "source": null,
-    "full": "bbe2f1bd02d10d52ad935b35cd5a59df94d6e69d9038831668f9ee0489f31743",
-    "thumb": "52fb7a572fac33835acb786546823c1056c44906abba4d0037b8bc1c8be78a96"
+    "full": "07dfcd5a629e8b619ea2d6a3a7a46c167e452920fbba89008d75958bce0be2fe",
+    "thumb": "8f7d4689f784b1dc7b5fe2cdfed94cfe5347b032879c6f22a09c9abee1a8b01c"
   }
 }
