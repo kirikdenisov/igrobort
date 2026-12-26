@@ -50,14 +50,16 @@ start()
 L.control.attribution({prefix:false}).addTo(map).addAttribution('Natural Earth · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap</a> · <a href="https://openfreemap.org/">OpenFreeMap</a> · Esri, HERE, OSM')
 for(let [geo,color,fill,w] of [[land,'#26334d','#151d2e',1],[rivers,'#0f192b',null,.65],[lakes,'#0c1424','#0c1424',.5]])L.geoJSON(geo,{interactive:false,style:{color,weight:w,fill:!!fill,fillColor:fill,fillOpacity:1}}).addTo(map)
 map.createPane('shade').style.cssText+=';z-index:403;mix-blend-mode:soft-light;pointer-events:none'
-L.tileLayer('https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png',{pane:'shade',opacity:.28,maxNativeZoom:6,maxZoom:8,noWrap:true}).addTo(map)
+const shade=L.tileLayer('https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png',{pane:'shade',opacity:.28,maxNativeZoom:6,maxZoom:8,noWrap:true,referrerPolicy:'no-referrer'})
 map.createPane('street').style.zIndex=410
-const street=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'street',minZoom:7,maxZoom:17,noWrap:true}).addTo(map)
+const street=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'street',minZoom:7,maxZoom:17,noWrap:true,referrerPolicy:'no-referrer'})
 const notice=document.createElement('span')
 notice.id='notice';notice.hidden=true;$('#map').append(notice)
 street.on('loading',()=>{notice.textContent='Загружаем улицы…';notice.hidden=map.getZoom()<6.5})
+street.on('remove',()=>{notice.textContent='Подробная карта выключена. Включить можно внизу страницы.';notice.hidden=map.getZoom()<6.5})
 street.on('load',()=>{notice.hidden=map.getZoom()<6.5||!!document.querySelector('.leaflet-street-pane img.leaflet-tile-loaded');notice.textContent='Улицы недоступны. Уменьшите масштаб.'})
-map.on('zoomend',()=>{if(map.getZoom()<6.5)notice.hidden=true})
+IgrobortPrivacy.bindLayers(map,shade,street)
+map.on('zoomend',()=>{if(map.getZoom()<6.5)notice.hidden=true;else if(!IgrobortPrivacy.mapsEnabled()){notice.textContent='Подробная карта выключена. Включить можно внизу страницы.';notice.hidden=false}})
 const trainLayers=L.layerGroup().addTo(map)
 let lineIndex=0,stopIndex=-1,stationMarks=[]
 function currentLine(){return routesOf(selected)[lineIndex]}
@@ -167,7 +169,7 @@ function kind(p){return '<span class="kind '+(p.type=='Мод'?'mod':'')+'">'+ge
 let scope=null
 function listPath(){return scope?scope.kind+'/'+scope.id:only?'favorites':''}
 const searchIndex=new Map(places.map(p=>[p.id,[p.title,p.city,p.country,p.game,p.genre,p.desc,p.aliases,p.realName,p.originalName,p.shortGame,routeText(p)].join(' ').toLowerCase()]))
-let listLimit=48,showDrafts=true
+let listLimit=48,showDrafts=CONFIG.legal.editorPublic
 function match(){
  const query=term.trim().toLowerCase(),scopeIds=scope?new Set(scope.rows.map(p=>p.id)):null,savedIds=new Set(saved)
  items=places.filter(p=>(showDrafts||only||!p.draft)&&(!scopeIds||scopeIds.has(p.id))&&(!only||savedIds.has(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&(gameFilter=='Все игры'||p.game==gameFilter)&&searchIndex.get(p.id).includes(query))
@@ -192,8 +194,8 @@ function list(move=false){
  listLimit=48
  selected=null;trainLayers.clearLayers();stationMarks=[];lineIndex=0;stopIndex=-1
  panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1><span class="explored-badge" id="explored"></span>'+(only?'<button id="reset">Все места</button>':'')+'</div><div class="quick-actions"><button class="qbtn" id="rnd">'+icon('dice',16)+'Случайное место</button><button class="qbtn '+(nearActive?'on':'')+'" id="near">'+icon('near',16)+(nearActive?'Рядом: вкл':'Рядом со мной')+'</button></div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра, жанр или мод"></label><div class="filter-row"><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div><select id="gameSel" class="game-select '+(gameFilter!='Все игры'?'on':'')+'" aria-label="Игра">'+gamesList.map(g=>'<option value="'+geoEscape(g)+'"'+(gameFilter==g?' selected':'')+'>'+geoEscape(g)+'</option>').join('')+'</select></div><div class="genres">'+genresList.map(g=>'<button data-genre="'+g+'" class="'+(genreFilter==g?'on':'')+'">'+g+'</button>').join('')+'</div></div><div class="scroll"></div>'
- $('.padded').insertAdjacentHTML('beforeend','<div class="reviewBar"><label><input id="showDrafts" type="checkbox" '+(showDrafts?'checked':'')+'> Показать черновики</label><a href="review.html">Каталог проверки →</a><a href="Editor.html">Редактор</a></div>')
- $('#showDrafts').onchange=e=>{showDrafts=e.target.checked;listLimit=48;results(false)}
+ if(CONFIG.legal.editorPublic) $('.padded').insertAdjacentHTML('beforeend','<div class="reviewBar"><label><input id="showDrafts" type="checkbox" '+(showDrafts?'checked':'')+'> Показать черновики</label><a href="review.html">Каталог проверки →</a><a href="Editor.html">Редактор</a></div>')
+ if($('#showDrafts')) $('#showDrafts').onchange=e=>{showDrafts=e.target.checked;listLimit=48;results(false)}
  if(scope){
   $('.padded').insertAdjacentHTML('afterbegin','<button id="unscope" class="scope">'+geoEscape(scope.name)+' ×</button>')
   $('#unscope').onclick=()=>atlasPage(false)
@@ -278,8 +280,9 @@ function show(p,restore=false,params=new URLSearchParams()){
  positionPin();openLines(p,params);paint()
 }
 function findNear(){
- if(nearActive){nearActive=false;list(true);return}
+ if(nearActive){nearActive=false;userLoc=null;list(true);return}
  if(!navigator.geolocation){alert('Геолокация не поддерживается вашим браузером.');return}
+ if(!confirm('Сайт запросит местоположение для сортировки ближайших локаций. Координаты используются в памяти страницы; если включена подробная карта, внешние сервисы могут получить область просмотра. Продолжить?'))return
  const btn=$('#near');btn.disabled=true;btn.textContent='Определяем…'
  navigator.geolocation.getCurrentPosition(pos=>{
   if(!btn.isConnected||!G.hidden)return

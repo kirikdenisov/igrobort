@@ -161,9 +161,12 @@ function photoPanel(p,pictures){
 }
 
 async function shareLink(path,text,challenge=false){
- const url=new URL(location.href)
+ const current=new URL(location.href)
+ const file=current.pathname.split('/').pop()||'index.html'
+ const url=new URL(path?'index.html':file,CONFIG.siteUrl)
+ if(!path)url.search=current.search
  url.hash=path
- const local=url.protocol==='file:'
+ const local=false
  const content=(challenge?text+'\n':'')+url.href
  if(!local&&navigator.share&&matchMedia('(pointer:coarse)').matches){
   try{await navigator.share({title:'Игроборт',text,url:url.href});return}

@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><meta charset=utf-8><title>Игроборт · Редактор</title>
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Игроборт · Редактор</title>
 <meta name=viewport content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><link rel="stylesheet" href="leaflet.css"><style>
 .draw41{padding:14px;background:#eef0fb;border-radius:14px;margin:12px 0}
@@ -59,6 +59,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
  <button type="button" id="githubDisconnect" class="editor-secondary" hidden>Отключить GitHub</button>
  <span id="githubStatus" role="status" aria-live="polite">Не подключён. Без токена изменить репозиторий нельзя.</span>
 </section>
+<section class="editor-summary"><h2>Настройки сайта и юридические сведения</h2><p>Имя владельца, email, адрес и настройки публичного запуска находятся в config.js. Меняются только через авторизованный аккаунт GitHub.</p><a href="https://github.com/kirikdenisov/igrobort/edit/main/config.js" target="_blank" rel="noopener noreferrer">Редактировать настройки на GitHub ↗</a></section>
 <section id="start">
 <h2>Выберите действие</h2>
 <div class="editor-menu">
@@ -82,7 +83,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 </section>
 <section id="undoBox" hidden aria-live="polite"></section>
 <footer><button type="button" id="publishData" disabled>Сохранить на GitHub</button> <button type="button" id="saveData" class="editor-secondary" disabled>Скачать data.js (резервная копия)</button><span id="note" role="status">Нет несохранённых изменений</span> <a id="latestCommit" hidden target="_blank" rel="noopener noreferrer">Коммит</a> <a id="actionsLink" href="https://github.com/kirikdenisov/igrobort/actions" hidden target="_blank" rel="noopener noreferrer">Статус сборки</a></footer>
-<script src="editor-state.js?v=0.4.2.3"></script><script src="media.js?v=0.4.2.3"></script><script src="editor-media.js?v=0.4.2.3-online-1"></script><script src="editor-github.js?v=0.4.2.3-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.2.3"></script><script src="draw.js?v=0.4.2.3"></script><script src="align.js"></script><script src="data.js?v=0.4.2.3"></script><script src="catalog-core.js?v=0.4.2.3"></script><script src="review-data.js?v=0.4.2.3"></script><script>
+<script src="editor-state.js?v=0.4.3"></script><script src="media.js?v=0.4.3"></script><script src="editor-media.js?v=0.4.3-online-1"></script><script src="editor-github.js?v=0.4.3-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.3"></script><script src="draw.js?v=0.4.3"></script><script src="align.js"></script><script src="data.js?v=0.4.3"></script><script src="catalog-core.js?v=0.4.3"></script><script src="review-data.js?v=0.4.3"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -312,6 +313,13 @@ function draw(){
   field('Название лицензии',a,'licenseName')
   field('Ссылка на лицензию',a,'licenseUrl',{link:true})
   field('Источник игрового кадра',a,'gameSource',{link:true})
+  const rights=document.createElement('p');rights.textContent='Проверка прав (не равна проверке локации): укажи действительное основание использования каждого изображения и подтверждение. Не отмечай права как проверенные только потому, что известен источник.';F.append(rights)
+  field('Основание использования игрового кадра',a,'gameRightsBasis',{tag:'textarea'})
+  field('Подтверждение прав на игровой кадр (ссылка или пояснение)',a,'gameRightsEvidence',{tag:'textarea'})
+  field('Основание использования реального фото',a,'realRightsBasis',{tag:'textarea'})
+  field('Права на дополнительные кадры галереи',a,'galleryRights',{tag:'textarea'})
+  const checked=field('Список проверенных файлов (через запятую)',a,'rightsMediaIds')
+  const confirmMedia=document.createElement('button');confirmMedia.type='button';confirmMedia.textContent='Зафиксировать текущие файлы после проверки прав';confirmMedia.onclick=()=>{if(!confirm('Подтверждаешь, что проверил основания использования всех указанных изображений?'))return;checked.value=[...new Set([a.pic,a.realPic,...(a.gallery||'').split(',')].map(x=>(x||'').trim()).filter(Boolean))].sort().join(', ');checked.dispatchEvent(new Event('input'))};F.append(confirmMedia)
   field('Панорама перекрёстка',a,'panorama',{link:true})
  }
  if(mode)a[3].forEach((q,i)=>{
@@ -410,6 +418,8 @@ el('saveData').onclick=save
 el('publishData').onclick=publishData
 F.onsubmit=e=>{e.preventDefault();if(editorGitHub.connected())publishData();else save()}
 githubUI()
+window.addEventListener("pagehide",()=>{editorGitHub.disconnect();el("githubToken").value=""})
+window.addEventListener("pageshow",()=>githubUI())
 window.onbeforeunload=e=>{if(dirty||githubBusy){e.preventDefault();e.returnValue=''}}
 const candidateId=new URLSearchParams(location.search).get('candidate')
 if(candidateId){

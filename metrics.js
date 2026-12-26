@@ -13,6 +13,7 @@ function missing(term,count){
  },750)
 }
 document.addEventListener('click',e=>{
+ if(typeof places==='undefined'||typeof collections==='undefined')return
  const a=e.target.closest('a[href]')
  if(!a)return
  const mod=places.find(t=>t.type==='Мод'&&t.url===a.href)
@@ -21,8 +22,8 @@ document.addEventListener('click',e=>{
 },true)
 ;(()=>{
  const {enabled,yandexMetrikaId:id}=analyticsConfig
- if(!enabled||!Number.isSafeInteger(id)||id<=0||!/^https?:$/.test(location.protocol))return
- const key='igrobort.metrics.v1.'+id
+ if(!enabled||!CONFIG.legal.analyticsReviewed||!CONFIG.legal.privacyReviewed||!Number.isSafeInteger(id)||id<=0||!/^https?:$/.test(location.protocol))return
+ const key=IgrobortPrivacy.metricKey
  let answer=null,loaded=false
  try{answer=localStorage.getItem(key)}catch{}
  function start(){
@@ -38,22 +39,28 @@ document.addEventListener('click',e=>{
  }
  const card=document.createElement('div')
  card.className='metricBox'
- card.innerHTML='<p>Разрешить Яндекс Метрике собирать статистику посещений и действий на сайте? Сервис может использовать файлы cookie. Выбор можно изменить кнопкой «Статистика».</p><button>Разрешить</button> <button>Отказаться</button>'
+ card.setAttribute('role','dialog')
+ card.setAttribute('aria-label','Разрешение на аналитику')
+ card.innerHTML='<p>Разрешить Яндекс Метрике собирать статистику посещений и действий на сайте? Сервис может использовать файлы cookie и технические данные устройства. <a href="privacy.html">Политика конфиденциальности</a>. Отказ не ограничивает работу сайта.</p><button type="button">Разрешить</button> <button type="button">Отказаться</button>'
  const settings=document.createElement('button')
- settings.className='metricToggle';settings.textContent='Статистика'
+ settings.type='button';settings.className='metricToggle';settings.textContent='Статистика'
  document.body.append(settings,card)
  function view(open){card.hidden=!open;settings.hidden=open}
+ function status(){
+  for(const el of document.querySelectorAll('[data-metrics-status]'))el.textContent=answer==='yes'?'Аналитика разрешена':answer==='no'?'Аналитика отключена по вашему выбору':'Выбор ещё не сделан'
+ }
  settings.onclick=()=>view(true)
+ document.querySelectorAll('[data-metrics-settings]').forEach(b=>b.onclick=()=>view(true))
  function choose(value){
   answer=value
   try{localStorage.setItem(key,value)}catch{}
-  view(false)
+  view(false);status()
   if(value==='yes')start()
-  else if(loaded){reportGoal=null;location.reload()}
+  else if(loaded){reportGoal=null;try{window.ym(id,'destruct')}catch{};location.reload()}
  }
  card.querySelector('button').onclick=()=>choose('yes')
  card.lastElementChild.onclick=()=>choose('no')
- window.addEventListener('storage',e=>{if(loaded&&(!e.key||e.key===key)&&e.newValue!=='yes')location.reload()})
- view(!answer)
+ window.addEventListener('storage',e=>{if(loaded&&(!e.key||e.key===key)&&e.newValue!=='yes'){reportGoal=null;try{window.ym(id,'destruct')}catch{};location.reload()}})
+ view(!answer);status()
  if(answer==='yes')start()
 })()

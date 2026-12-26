@@ -73,7 +73,7 @@
  L.control.attribution({prefix:false}).addTo(map).addAttribution('Natural Earth · Esri, HERE, OSM')
  L.geoJSON(land,{interactive:false,style:{color:'#496282',fillColor:'#243754',fillOpacity:1,weight:1}}).addTo(map)
  map.createPane('streets').style.zIndex=410
- L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'streets',noWrap:true}).addTo(map)
+ IgrobortPrivacy.bindLayers(map,L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{pane:'streets',noWrap:true,referrerPolicy:'no-referrer'}))
  const groupPins=rows.map(t=>L.marker(t,{title:t.game+' · '+t.title,alt:t.title,icon:geoIcon(t),riseOnHover:true}).addTo(map).bindTooltip(esc(t.game+' · '+t.title)).on('click',()=>location.href=pageLink(t.id)))
  function arrange(){
   const pts=rows.map(t=>map.latLngToContainerPoint(t)),occupied=pts.map(pt=>[pt.x-19,pt.y-40,pt.x+19,pt.y])

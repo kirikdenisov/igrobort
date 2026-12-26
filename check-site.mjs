@@ -3,6 +3,7 @@ import {readFileSync as read,existsSync as exists,readdirSync as ls} from 'node:
 import {spawnSync} from 'node:child_process'
 import {fileURLToPath} from 'node:url'
 import {resolve} from 'node:path'
+import {legalFiles} from './legal-build.mjs'
 const target=process.argv.indexOf('--root');process.chdir(target!==-1?resolve(process.argv[target+1]):fileURLToPath(new URL('./dist',import.meta.url)))
 const txt=f=>read(f,'utf8')
 const imageOk=id=>/^[a-zA-Z0-9_-]+$/.test(id)&&['full','thumb'].every(kind=>exists('assets/media/'+kind+'/'+id+'.webp'))
@@ -13,9 +14,9 @@ const ids=places.map(t=>t.id)
 const atlas=Function(txt('atlas-data.js')+';return places')();check(atlas.length===places.length&&atlas.every((p,i)=>p.id===places[i].id&&p.lat===places[i].lat&&p.lng===places[i].lng&&p.draft===places[i].draft),'Компактный атлас соответствует исходным точкам')
 const groups=Object.values(collections).flat()
 const keys=groups.map(g=>g.kind+'-'+g.id)
-const expected=['','cities.html','games.html',...ids.map(id=>'place-'+id+'.html'),...keys.map(k=>k+'.html')]
+const expected=['',...legalFiles,'cities.html','games.html',...ids.map(id=>'place-'+id+'.html'),...keys.map(k=>k+'.html')]
 const base=CONFIG.siteUrl
-const indexed=new Set(['','cities.html','games.html',...places.filter(p=>!p.draft).map(p=>'place-'+p.id+'.html'),...groups.filter(g=>g.rows.some(p=>!p.draft)).map(g=>g.kind+'-'+g.id+'.html')])
+const indexed=new Set(['',...legalFiles,'cities.html','games.html',...places.filter(p=>!p.draft).map(p=>'place-'+p.id+'.html'),...groups.filter(g=>g.rows.some(p=>!p.draft)).map(g=>g.kind+'-'+g.id+'.html')])
 for(const f of ls('.').filter(n=>n.endsWith('.js'))){const r=spawnSync(process.execPath,['--check',f],{encoding:'utf8'});check(r.status===0,f+' · '+(r.stderr||'синтаксис'))}
 const geo=Function(txt('world.js')+';return [land,lakes,rivers,labels]')();check(geo.every(g=>Array.isArray(g)&&g.length>0),'география мира')
 check(base.startsWith('https://')&&base.endsWith('/'),'siteUrl')
@@ -53,6 +54,7 @@ for(const f of expected){
  check(urls.includes(base+f)===indexed.has(f),'sitemap '+f)
  if(!exists(file)){check(false,file);continue}
  const s=txt(file)
+ check(s.includes('privacy.html')&&s.includes('rights.html')&&s.includes('data-settings.html'),file+' · правовые ссылки')
  const og=s.match(/property="og:image" content="([^"]+)"/);check(og&&og[1].startsWith(base)&&exists(og[1].slice(base.length)),file+' · og:image файл')
  check(s.includes('rel="canonical" href="'+base+f+'"')&&s.includes('noindex')!==indexed.has(f)&&s.includes('og:image')&&s.includes('og:title'),file+' · метатеги')
 }
@@ -64,7 +66,7 @@ if(process.argv.includes('--live')){
    check(res.ok,base+f+' HTTP '+res.status)
    if(res.ok&&(!f||f.endsWith('.html'))){
     const s=await res.text()
-    check(s.includes('geo.js?v='+CONFIG.version)&&s.includes('rel="canonical" href="'+base+f+'"'),base+f+' · версия или canonical')
+    check((legalFiles.includes(f)?s.includes('privacy-settings.js?v='+CONFIG.version):s.includes('geo.js?v='+CONFIG.version))&&s.includes('rel="canonical" href="'+base+f+'"'),base+f+' · версия или canonical')
    }else if(res.ok&&f.endsWith('.xml')){const readUrls=await res.text();check(urls.every(u=>readUrls.includes(u)),f)}
    else await res.body?.cancel()
   }catch(e){check(false,base+f+' · '+e.message)}

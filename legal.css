@@ -1,0 +1,30 @@
+/* Shared legal navigation, visually consistent with the atlas. */
+.site-legal{min-height:44px;padding:8px 14px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 16px;color:#aab8d5;background:#111726;border-top:1px solid #26324d;font-size:12px;line-height:1.35}
+.site-legal a,.site-legal button{color:#bdc9e5;text-decoration:none;font:inherit;white-space:nowrap}
+.site-legal a:hover,.site-legal button:hover{color:white;text-decoration:underline}
+.site-legal button{border:1px solid #40527c;border-radius:8px;padding:4px 8px;background:#1a243a}
+body.atlas-with-legal{height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+body.atlas-with-legal header{flex:0 0 auto}
+body.atlas-with-legal main,body.atlas-with-legal #games{flex:1 1 0;height:auto;min-height:0}
+body.atlas-with-legal .site-legal{flex:0 0 auto}
+.site-legal .age-label{border:1px solid #637497;border-radius:5px;padding:2px 6px}
+.legal-document{width:min(820px,92%);margin:0 auto;padding:32px 0 42px;line-height:1.65;color:#d4def2;overflow-wrap:anywhere}
+.legal-document h1{font-size:clamp(28px,5vw,44px);line-height:1.2;margin:0 0 14px}
+.legal-document h2{font-size:21px;margin:26px 0 8px;color:#fff}
+.legal-document p{margin:10px 0}
+.legal-document a{color:#bbaaff;text-decoration:underline}
+.legal-document ul{padding-left:22px}
+.legal-document .notice{border:1px solid #66522e;background:#262218;border-radius:12px;padding:12px 16px;color:#f5dc9e}
+.legal-doc-header{height:auto;min-height:62px;padding:16px 4%;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.legal-doc-header a{color:#ddd9fa;text-decoration:none}
+.legal-doc-header a:first-child{font-weight:bold;font-size:20px}
+.legal-setting{border:1px solid #334463;border-radius:12px;padding:14px 18px;margin:12px 0;background:#141e31}
+.legal-setting button{background:#6547d7;border-radius:8px;border:1px solid #8e77f1;padding:8px 12px;color:#fff}
+.metricBox a{color:inherit;text-decoration:underline}
+@media(max-width:700px){.site-legal{gap:4px 10px;padding:6px 8px;font-size:11px}.legal-document{padding-top:22px}}
+/* Also usable on standalone legal pages (without catalog.css). */
+.metricBox{position:fixed;bottom:60px;right:12px;z-index:1500;max-width:min(420px,calc(100vw - 24px));padding:16px;background:#1a243a;border:1px solid #57688d;border-radius:12px;color:#e5eafa;box-shadow:0 12px 30px #0008;font-size:14px;line-height:1.5}
+.metricBox button{padding:9px 13px;border:1px solid #7885a9;border-radius:8px;margin-top:8px;background:#252f4b;color:white}
+.metricBox button:first-of-type{background:#6547d7}
+.metricToggle{position:fixed;bottom:60px;left:8px;z-index:1450;border:1px solid #57688d;border-radius:8px;background:#1a243a;padding:6px;color:#e5eafa;font-size:12px}
+.metricBox[hidden],.metricToggle[hidden]{display:none}

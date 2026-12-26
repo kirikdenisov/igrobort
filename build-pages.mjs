@@ -2,14 +2,17 @@
 import {readFileSync as read, writeFileSync as write, existsSync as exists, unlinkSync as remove, readdirSync as ls} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 import {resolve} from 'node:path'
+import {legalFiles,legalFooter,generateLegal} from './legal-build.mjs'
 const target=process.argv.indexOf('--root');if(target===-1)throw Error('Use node tools/build.mjs');process.chdir(resolve(process.argv[target+1]))
-const base=Function(read('config.js','utf8')+';return CONFIG.siteUrl')()
+const CONFIG=Function(read('config.js','utf8')+';return CONFIG')()
+const {siteUrl:base,version}=CONFIG
+generateLegal(CONFIG)
 const collections=Function(read('data.js','utf8')+'\n'+read('catalog-core.js','utf8')+';return collections')()
 const keys=Object.values(collections).flat().map(x=>x.kind+'-'+x.id)
 if(keys.some(k=>!/^[-a-z0-9_]+$/.test(k))||new Set(keys).size!==keys.length)throw Error('Проверь ID подборок')
 const places=Function(read('data.js','utf8')+';return places')()
 const records=new Map(Function(read('review-data.js','utf8')+';return reviewRecords')().map(r=>[r.id,r]))
-const home=read('index.html','utf8').replace(/<!-- SEO-BEGIN -->[\s\S]*?<!-- SEO-END -->/,`<!-- SEO-BEGIN -->
+const home=read('index.html','utf8').replace(/<!-- LEGAL-FOOTER-BEGIN -->[\s\S]*?<!-- LEGAL-FOOTER-END -->/,'<!-- LEGAL-FOOTER-BEGIN -->'+legalFooter(CONFIG,true)+'<!-- LEGAL-FOOTER-END -->').replace(/<!-- SEO-BEGIN -->[\s\S]*?<!-- SEO-END -->/,`<!-- SEO-BEGIN -->
 <link rel="canonical" href="${base}">
 <meta name="description" content="Игроборт — интерактивная карта реальных мест из игр. Сравни игровые кадры с фотографиями, найди моды и пройди викторины.">
 <meta property="og:title" content="Игроборт — карта мест из видеоигр">
@@ -49,10 +52,11 @@ for(const p of [...places,null,'passport']){
 ${p.draft?'<meta name="robots" content="noindex">':''}<meta property="og:type" content="article"><meta property="og:title" content="${esc(title)} · Игроборт"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:url" content="${base+name}"><meta property="og:image" content="${base}assets/media/full/${esc(p.pic)}.webp">`:'<meta name="robots" content="noindex">'
  write(name,`<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)} · Игроборт</title>
 ${meta}
-<link rel="stylesheet" href="style.css?v=0.4.2.3"><link rel="stylesheet" href="catalog.css?v=0.4.2.3"><link rel="stylesheet" href="geo.css?v=0.4.2.3"></head><body class="reader" data-place="${fixed?p.id:''}" data-page="${pass?'passport':'place'}">
+<link rel="stylesheet" href="style.css?v=${version}"><link rel="stylesheet" href="catalog.css?v=${version}"><link rel="stylesheet" href="geo.css?v=${version}"><link rel="stylesheet" href="legal.css?v=${version}"><meta name="referrer" content="no-referrer"></head><body class="reader" data-place="${fixed?p.id:''}" data-page="${pass?'passport':'place'}">
 ${head}
 <div id="reader" role="main">${fixed?`<h1>${esc(title)}</h1><p>${esc(p.realName||p.title)} · ${esc(p.city)} · ${esc(p.country)}</p><p>${esc(p.desc)}</p><p>${esc(p.realStory||'')}</p><p>${esc(p.lookFor||'')}</p><a href="index.html#place/${p.id}">Показать на карте</a>`:'<p>Для просмотра включите JavaScript.</p>'}</div>
-${details?'<template id="importDetails">'+details+'</template>':''}<script src="media.js?v=0.4.2.3"></script><script src="data.js?v=0.4.2.3"></script><script src="config.js?v=0.4.2.3"></script><script src="catalog-core.js?v=0.4.2.3"></script><script src="geo.js?v=0.4.2.3"></script><script src="metrics.js?v=0.4.2.3"></script><script src="align.js?v=0.4.2.3"></script><script src="pages.js?v=0.4.2.3"></script><script src="shared.js?v=0.4.2.3"></script><script src="reader.js?v=0.4.2.3"></script></body></html>`)
+${legalFooter(CONFIG)}
+${details?'<template id="importDetails">'+details+'</template>':''}<script src="media.js?v=${version}"></script><script src="data.js?v=${version}"></script><script src="config.js?v=${version}"></script><script src="catalog-core.js?v=${version}"></script><script src="geo.js?v=${version}"></script><script src="privacy-settings.js?v=${version}"></script><script src="metrics.js?v=${version}"></script><script src="align.js?v=${version}"></script><script src="pages.js?v=${version}"></script><script src="shared.js?v=${version}"></script><script src="reader.js?v=${version}"></script></body></html>`)
 }
 const sections=[]
 for(const kind of ['city','game']){
@@ -65,9 +69,9 @@ for(const kind of ['city','game']){
   const body=list?groups.map(x=>'<p><a href="'+kind+'-'+x.id+'.html">'+esc(x.name)+'</a></p>').join(''):g?g.rows.map(t=>'<p><a href="place-'+t.id+'.html">'+esc(t.game+' • '+t.title)+'</a></p>').join(''):''
   if(list||g?.rows?.some(p=>!p.draft))sections.push(file)
   const meta=g||list?(g&&!g.rows.some(p=>!p.draft)?'<meta name="robots" content="noindex">':'')+'<link rel="canonical" href="'+base+file+'"><meta name="description" content="'+esc(desc)+'"><meta property="og:url" content="'+base+file+'"><meta property="og:title" content="'+esc(title)+' · Игроборт"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:image" content="'+base+'assets/media/full/'+esc((g||groups[0]).cover)+'.webp">':'<meta name="robots" content="noindex">'
-  write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+styles+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+home.slice(home.indexOf('<script src=leaflet')).replace('atlas-data.js','data.js').replace(list?'<script src=leaflet.js></script><script src=world.js></script>':'__never__','').replace('<script src="app.js','<script src="reader.js?v=0.4.2.3"></script><script src="catalog.js'))
+  write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+styles+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+legalFooter(CONFIG,true)+home.slice(home.indexOf('<script src=leaflet')).replace('atlas-data.js','data.js').replace(list?'<script src=leaflet.js></script><script src=world.js></script>':'__never__','').replace('<script src="app.js','<script src="reader.js?v='+version+'"></script><script src="catalog.js'))
  }
 }
 
-write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+['',...sections,...places.filter(p=>!p.draft).map(p=>'place-'+p.id+'.html')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'\n</urlset>')
+write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+['',...legalFiles,...sections,...places.filter(p=>!p.draft).map(p=>'place-'+p.id+'.html')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'\n</urlset>')
 

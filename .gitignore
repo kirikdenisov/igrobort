@@ -1,5 +1,6 @@
 /dist/
 /build-report.json
+/rights-report.json
 __pycache__/
 /place-*.html
 /game-*.html
