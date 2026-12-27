@@ -32,10 +32,18 @@ document.addEventListener('click',e=>{
   window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments)}
   window.ym.l=Date.now()
   const tag=document.createElement('script')
-  tag.async=true;tag.src='https://mc.yandex.ru/metrika/tag.js'
+  tag.async=true;tag.src='https://mc.yandex.ru/metrika/tag.js?id='+id
   document.head.append(tag)
-  window.ym(id,'init',{clickmap:false,trackLinks:false,webvisor:false,accurateTrackBounce:true,sendTitle:false})
-  reportGoal=(name,params)=>window.ym(id,'reachGoal',name,params)
+  window.ym(id,'init',{clickmap:false,trackLinks:false,webvisor:false,ecommerce:false,accurateTrackBounce:true,sendTitle:false})
+  reportGoal=(name,params)=>{
+   const safe={}
+   for(const [k,v] of Object.entries(params||{})){
+    if(['score','total','rating'].includes(k)&&Number.isSafeInteger(v)&&v>=0&&v<=10000)safe[k]=v
+    else if(['id','game','topic'].includes(k)&&typeof v==='string'&&/^[a-z0-9_-]{1,120}$/i.test(v))safe[k]=v
+    else if(k==='genre'&&typeof v==='string'&&(v==='all'||(typeof places!=='undefined'&&places.some(p=>p.genre===v))))safe[k]=v
+   }
+   window.ym(id,'reachGoal',name,safe)
+  }
  }
  const card=document.createElement('div')
  card.className='metricBox'

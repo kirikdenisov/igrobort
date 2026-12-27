@@ -65,12 +65,13 @@ export function launchErrors(config,report){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(l.policyRevision))errors.push('legal.policyRevision')
  if(l.ageRating&&!['0+','6+','12+','16+','18+'].includes(l.ageRating))errors.push('legal.ageRating')
  if(!https(l.hostingPrivacyUrl)||!nonempty(l.hosting))errors.push('legal.hosting')
- if(config.analytics.enabled&&(!l.analyticsReviewed||!l.privacyReviewed||!l.contactEmail||!Number.isSafeInteger(config.analytics.yandexMetrikaId)||config.analytics.yandexMetrikaId<=0))errors.push('До включения аналитики проверь обработку ПДн, уведомления, заполнение контакта и ID счётчика.')
+ if(config.analytics.enabled&&(!l.analyticsReviewed||!l.privacyReviewed||!l.contactEmail||!Number.isSafeInteger(config.analytics.yandexMetrikaId)||config.analytics.yandexMetrikaId<=0))errors.push('До включения аналитики проверь техническую реализацию согласия, политику ПДн, контакт и ID счётчика.')
  if(l.monetization&&(/github pages/i.test(l.hosting)||l.stage!=='public'))errors.push('Монетизация требует отдельной проверки и постоянного хостинга.')
  if(l.stage==='public'){
   // The static test bundle still contains draft records and assets. Do not treat it as a production distribution.
   errors.push('В этой версии публичный режим заблокирован: сначала отдели черновики и их медиа от публичной сборки и разверни защищённую админку.')
   if(!l.contactEmail||!nonempty(l.contactAddress)||!l.privacyReviewed)errors.push('До публичного запуска заполни контакты и проверь политику ПДн.')
+  if(!l.regulatoryReviewed)errors.push('До публичного запуска проверь требования к обработке ПДн, уведомлениям и передаче данных.')
   if(l.editorPublic)errors.push('До публичного запуска отключи временный редактор.')
   if(!l.rightsReviewed||report.unresolved>0||report.extraMediaToReview.length>0)errors.push('До публичного запуска проверь права на все изображения, включая обложки и викторины.')
  }

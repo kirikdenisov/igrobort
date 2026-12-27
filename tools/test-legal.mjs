@@ -28,6 +28,12 @@ try{
  assert(read('privacy.html','utf8').includes('Метрика сейчас отключена'))
  generateLegal({...test,legal:{...test.legal,contactEmail:'qa@example.com'}})
  assert(read('rights.html','utf8').includes('mailto:qa@example.com'))
+ const active={...test,legal:{...test.legal,contactEmail:'qa@example.com',analyticsReviewed:true,privacyReviewed:true},analytics:{...test.analytics,enabled:true,yandexMetrikaId:115953168}}
+ assert.deepEqual(launchErrors(active,missing),[])
+ generateLegal(active)
+ assert(read('privacy.html','utf8').includes('счётчик 115953168'))
+ assert(read('about.html','utf8').includes('mailto:qa@example.com'))
+ assert(read('rights.html','utf8').includes('mailto:qa@example.com'))
 }finally{process.chdir(cwd);rmSync(dir,{recursive:true,force:true})}
 console.log('Legal: metadata audit, launch guards, generated pages, escaped settings, missing contact, map controls — OK')
 const state=new Map(),eventHandlers={},windowHandlers={}
