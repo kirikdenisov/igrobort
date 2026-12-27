@@ -22,7 +22,7 @@ async function restore(file){
  }catch{warn('Не удалось прочитать файл прогресса Игроборта.')}
 }
 
-let filter='Все',genreFilter='Все жанры',gameFilter='Все игры',term='',only=false,selected=null,items=places,userLoc=null,nearActive=false
+let filter='Все',genreFilter='Все жанры',gameFilter='Все игры',term='',only=false,selected=null,items=places.filter(p=>!p.draft),userLoc=null,nearActive=false
 const genresList=['Все жанры','Симуляторы','Экшн','Шутеры','Гонки','RPG',...new Set(places.map(p=>p.genre).filter(g=>!['Симуляторы','Экшн','Шутеры','Гонки','RPG'].includes(g)))]
 const gamesList=['Все игры',...new Set(places.map(p=>p.game))].sort((a,b)=>a=='Все игры'?-1:b=='Все игры'?1:a.localeCompare(b))
 const map=L.map('map',{zoomAnimation:false,zoomControl:false,zoomSnap:0,minZoom:0,bounceAtZoomLimits:false,maxZoom:17,preferCanvas:true,maxBounds:[[-85.05112878,-180],[85.05112878,180]],maxBoundsViscosity:1,attributionControl:false})
@@ -156,7 +156,7 @@ $('#home').onclick=worldView
 $('#center').onclick=start
 $('#plus').onclick=()=>map.zoomIn()
 $('#minus').onclick=()=>map.zoomOut()
-function sheet(on){side.classList.toggle('up',on);$('#mobile').textContent=on?'Свернуть к карте':only?'Избранное ('+saved.length+')':'Поиск и локации ('+items.length+')'}
+function sheet(on){side.classList.toggle('up',on);$('#mobile').textContent=on?'Свернуть к карте':only?'Избранное ('+items.length+')':'Поиск и локации ('+items.length+')'}
 $('#mobile').onclick=()=>{
  sheet(!side.classList.contains('up'))
  if(selected){map.panTo(selected,{animate:false});positionPin()}
@@ -169,14 +169,15 @@ function kind(p){return '<span class="kind '+(p.type=='Мод'?'mod':'')+'">'+ge
 let scope=null
 function listPath(){return scope?scope.kind+'/'+scope.id:only?'favorites':''}
 const searchIndex=new Map(places.map(p=>[p.id,[p.title,p.city,p.country,p.game,p.genre,p.desc,p.aliases,p.realName,p.originalName,p.shortGame,routeText(p)].join(' ').toLowerCase()]))
-let listLimit=48,showDrafts=CONFIG.legal.editorPublic
+let listLimit=48,showDrafts=false
 function match(){
  const query=term.trim().toLowerCase(),scopeIds=scope?new Set(scope.rows.map(p=>p.id)):null,savedIds=new Set(saved)
- items=places.filter(p=>(showDrafts||only||!p.draft)&&(!scopeIds||scopeIds.has(p.id))&&(!only||savedIds.has(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&(gameFilter=='Все игры'||p.game==gameFilter)&&searchIndex.get(p.id).includes(query))
+ items=places.filter(p=>(showDrafts||!p.draft)&&(!scopeIds||scopeIds.has(p.id))&&(!only||savedIds.has(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&(gameFilter=='Все игры'||p.game==gameFilter)&&searchIndex.get(p.id).includes(query))
  if(nearActive&&userLoc)items.sort((a,b)=>map.distance(userLoc,[a.lat,a.lng])-map.distance(userLoc,[b.lat,b.lng]))
 }
 function results(move){
  match();$('#rnd').disabled=!items.length;$('#total').textContent=items.length;$('#count').textContent=saved.length
+ if(!side.classList.contains('up'))$('#mobile').textContent=(only?'Избранное':'Поиск и локации')+' ('+items.length+')'
  const eb=$('#explored');if(eb)eb.textContent='Изучено '+visited.length+'/'+places.length
  $('.scroll').innerHTML=items.slice(0,listLimit).map(p=>'<div class="row" id="r'+p.id+'"><button style="text-align:left;justify-content:flex-start;gap:14px;flex:1" data-place="'+p.id+'"><img loading="lazy" decoding="async" src="'+mediaSrc(p.pic==='pending-photo'&&p.realPic?p.realPic:p.pic,true)+'" alt=""><span class="txt">'+kind(p)+'<strong>'+geoEscape(p.game)+'</strong>'+loc(p)+'<small>'+geoEscape(p.title)+'</small></span></button>'+bookmark(p)+'</div>').join('')||'<div class="empty">'+(only&&!saved.length?'Здесь появятся локации, которые вы отметите закладкой.':'Ничего не найдено. Попробуйте другое название или снимите фильтр.')+'<p><button id="reset">Все локации</button></p></div>'
  if(items.length>listLimit){const b=document.createElement('button');b.id='morePlaces';b.textContent='Показать ещё ('+(items.length-listLimit)+')';$('.scroll').append(b)}
