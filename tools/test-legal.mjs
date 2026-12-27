@@ -29,7 +29,7 @@ try{
  generateLegal({...test,legal:{...test.legal,contactEmail:'qa@example.com'}})
  assert(read('rights.html','utf8').includes('mailto:qa@example.com'))
 }finally{process.chdir(cwd);rmSync(dir,{recursive:true,force:true})}
-console.log('Legal: metadata audit, launch guards, generated pages, escaped settings, missing contact, map opt-in — OK')
+console.log('Legal: metadata audit, launch guards, generated pages, escaped settings, missing contact, map controls — OK')
 const state=new Map(),eventHandlers={},windowHandlers={}
 const doc={readyState:'complete',querySelectorAll:()=>[],addEventListener:(event,handler)=>eventHandlers[event]=handler}
 const win={addEventListener:(event,handler)=>windowHandlers[event]=handler}
@@ -38,9 +38,13 @@ const privacy=Function('CONFIG','document','window','localStorage','confirm',rea
 const active=new Set(),map={hasLayer:layer=>active.has(layer),removeLayer:layer=>active.delete(layer),on:()=>{}}
 const layer={addTo:target=>{assert.equal(target,map);active.add(layer)}}
 privacy.bindLayers(map,layer)
-assert.equal(active.size,0,'No external maps until opt-in')
+assert.equal(active.size,1,'External map enabled by default')
 eventHandlers.click({target:{closest:s=>s==='[data-map-setting]'?{}:null}})
-assert.equal(active.size,1)
-eventHandlers.click({target:{closest:s=>s==='[data-map-setting]'?{}:null}})
+assert.equal(active.size,0,'Explicit opt-out removes layers')
+const reloaded=Function('CONFIG','document','window','localStorage','confirm',read('privacy-settings.js','utf8')+';return IgrobortPrivacy')(test,doc,win,storage,()=>true)
+assert.equal(reloaded.mapsEnabled(),false,'Explicit opt-out persists after reload')
+reloaded.bindLayers(map,layer)
 assert.equal(active.size,0)
-console.log('Map consent: defaults off, explicitly enables, removes layers on opt-out — OK')
+eventHandlers.click({target:{closest:s=>s==='[data-map-setting]'?{}:null}})
+assert.equal(active.size,1,'Manual re-enable restores layers')
+console.log('Map controls: defaults on, opt-out persists, re-enable restores layers — OK')

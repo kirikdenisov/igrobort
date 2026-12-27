@@ -3,6 +3,8 @@ import {chromium} from 'playwright'
 import {readFileSync as read} from 'node:fs'
 const p=Function(read('data.js','utf8')+';return places')().find(p=>!p.draft&&p.realPic&&p.photoMode==='Шторка')
 assert(p,'A ready comparison card is required')
+const moscow=Function(read('data.js','utf8')+';return places')().find(p=>!p.draft&&p.city==='Москва')
+assert(moscow,'A ready Moscow card is required')
 const base=process.env.SMOKE_URL||'http://127.0.0.1:8000/'
 const browser=await chromium.launch({headless:true})
 try{
@@ -11,7 +13,12 @@ try{
   const errors=[],requests=[]
   page.on('pageerror',e=>errors.push(e.message))
   page.on('request',r=>requests.push(r.url()))
-  await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.abort())
+  // Mock external tile delivery to test the layer without depending on provider uptime.
+  const tile=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+a0uUAAAAASUVORK5CYII=','base64')
+  await page.route('**/*',r=>r.request().url().startsWith(base)?r.continue():r.request().url().startsWith('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/')?r.fulfill({contentType:'image/png',body:tile}):r.abort())
+  await page.goto(base+'index.html#place/'+moscow.id)
+  await page.waitForFunction(()=>IgrobortPrivacy.mapsEnabled()&&document.querySelector('.leaflet-street-pane img'))
+  assert(requests.some(r=>r.startsWith('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/')),'Moscow street tiles are requested by default')
   await page.goto(base+'index.html#place/'+p.id)
   await page.locator('#photos #cmp').waitFor({state:'visible',timeout:30000})
   const details=await page.locator('#fullPage').getAttribute('href')

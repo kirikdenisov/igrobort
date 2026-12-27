@@ -5,7 +5,8 @@ const IgrobortPrivacy = (()=>{
  const metricKey='igrobort.metrics.v2.'+revision+'.'+CONFIG.analytics.yandexMetrikaId
  const get=k=>{try{return localStorage.getItem(k)}catch{return null}}
  const put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}}
- let maps=get(mapKey)==='yes'
+ const mapPreference=()=>get(mapKey)!=='no' // Detailed map is the standard; explicit opt-out is retained.
+ let maps=mapPreference()
  const listeners=new Set()
  function refresh(){
   for(const fn of listeners)fn(maps)
@@ -35,7 +36,7 @@ const IgrobortPrivacy = (()=>{
    }catch{document.querySelector('[data-reset-status]').textContent='Браузер заблокировал изменение хранилища.'}
   }
  })
- window.addEventListener('storage',e=>{if(e.key===mapKey||e.key===null){maps=get(mapKey)==='yes';refresh()}})
+ window.addEventListener('storage',e=>{if(e.key===mapKey||e.key===null){maps=mapPreference();refresh()}})
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refresh);else refresh()
  return {mapsEnabled:()=>maps,bindLayers,metricKey}
 })()
