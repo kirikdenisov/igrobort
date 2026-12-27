@@ -14,3 +14,7 @@ __pycache__/
 /pages.js
 /sitemap.xml
 /atlas-data.js
+/commons-verification.json
+/robots.txt
+/details/
+/node_modules/

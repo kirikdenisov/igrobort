@@ -250,19 +250,29 @@ function show(p,restore=false,params=new URLSearchParams()){
  if(!visited.includes(p.id)){visited.push(p.id);persist()}
  beforeCard={limit:listLimit,center:map.getCenter(),zoom:map.getZoom(),local:map.getBounds().pad(-.08).contains(p),outer:panel.scrollTop,scroll:$('.scroll')?.scrollTop||0}
  selected=p;sheet(true);panel.scrollTop=0
- const extraPics=p.gallery?p.gallery.split(',').map(s=>s.trim()).filter(Boolean):[]
- const allPics=[p.pic,...extraPics]
- const mediaHtml='<div id="photos"></div>'
+ const mediaHtml='<a id="fullPage" class="open41" href="'+pageLink(p.id)+'">Подробнее о локации <span>→</span></a><div id="photos" aria-live="polite">Загрузка фотографий…</div>'
  const e=geoEscape
  panel.innerHTML=`<div class="detail"><div class="line"><button class="back" id="back">К списку</button><button class="share" id="sharePlace">Поделиться</button>${bookmark(p)}</div>
  <h1 class="pinTitle"><a class="open41" href="${pageLink(p.id)}">${e(p.title)} →</a></h1>
  <div class="pinSub"><a href="${catalogHref(groupFor(p,'game'))}">${e(p.game)}</a> · <a href="${catalogHref(groupFor(p,'city'))}">${e(p.city)}</a><br>${p.type==='Прототип'?'Прототип':'В реальности'} · ${e(p.realName||p.title)}</div>
- ${p.draft?'<p class="draftNotice">Черновик · '+e(p.reviewHint||'Требуется проверка')+'. Координаты ориентировочные; форма: '+e(p.originalShape||'Точка')+'.</p>':''}${routePanel(p)}${mediaHtml}${areaInfo(p)}${kind(p)}<p>${e(p.desc)}</p>
+ ${p.draft?'<p class="draftNotice">Черновик · '+e(p.reviewHint||'Требуется проверка')+'. Координаты ориентировочные; форма: '+e(p.originalShape||'Точка')+'.</p>':''}${routePanel(p)}${mediaHtml}${areaInfo(p)}${kind(p)}<p id="placeDescription">${e(p.desc)}</p>
  <a class="outside" target="_blank" rel="noopener" href="${e(p.url)}">${p.type==='Мод'&&!p.draft?'Открыть страницу мода':p.draft?'Источник из каталога':externalTitle(p.url)} →</a>
  <p class="muted">Метка · ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</p>
  <a class="muted" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=14/${p.lat}/${p.lng}">Посмотреть в OpenStreetMap</a><button id="geo"></button></div>`
- photoPanel(p,allPics)
- $('.photoLabel').insertAdjacentHTML('beforebegin',`<a id="fullPage" class="open41" href="${pageLink(p.id)}">Подробнее о локации <span>→</span></a>`)
+ const photoBox=$('#photos')
+ function loadDetails(){
+  IgrobortDetails.load(p).then(()=>{
+   if(selected!==p||!photoBox.isConnected)return
+   photoBox.replaceChildren()
+   photoPanel(p,[p.pic,...(p.gallery||'').split(',').map(s=>s.trim()).filter(Boolean)])
+   $('#placeDescription').textContent=p.desc
+  }).catch(()=>{
+   if(selected!==p||!photoBox.isConnected)return
+   const retry=document.createElement('button');retry.type='button';retry.textContent='Повторить загрузку фотографий'
+   retry.onclick=loadDetails;photoBox.replaceChildren(retry)
+  })
+ }
+ loadDetails()
  for(const link of document.querySelectorAll('.open41'))link.addEventListener('click',()=>{
   try{
    const {lat,lng}=map.getCenter()

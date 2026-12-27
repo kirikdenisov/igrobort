@@ -12,6 +12,16 @@ let failed=0
 function check(ok,msg){if(!ok){failed++;console.error('Ошибка · '+msg)}}
 const ids=places.map(t=>t.id)
 const atlas=Function(txt('atlas-data.js')+';return places')();check(atlas.length===places.length&&atlas.every((p,i)=>p.id===places[i].id&&p.lat===places[i].lat&&p.lng===places[i].lng&&p.draft===places[i].draft),'Компактный атлас соответствует исходным точкам')
+const chunks=new Map()
+for(const [i,p] of places.entries()){
+ const bucket=atlas[i].detailBucket
+ check(Number.isInteger(bucket),p.id+' · detail bucket')
+ if(!chunks.has(bucket))chunks.set(bucket,JSON.parse(txt('details/'+bucket+'.json')))
+ check(JSON.stringify(chunks.get(bucket).find(q=>q.id===p.id))===JSON.stringify(p),p.id+' · полные данные')
+}
+check(chunks.size===ls('details').length,'Количество файлов деталей')
+check(!exists('robots.txt')||new URL(CONFIG.siteUrl).pathname==='/','robots.txt только в корне домена')
+check(exists('favicon.png'),'favicon.png')
 const groups=Object.values(collections).flat()
 const keys=groups.map(g=>g.kind+'-'+g.id)
 const expected=['',...legalFiles,'cities.html','games.html',...ids.map(id=>'place-'+id+'.html'),...keys.map(k=>k+'.html')]
@@ -55,6 +65,12 @@ for(const f of expected){
  if(!exists(file)){check(false,file);continue}
  const s=txt(file)
  check(s.includes('privacy.html')&&s.includes('rights.html')&&s.includes('data-settings.html'),file+' · правовые ссылки')
+ check(s.includes('favicon.png'),file+' · favicon')
+ check(!/<script[^>]+src="data\.js(?:[?"])/.test(s),file+' · не должен загружать полный каталог')
+ if(file.startsWith('place-')){
+  const raw=s.match(/<script type="application\/json" id="placeData">([\s\S]*?)<\/script>/)
+  check(raw&&JSON.stringify(JSON.parse(raw[1]))===JSON.stringify(places.find(p=>'place-'+p.id+'.html'===file)),file+' · встроенные данные')
+ }
  const og=s.match(/property="og:image" content="([^"]+)"/);check(og&&og[1].startsWith(base)&&exists(og[1].slice(base.length)),file+' · og:image файл')
  check(s.includes('rel="canonical" href="'+base+f+'"')&&s.includes('noindex')!==indexed.has(f)&&s.includes('og:image')&&s.includes('og:title'),file+' · метатеги')
 }

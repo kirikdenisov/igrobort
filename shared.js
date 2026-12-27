@@ -72,12 +72,15 @@ function initCompare(box,id){
   setPos(r.left+r.width*(Number(box.getAttribute('aria-valuenow'))+(e.key==='ArrowLeft'?-5:5))/100)
  }
 }
+function licenseHref(url){
+ return /^http:\/\/(creativecommons\.org|artlibre\.org)\//i.test(url||'')?'https://'+url.slice(7):url
+}
 function photoPanel(p,pictures){
  const box=$('#photos')
  if(p.pic==='pending-photo'){
   const img=new Image();img.className='main-pic';img.src=mediaSrc(p.realPic||p.pic);img.alt=p.realPic?'Реальная фотография':'Фото пока нет'
   const note=document.createElement('div');note.className='photoLabel';note.textContent=p.realPic?'Реальная фотография; игровой кадр пока отсутствует.':'Игровой кадр и фотография пока не добавлены.'
-  if(p.realPic){note.append(document.createElement('br'),p.realAuthor||'');for(const [title,url] of [['Оригинал',p.realSource],[p.licenseName||'Лицензия',p.licenseUrl]])if(/^https:\/\//.test(url||'')){const a=document.createElement('a');a.textContent=title;a.href=url;a.target='_blank';a.rel='noopener noreferrer';note.append(' · ',a)}}
+  if(p.realPic){note.append(document.createElement('br'),p.realAuthor||'');for(const [title,url] of [['Оригинал',p.realSource],[p.licenseName||'Лицензия',licenseHref(p.licenseUrl)]])if(/^https:\/\//.test(url||'')){const a=document.createElement('a');a.textContent=title;a.href=url;a.target='_blank';a.rel='noopener noreferrer';note.append(' · ',a)}}
   box.replaceChildren(img,note);return
  }
 
@@ -111,7 +114,7 @@ function photoPanel(p,pictures){
   if(game)game.id='mainPic'
   const real=mode!==0&&p.realPic?photo(p.realPic,p.realCaption||p.title):null
   if(mode===2){
-   stage.innerHTML='<div class="compare-head"><span>В игре</span><span>В реальности</span></div><div class="compare" id="cmp" role="slider" tabindex="0" aria-label="Сравнить игру и реальность" aria-valuenow="50"><div class="real-layer"></div><div class="divider"></div><div class="handle">↔</div></div>'
+   stage.innerHTML='<div class="compare-head"><span>В игре</span><span>В реальности</span></div><div class="compare" id="cmp" role="slider" tabindex="0" aria-label="Сравнить игру и реальность" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><div class="real-layer"></div><div class="divider"></div><div class="handle">↔</div></div>'
    const cmp=stage.querySelector('#cmp')
    cmp.prepend(game);cmp.querySelector('.real-layer').append(real)
    if(p.align){cmp.style.width='min(100%, calc(var(--compare-height, 64vh) * '+p.align.ratio+'))';fitPair(cmp,game,real,p.align)}
@@ -127,7 +130,7 @@ function photoPanel(p,pictures){
    stage.append(img)
   }
   if(mode!==1){
-   label.append(active?'Галерея • '+p.game:(p.credit||(p.pic==='moscow'?'Изображение со страницы мода на 4Mods':'Иллюстрация из Steam · '+p.game)))
+   label.append(active?'Галерея • '+p.game:(p.credit||(p.pic==='moscow'?'Изображение со страницы мода на 4Mods':'Игровой кадр · '+p.game)))
    if(!active)source(label,'Источник',p.gameSource)
   }
   if(mode===0&&!p.realPic&&p.draft){label.append(' · Реальная фотография пока не добавлена.')}
@@ -137,8 +140,8 @@ function photoPanel(p,pictures){
    label.append(desc)
    label.append(p.realAuthor||'Фото')
    source(label,'Оригинал',p.realSource)
-   source(label,p.licenseName||'Лицензия',p.licenseUrl)
-   if(p.realPic?.startsWith('ref-real-'))label.append(' · Уменьшено и преобразовано в WebP.')
+   source(label,p.licenseName||'Лицензия',licenseHref(p.licenseUrl))
+   if(p.realPic)label.append(' · Версия для сайта (WebP, возможное масштабирование).')
    if(p.licenseName==='Public domain')label.append(' · Public domain')
   }
  }

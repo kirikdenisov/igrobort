@@ -52,7 +52,7 @@
  <strong>${stats(g)}</strong>
  <div class="actionRow"><a class="primary" href="index.html#${kind}/${g.id}">${icon('atlas')} Открыть в атласе</a><button id="shareGroup">Поделиться</button>${external(info.url,externalTitle(info.url))}</div>
  </div></div>
- ${credit?`<small class="photoLabel">Фото · ${external(credit.realSource,credit.realAuthor||'Источник')} ${external(credit.licenseUrl,credit.licenseName||'Лицензия')}</small>`:''}
+ ${credit?`<small class="photoLabel">Фото · ${external(credit.realSource,credit.realAuthor||'Источник')} ${external(licenseHref(credit.licenseUrl),credit.licenseName||'Лицензия')}</small>`:''}
  <div class="catLinks">${city?'Игры':'Города и регионы'} ${cross.map(link).join(' ')} ${city?'':esc([...new Set(rows.map(t=>t.country))].join(' · '))}</div>
  <div class="progressGroup" id="myProgress"></div>
  <h2>Локации на карте</h2><div id="mini" aria-label="Карта локаций"></div>

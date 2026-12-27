@@ -83,7 +83,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 </section>
 <section id="undoBox" hidden aria-live="polite"></section>
 <footer><button type="button" id="publishData" disabled>Сохранить на GitHub</button> <button type="button" id="saveData" class="editor-secondary" disabled>Скачать data.js (резервная копия)</button><span id="note" role="status">Нет несохранённых изменений</span> <a id="latestCommit" hidden target="_blank" rel="noopener noreferrer">Коммит</a> <a id="actionsLink" href="https://github.com/kirikdenisov/igrobort/actions" hidden target="_blank" rel="noopener noreferrer">Статус сборки</a></footer>
-<script src="editor-state.js?v=0.4.3"></script><script src="media.js?v=0.4.3"></script><script src="editor-media.js?v=0.4.3-online-1"></script><script src="editor-github.js?v=0.4.3-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.3"></script><script src="draw.js?v=0.4.3"></script><script src="align.js"></script><script src="data.js?v=0.4.3"></script><script src="catalog-core.js?v=0.4.3"></script><script src="review-data.js?v=0.4.3"></script><script>
+<script src="editor-state.js?v=0.4.3.1"></script><script src="media.js?v=0.4.3.1"></script><script src="editor-media.js?v=0.4.3.1-online-1"></script><script src="editor-github.js?v=0.4.3.1-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.3.1"></script><script src="draw.js?v=0.4.3.1"></script><script src="align.js"></script><script src="data.js?v=0.4.3.1"></script><script src="catalog-core.js?v=0.4.3.1"></script><script src="review-data.js?v=0.4.3.1"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -313,7 +313,7 @@ function draw(){
   field('Название лицензии',a,'licenseName')
   field('Ссылка на лицензию',a,'licenseUrl',{link:true})
   field('Источник игрового кадра',a,'gameSource',{link:true})
-  const rights=document.createElement('p');rights.textContent='Проверка прав (не равна проверке локации): укажи действительное основание использования каждого изображения и подтверждение. Не отмечай права как проверенные только потому, что известен источник.';F.append(rights)
+  const rights=document.createElement('p');rights.textContent='Проверка прав не равна проверке локации. Лицензия реального фото распознаётся при сборке по автору, оригиналу и ссылке на лицензию; не нужно дублировать её вручную. Для игрового кадра проверь правила издателя и происхождение кадра. Только после проверки укажи основание и зафиксируй файлы. Отчёт rights-report.json доступен в GitHub Actions.';F.append(rights)
   field('Основание использования игрового кадра',a,'gameRightsBasis',{tag:'textarea'})
   field('Подтверждение прав на игровой кадр (ссылка или пояснение)',a,'gameRightsEvidence',{tag:'textarea'})
   field('Основание использования реального фото',a,'realRightsBasis',{tag:'textarea'})

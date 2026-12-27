@@ -1,5 +1,5 @@
 const CONFIG = {
- version: '0.4.3',
+ version: '0.4.3.1',
  // Canonical base URL, always HTTPS and ending in /. Change once on migration.
  siteUrl: 'https://kirikdenisov.github.io/igrobort/',
  legal: {

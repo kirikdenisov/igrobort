@@ -116,6 +116,7 @@ function updateReader(){
 $('#count').textContent=saved.length
 if(!document.body.dataset.kind){
 if(passport){track('passport_open');book()}
+else if(p&&!document.body.dataset.place&&pageIds.includes(p.id)){location.replace(pageLink(p.id))}
 else {if(p)track('location_details',{id:p.id});page()}
 window.addEventListener('pageshow',e=>{if(e.persisted)updateReader()})
 window.addEventListener('storage',e=>{if(e.key===storeKey)updateReader()})
