@@ -10773,7 +10773,7 @@ const places = [
   },
   {
     "id": "ig-c0113",
-    "title": "Nellis Air Force Base",
+    "title": "Авиабаза Неллис",
     "game": "Fallout New Vegas",
     "city": "Лас-Вегас",
     "country": "США",
@@ -10787,29 +10787,43 @@ const places = [
     "pic": "ig-c0113-wiki-game",
     "gallery": "",
     "realPic": "ref-real-8867bb88362ab0",
-    "photoMode": "Отдельно",
-    "desc": "«Nellis Air Force Base» в Fallout New Vegas сопоставляется с местом «Nellis Air Force Base» (Лас-Вегас). Игровой кадр найден на отдельной странице локации. По названию файла, на игровом кадре показан въезд в город.",
+    "photoMode": "Шторка",
+    "desc": "Игровая авиабаза Неллис — послевоенное поселение фракции Бумеры в Fallout: New Vegas. На кадре видны ангары и диспетчерская башня среди пустынного ландшафта.",
     "url": "https://store.steampowered.com/app/22380/",
     "infoSource": "https://www.wikidata.org/wiki/Q735912",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:FNV_Nellis_AFB_Entrance.png",
     "credit": "Fallout New Vegas · игровой кадр, fallout.fandom.com · загрузил Jspoelstra",
     "gameArticle": "https://fallout.fandom.com/wiki/Nellis_Air_Force_Base",
-    "findInGame": "В Fallout New Vegas ориентируйся на название «Nellis Air Force Base»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Неллис — авиабаза ВВС США в штате Невада.",
+    "findInGame": "Ищи Nellis Air Force Base на карте игрового Мохаве к северо-востоку от Нью-Вегаса.",
+    "realStory": "Реальная авиабаза Nellis находится в пустынной местности к северо-востоку от Лас-Вегаса. На историческом аэрофотоснимке USGS 1994 года показана её территория.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-new-vegas/nellis-air-force-base/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Nellis_AFB_NV_-_9_Jun_1994.jpg",
     "realAuthor": "United States Geological Survey (USGS)",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "USGS orthophoto of Nellis Air Force Base in Las Vegas, Nevada, United States.",
-    "lookFor": "Найди общий ракурс для «Nellis Air Force Base». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "lookFor": "Сравни общий масштаб аэродрома и окружающую пустыню. Аэрофотоснимок сверху не позволяет совместить отдельные здания с игровым кадром.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна и та же территория в художественной интерпретации; различные эпохи и точки съёмки.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        48,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0114",
@@ -26067,7 +26081,7 @@ const places = [
   },
   {
     "id": "ig-c0465",
-    "title": "Alexandria",
+    "title": "Александрия — городская панорама",
     "game": "American Truck Simulator",
     "city": "Алегзандрия",
     "country": "США",
@@ -26081,21 +26095,20 @@ const places = [
     "pic": "ig-c0465-wiki-game",
     "gallery": "",
     "realPic": "ref-real-97744702083c2f",
-    "photoMode": "Отдельно",
-    "desc": "Alexandria — локация дорожной сети American Truck Simulator в дополнении Louisiana. Через игровую карту города проходят маршруты I-49, US 71, US 165, US 167, LA 1. В описании игровой локации отмечены ориентиры: TBA.",
+    "photoMode": "Шторка",
+    "desc": "В дополнении Louisiana к American Truck Simulator Александрия представлена с широкими городскими дорогами, зелёными полосами и невысокой застройкой вокруг центра.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q985351",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Alexandria_Panorama.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Alexandria",
-    "findInGame": "Найди Alexandria на карте мира (дополнение Louisiana). Для ориентира используй дороги I-49, US 71, US 165, US 167, LA 1.",
-    "lookFor": "Проверь в игре следующие ориентиры: TBA. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Алегзандрия — город и административный центр прихода Рапидс в штате Луизиана, США.",
+    "findInGame": "Открой Louisiana, найди Alexandria; к городу подходят I-49 и US 165.",
+    "lookFor": "Сравни невысокий городской горизонт, отдельные более высокие корпуса и открытые пространства между ними. Это разные точки обзора, а не один перекрёсток.",
+    "realStory": "Александрия находится в центральной Луизиане на берегу Ред-Ривер. Реальное фото показывает панораму центральной части города с противоположной стороны.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Alexandria",
     "realSource": "https://commons.wikimedia.org/wiki/File:Downtown_Alexandria.jpg",
     "realAuthor": "Robinaire",
@@ -26103,7 +26116,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Wide View of Downtown Alexandria",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзорная пара городской территории; совпадение конкретных зданий не заявлено.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        52,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        55,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0466",
@@ -26456,7 +26484,7 @@ const places = [
   },
   {
     "id": "ig-c0474",
-    "title": "Baton Rouge",
+    "title": "Батон-Руж — городской силуэт",
     "game": "American Truck Simulator",
     "city": "Батан-Руж",
     "country": "США",
@@ -26470,15 +26498,14 @@ const places = [
     "pic": "ig-c0474-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bd8e903e3a25bd",
-    "photoMode": "Отдельно",
-    "desc": "Baton Rouge — локация дорожной сети American Truck Simulator в дополнении Louisiana. Через игровую карту города проходят маршруты I-10, I-110, US 190, LA 1. В описании игровой локации отмечены ориентиры: Louisiana State Capitol Building.",
+    "photoMode": "Шторка",
+    "desc": "Столица Луизианы в ATS представлена панорамой деловых кварталов: на игровом кадре заметны светлые многоэтажные офисные здания над зелёными участками.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Baton_Rouge%2C_Louisiana",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Baton_Rouge_skyline.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Tohaomg",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Baton_Rouge",
@@ -26487,12 +26514,27 @@ const places = [
     "realSource": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge,_Louisiana_from_Tiger_Stadium_(LSU).jpg",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "findInGame": "Найди Baton Rouge на карте мира (дополнение Louisiana). Для ориентира используй дороги I-10, I-110, US 190, LA 1.",
-    "lookFor": "Проверь в игре следующие ориентиры: Louisiana State Capitol Building. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Батан-Руж, Louisiana — город. Местоположение: Батан-Руж, США.",
+    "findInGame": "В Louisiana найди Baton Rouge; основные маршруты I-10 и I-110.",
+    "lookFor": "Сравни группы многоэтажных зданий над деревьями. На реальном кадре выделяется башня капитолия, однако совпадение конкретных корпусов на этих двух изображениях не подтверждено.",
+    "realStory": "Батон-Руж — столица штата Луизиана на Миссисипи. Фотография показывает городской силуэт со стороны стадиона Tiger Stadium.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Baton_Rouge",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзорные панорамы одного города с разных направлений.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        48,
+        45,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        43,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0475",
@@ -26604,7 +26646,7 @@ const places = [
   },
   {
     "id": "ig-c0477",
-    "title": "Bend",
+    "title": "Бенд — город и вулканические холмы",
     "game": "American Truck Simulator",
     "city": "Бенд",
     "country": "США",
@@ -26618,21 +26660,20 @@ const places = [
     "pic": "ig-c0477-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6716f1230071c3",
-    "photoMode": "Отдельно",
-    "desc": "Bend — локация дорожной сети American Truck Simulator в дополнении Oregon. Через игровую карту города проходят маршруты US 20, US 97, US 97 Bus.. В описании игровой локации отмечены ориентиры: 14 Northwest Kearny Avenue, 2115 Northeast Division Street, Bend Police Department, Boot Barn, Christian Life Center, Department of Motor Vehicles Bend, Shilo Inn, Sun Mountain Fun Center.",
+    "photoMode": "Шторка",
+    "desc": "В Oregon DLC Бенд представлен невысокими кварталами, сосновыми лесами и дорожными развязками. На игровом кадре над застройкой поднимается округлый холм.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q671288",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:BendPicture.jpg",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Bend",
-    "findInGame": "Найди Bend на карте мира (дополнение Oregon). Для ориентира используй дороги US 20, US 97, US 97 Bus..",
-    "lookFor": "Проверь в игре следующие ориентиры: 14 Northwest Kearny Avenue, 2115 Northeast Division Street, Bend Police Department, Boot Barn, Christian Life Center, Department of Motor Vehicles Bend, Shilo Inn, Sun Mountain Fun Center. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Бенд — город в шткте Орегон, США.",
+    "findInGame": "В Oregon найди Bend на US 20 или US 97; осмотри окрестности города.",
+    "lookFor": "Сравни сочетание рассеянной застройки, лесного покрова и вулканического рельефа; в игре смотрим в сторону холма, а фотография сделана с обзорной высоты. Совпадение конкретного холма не утверждается.",
+    "realStory": "Бенд расположен на восточной стороне Каскадных гор. Реальная панорама снята с холма Pilot Butte в западном направлении: за городом видны Каскадные горы.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Bend",
     "realSource": "https://commons.wikimedia.org/wiki/File:BendORPanoramic.jpg",
     "realAuthor": "Cacophony",
@@ -26640,7 +26681,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Bend, Oregon seen looking west from Pilot Butte.  9x1 panoramic image.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзорная пара города и окружающего рельефа; точки наблюдения различаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        48,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0478",
@@ -26778,7 +26834,7 @@ const places = [
   },
   {
     "id": "ig-c0481",
-    "title": "Boise",
+    "title": "Бойсе — деловой центр",
     "game": "American Truck Simulator",
     "city": "Бойзи",
     "country": "США",
@@ -26792,15 +26848,14 @@ const places = [
     "pic": "ig-c0481-wiki-game",
     "gallery": "",
     "realPic": "ref-real-835a9db8703624",
-    "photoMode": "Отдельно",
-    "desc": "Boise — локация дорожной сети American Truck Simulator в дополнении Idaho. Через игровую карту города проходят маршруты I-84, US 20, US 26, US 30, ID-21, ID-55. В описании игровой локации отмечены ориентиры: Aspen Lofts, Eighth & Main, Jack's Urban Meeting Place, J.R. Simplot Headquarters, One Capital Center, The Grove Hotel, U.S. Bank Plaza.",
+    "photoMode": "Шторка",
+    "desc": "В ATS Бойсе представлен современной средне- и многоэтажной застройкой, парками и широкими улицами; на скриншоте виден городской квартал с общественным пространством.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Boise%2C_Idaho",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Boise_downtown.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Boise",
@@ -26809,12 +26864,27 @@ const places = [
     "realSource": "https://commons.wikimedia.org/wiki/File:Boise,_Idaho.jpg",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "findInGame": "Найди Boise на карте мира (дополнение Idaho). Для ориентира используй дороги I-84, US 20, US 26, US 30, ID-21, ID-55.",
-    "lookFor": "Проверь в игре следующие ориентиры: Aspen Lofts, Eighth & Main, Jack's Urban Meeting Place, J.R. Simplot Headquarters, One Capital Center, The Grove Hotel, U.S. Bank Plaza. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Бойзи, Idaho — реальное место в регионе Бойзи, США. Источник содержит географическую привязку объекта.",
+    "findInGame": "В дополнении Idaho найди Boise на I-84. В центре можно искать комплекс Jack’s Urban Meeting Place.",
+    "lookFor": "Сравни плотность и высоту городской застройки, открытые зелёные участки и силуэт центра. Не пытайся совместить каждое здание: ракурс и масштаб различаются.",
+    "realStory": "Бойсе — столица Айдахо, расположенная у подножья гор. На реальной фотографии центр города виден на фоне горных склонов.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Boise",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзор городской территории, не идентичный ракурс.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        54,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        45,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0482",
@@ -26858,7 +26928,7 @@ const places = [
   },
   {
     "id": "ig-c0483",
-    "title": "Brookings",
+    "title": "Брукингс — центральные кварталы",
     "game": "American Truck Simulator",
     "city": "Брукингс",
     "country": "США",
@@ -26872,21 +26942,20 @@ const places = [
     "pic": "ig-c0483-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2436cdaf3e701b",
-    "photoMode": "Отдельно",
-    "desc": "Brookings — локация дорожной сети American Truck Simulator в дополнении South Dakota. Через игровую карту города проходят маршруты I-29, US 14. В описании игровой локации отмечены ориентиры: South Dakota State University (branded \"University of South Dakota\" in-game).",
+    "photoMode": "Шторка",
+    "desc": "В ATS Брукингс представлен как город с широкими улицами и невысокими торговыми зданиями. На игровом кадре показан городской проспект с коммерческой застройкой.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q1650462",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Brookings_Downtown.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Brookings",
-    "findInGame": "Найди Brookings на карте мира (дополнение South Dakota). Для ориентира используй дороги I-29, US 14.",
-    "lookFor": "Проверь в игре следующие ориентиры: South Dakota State University (branded \"University of South Dakota\" in-game). Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Брукингс — город, центр округа Брукинс, Южная Дакота, США.",
+    "findInGame": "В South Dakota найди Brookings у I-29 и US 14; исследуй центральные кварталы.",
+    "lookFor": "Сравни невысокие фасады, дорожное пространство и характер торговых кварталов. Игровая фотография не подтверждена как тот же участок Main Street.",
+    "realStory": "Брукингс находится в восточной части Южной Дакоты; реальная фотография снята на Main Street в центре города.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Brookings",
     "realSource": "https://commons.wikimedia.org/wiki/File:Brookings_SD_3.jpg",
     "realAuthor": "Jon Platek",
@@ -26894,7 +26963,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Main Street in Brookings, South Dakota, USA.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Контекстное сравнение центральных районов; это разные улицы или ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        53,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0484",
@@ -28695,7 +28779,7 @@ const places = [
   },
   {
     "id": "ig-c0527",
-    "title": "El Dorado",
+    "title": "Эль-Дорадо — Main Street",
     "game": "American Truck Simulator",
     "city": "Эль-Дорадо",
     "country": "США",
@@ -28709,21 +28793,20 @@ const places = [
     "pic": "ig-c0527-wiki-game",
     "gallery": "",
     "realPic": "ref-real-50fc3fa734691e",
-    "photoMode": "Отдельно",
-    "desc": "El Dorado — локация дорожной сети American Truck Simulator в дополнении Arkansas. Через игровую карту города проходят маршруты US 63, US 82, US 82B, US 167, US 167B, AR 7, AR 15. В описании игровой локации отмечены ориентиры: El Dorado Conference Center, El Dorado Welcome Center, First Baptist Church, First Presbyterian Church, South Arkansas College, St. Mark United Methodist Church, Union County Courthouse, Welcome to El Dorado sign.",
+    "photoMode": "Шторка",
+    "desc": "В Arkansas DLC Эль-Дорадо воспроизведён с центральными кирпичными кварталами, широкими улицами и общественными зданиями. На игровом кадре виден городской перекрёсток.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q79489",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:El_Dorado_Main_St.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/El_Dorado",
-    "findInGame": "Найди El Dorado на карте мира (дополнение Arkansas). Для ориентира используй дороги US 63, US 82, US 82B, US 167, US 167B, AR 7, AR 15.",
-    "lookFor": "Проверь в игре следующие ориентиры: El Dorado Conference Center, El Dorado Welcome Center, First Baptist Church, First Presbyterian Church, South Arkansas College, St. Mark United Methodist Church, Union County Courthouse, Welcome to El Dorado sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Эль-Дорадо — город, центр округа Юнион, Арканзас, США.",
+    "findInGame": "В Arkansas найди El Dorado; ориентируйся на US 82B и US 167B, затем на центральные кварталы.",
+    "lookFor": "Сопоставь прямую ось улицы, кирпичные и каменные фасады и невысокую плотную застройку. Игровая и реальная фотографии показывают разные точки центральной улицы.",
+    "realStory": "Эль-Дорадо на юге Арканзаса сохранил историческую застройку центрального делового района. Фотография показывает Main Street в 2011 году.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/El_Dorado",
     "realSource": "https://commons.wikimedia.org/wiki/File:ChrisLitherlandElDorado.jpg",
     "realAuthor": "Chris Litherland",
@@ -28731,7 +28814,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Main Street El Dorado in Oct 2011",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Контекстное сравнение Main Street, не идентичный перекрёсток.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        52,
+        100,
+        0
+      ],
+      "real": [
+        45,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0528",
@@ -29572,7 +29670,7 @@ const places = [
   },
   {
     "id": "ig-c0548",
-    "title": "Galveston",
+    "title": "Галвестон — городская панорама",
     "game": "American Truck Simulator",
     "city": "Галвестан",
     "country": "США",
@@ -29586,15 +29684,14 @@ const places = [
     "pic": "ig-c0548-wiki-game",
     "gallery": "",
     "realPic": "ref-real-91ae0533621e3c",
-    "photoMode": "Отдельно",
-    "desc": "Galveston — локация дорожной сети American Truck Simulator в дополнении Texas. Через игровую карту города проходят маршруты I-45, TX 87, TX 275. В описании игровой локации отмечены ориентиры: Bishop's Palace, Emerald by the Sea Condominiums, Galveston Causeway, Galveston Causeway Railroad Bridge, Galveston Ferry Terminal, One Moody Plaza, Port of Galveston, Port of Galveston Cruise Terminal 25, Sacred Heart Catholic Church, Seawolf Park, Shearn Moody Plaza, Sidney Sherman Monument, St. Patrick Catholic Church, Texas Heroes Monument, Texas' Star Cruise Point sign, University of Texas Medical Branch Galveston Campus, World War II Memorial Monument.",
+    "photoMode": "Шторка",
+    "desc": "Галвестон в Texas DLC показан городом на побережье. Игровой снимок передаёт широкую дорогу, пальмы, высотную застройку и церковные башни на горизонте.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Galveston%2C_Texas",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Galveston_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Technology With Pro",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Galveston",
@@ -29603,12 +29700,27 @@ const places = [
     "realSource": "https://commons.wikimedia.org/wiki/File:Galveston_Texas_Skyline.jpg",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "findInGame": "Найди Galveston на карте мира (дополнение Texas). Для ориентира используй дороги I-45, TX 87, TX 275.",
-    "lookFor": "Проверь в игре следующие ориентиры: Bishop's Palace, Emerald by the Sea Condominiums, Galveston Causeway, Galveston Causeway Railroad Bridge, Galveston Ferry Terminal, One Moody Plaza, Port of Galveston, Port of Galveston Cruise Terminal 25, Sacred Heart Catholic Church, Seawolf Park, Shearn Moody Plaza, Sidney Sherman Monument, St. Patrick Catholic Church, Texas Heroes Monument, Texas' Star Cruise Point sign, University of Texas Medical Branch Galveston Campus, World War II Memorial Monument. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Галвестан, Texas — город. Местоположение: Галвестан, США.",
+    "findInGame": "В Texas найди Galveston; заезд к острову по I-45, в городе доступны TX 87 и TX 275.",
+    "lookFor": "Сравни низкую островную застройку и выступающие над ней башни. Ракурсы отличаются; идентичность конкретной церкви на кадрах не заявлена.",
+    "realStory": "Галвестон расположен на острове у побережья Мексиканского залива; на фотографии видны историческая застройка, церковный шпиль и вода за городом.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Galveston",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Панорамы одного прибрежного города, но не один уличный ракурс.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        44,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        48,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0549",
@@ -30108,7 +30220,7 @@ const places = [
   },
   {
     "id": "ig-c0560",
-    "title": "Harrison",
+    "title": "Гаррисон — городской центр",
     "game": "American Truck Simulator",
     "city": "Гаррисон",
     "country": "США",
@@ -30122,21 +30234,20 @@ const places = [
     "pic": "ig-c0560-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b408befb0dea99",
-    "photoMode": "Отдельно",
-    "desc": "Harrison — локация дорожной сети American Truck Simulator в дополнении Arkansas. Через игровую карту города проходят маршруты US 62, US 65, US 65B, US 412, AR 7. В описании игровой локации отмечены ориентиры: Boone County Courthouse, Early Gas Station, Explore Harrison Arkansas sign, Hotel Seville, North Arkansas Regional Medical Center, Signature Tower.",
+    "photoMode": "Шторка",
+    "desc": "В Arkansas DLC Гаррисон представлен невысоким городским центром с пересечением магистралей и кирпичными коммерческими зданиями.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q80314",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Harrison_Main_St.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Harrison",
-    "findInGame": "Найди Harrison на карте мира (дополнение Arkansas). Для ориентира используй дороги US 62, US 65, US 65B, US 412, AR 7.",
-    "lookFor": "Проверь в игре следующие ориентиры: Boone County Courthouse, Early Gas Station, Explore Harrison Arkansas sign, Hotel Seville, North Arkansas Regional Medical Center, Signature Tower. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Гаррисон — город, центр округа Бун, Арканзас, США.",
+    "findInGame": "В Arkansas найди Harrison на US 65 или US 62 и проедь к центральным кварталам.",
+    "lookFor": "Сравни масштаб кварталов и кирпичную коммерческую застройку. Перекрёсток и ряд магазинов не совпадают покадрово.",
+    "realStory": "Гаррисон — город на севере Арканзаса в районе Озарка. Реальный снимок показывает исторические торговые фасады его делового центра.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Harrison",
     "realSource": "https://commons.wikimedia.org/wiki/File:Harrison_AR_downtown.jpg",
     "realAuthor": "Photolitherland (talk)Chris Litherland",
@@ -30144,7 +30255,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Harrison's historic central business district",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзор городской среды; точный общий перекрёсток не подтверждён.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        52,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0561",
@@ -32781,7 +32907,7 @@ const places = [
   },
   {
     "id": "ig-c0623",
-    "title": "Modesto",
+    "title": "Модесто — городской силуэт",
     "game": "American Truck Simulator",
     "city": "Модесто",
     "country": "США",
@@ -32795,15 +32921,14 @@ const places = [
     "pic": "ig-c0623-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5608d1e639b30b",
-    "photoMode": "Отдельно",
-    "desc": "Modesto — локация дорожной сети American Truck Simulator в дополнении 1.50}}). Через игровую карту города проходят маршруты CA 99, CA 108, CA 132, Minor road. В описании игровой локации отмечены ориентиры: 821 L Street, 1125 9th Street, BAC Community Bank, City Towers Courthouse, DoubleTree by Hilton Hotel Modesto, Flower Clock, Gallo Center for the Arts, Hillside of Poppies, Modesto Arch, Modesto Transportation Center, Modesto Water Tower.",
+    "photoMode": "Шторка",
+    "desc": "Модесто появился в базовой California после переработки карты в обновлении 1.50. Игровой снимок показывает промышленно-торговые кварталы и городской горизонт с водонапорными башнями.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Modesto%2C_California",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Modesto_downtown.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Modesto",
@@ -32812,12 +32937,27 @@ const places = [
     "realSource": "https://commons.wikimedia.org/wiki/File:Modesto,_California.jpg",
     "licenseName": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-    "findInGame": "Найди Modesto на карте мира (дополнение 1.50}})). Для ориентира используй дороги CA 99, CA 108, CA 132, Minor road.",
-    "lookFor": "Проверь в игре следующие ориентиры: 821 L Street, 1125 9th Street, BAC Community Bank, City Towers Courthouse, DoubleTree by Hilton Hotel Modesto, Flower Clock, Gallo Center for the Arts, Hillside of Poppies, Modesto Arch, Modesto Transportation Center, Modesto Water Tower. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Модесто, California — город. Местоположение: Модесто, США.",
+    "findInGame": "В базовой карте найди Modesto у CA 99; ориентиры — Modesto Arch и Gallo Center for the Arts.",
+    "lookFor": "Сравни размеры городских кварталов и выступающие над ними башни и промышленные сооружения. Не сопоставляй отдельные здания как одинаковые без точной привязки.",
+    "realStory": "Модесто расположен в калифорнийской Центральной долине. На фотографии с высоты видны городские кварталы, промышленные сооружения и более высокие корпуса в центре.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Modesto",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Панорама города с разных направлений.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        53,
+        48,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        52,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0624",
@@ -34331,7 +34471,7 @@ const places = [
   },
   {
     "id": "ig-c0659",
-    "title": "Provo",
+    "title": "Прово — центральные кварталы",
     "game": "American Truck Simulator",
     "city": "Прово",
     "country": "США",
@@ -34345,29 +34485,43 @@ const places = [
     "pic": "ig-c0659-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0ad8b34cb7f483",
-    "photoMode": "Отдельно",
-    "desc": "Provo — локация дорожной сети American Truck Simulator в дополнении Utah. Через игровую карту города проходят маршруты I-15, US 6, US 89, US 189, UT-52. В описании игровой локации отмечены ориентиры: Knight Block, Nu Skin Headquarters, Provo City Center Temple, Provo City Library, Provo Historic Courthouse, Provo Peaks Elementary School, Provo Welcome Home sign, Rustica Hardware, University Place.",
+    "photoMode": "Шторка",
+    "desc": "В Utah DLC Прово представлен городскими магистралями, многоэтажными корпусами и исторической застройкой. Скриншот сделан над University Avenue, одной из основных игровых улиц.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q23443",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: Knight Block, Nu Skin Headquarters, Provo City Center Temple, Provo City Library, Provo Historic Courthouse, Provo Peaks Elementary School, Provo Welcome Home sign, Rustica Hardware, University Place. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Прово — город, центр округа Юта, Юта, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сопоставь характер исторической застройки и многоэтажные корпуса на фоне гор. Игровой кадр смотрит вдоль улицы, а реальный — поперёк городской территории.",
+    "realStory": "Прово находится у подножья гор Уосатч. Реальная фотография показывает деловой центр с историческими кирпичными фасадами и горным фоном.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Provo",
     "realSource": "https://commons.wikimedia.org/wiki/File:Downtown_Provo.jpg",
     "realAuthor": "Creator: Javin Weaver",
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "A view of Downtown Provo",
-    "findInGame": "Найди Provo на карте мира (дополнение Utah). Для ориентира используй дороги I-15, US 6, US 89, US 189, UT-52.",
+    "findInGame": "В Utah найди Provo рядом с I-15; ориентируйся на University Avenue, городской храм и историческое здание суда.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Provo",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Provo_University_Ave.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзорная пара центрального района, различаются направления и высота камеры.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        48,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        47,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0660",
@@ -34712,7 +34866,7 @@ const places = [
   },
   {
     "id": "ig-c0668",
-    "title": "Riverton",
+    "title": "Ривертон — West Main Street",
     "game": "American Truck Simulator",
     "city": "Ривертон",
     "country": "США",
@@ -34726,29 +34880,43 @@ const places = [
     "pic": "ig-c0668-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6eadc75c5a9dd2",
-    "photoMode": "Отдельно",
-    "desc": "Riverton — локация дорожной сети American Truck Simulator в дополнении Wyoming. Через игровую карту города проходят маршруты US 26, WYO 789. В описании игровой локации отмечены ориентиры: 316-318 East Main Street, Acme Theatre, Central Wyoming College Intertribal Education & Community Center, Church of Jesus Christ of Latter-day Saints, First Interstate Bank, Mountain View Cemetery, National Weather Service Weather Forecast Office Riverton, Pit Stop Travel Center, Riverton City Hall, Welcome to Riverton sign, Wyoming Community Bank.",
+    "photoMode": "Шторка",
+    "desc": "В Wyoming DLC West Main Street в Ривертоне представлена широкой проезжей частью с полосами для поворота и зелёными участками по сторонам.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q603240",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: 316-318 East Main Street, Acme Theatre, Central Wyoming College Intertribal Education & Community Center, Church of Jesus Christ of Latter-day Saints, First Interstate Bank, Mountain View Cemetery, National Weather Service Weather Forecast Office Riverton, Pit Stop Travel Center, Riverton City Hall, Welcome to Riverton sign, Wyoming Community Bank. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Ривертон, Wyoming — город. Местоположение: Ривертон, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни ширину магистрали, осевую разметку и характер рельефа в глубине. На игровом кадре участок более открытый, на реальном — плотнее застроенный.",
+    "realStory": "Западная Main Street — часть дорожной сети Ривертона в центральном Вайоминге. Реальный снимок направлен к востоку, в сторону центральных кварталов.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Riverton",
     "realSource": "https://commons.wikimedia.org/wiki/File:Riverton_WY.jpg",
     "realAuthor": "Vasiliymeshko",
     "licenseName": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Downtown Riverton, Wyoming. The view is looking East along W. Main Street.",
-    "findInGame": "Найди Riverton на карте мира (дополнение Wyoming). Для ориентира используй дороги US 26, WYO 789.",
+    "findInGame": "В Wyoming найди Riverton на US 26 и WYO 789, затем West Main Street.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Riverton",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Riverton_W_Main_St.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна и та же названная улица, но разные участки и ракурсы.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        55,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        55,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0669",
@@ -34886,7 +35054,7 @@ const places = [
   },
   {
     "id": "ig-c0672",
-    "title": "Roswell",
+    "title": "Розуэлл — Main Street",
     "game": "American Truck Simulator",
     "city": "Розуэлл",
     "country": "США",
@@ -34900,29 +35068,43 @@ const places = [
     "pic": "ig-c0672-wiki-game",
     "gallery": "",
     "realPic": "ref-real-730943915909a7",
-    "photoMode": "Отдельно",
-    "desc": "Roswell — локация дорожной сети American Truck Simulator в дополнении New Mexico. Через игровую карту города проходят маршруты US 70, US 70 Truck, US 285, US 285 Truck, US 380. В описании игровой локации отмечены ориентиры: 3rd Rock From the Sun, 400 Penn Plaza, Alien Zone Area 51, Ginsberg Music Co., Inflatable alien, International UFO Museum and Research Center, Kings Treasure House, McDonald's, New Mexico Military Institute, Once Again Cosignment, Purified Water Windmill, Radio tower at 6102 West 2nd Street, Roswell Antiques Mall, Roswell Landing, Starchild, Sunwest Centre, Welcome to Roswell, Zone II Alien Headquarters.",
+    "photoMode": "Шторка",
+    "desc": "В New Mexico DLC Розуэлл воссоздан с широкой Main Street, торговыми фасадами и городскими достопримечательностями, связанными с местной репутацией центра НЛО-туризма.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q33561",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: 3rd Rock From the Sun, 400 Penn Plaza, Alien Zone Area 51, Ginsberg Music Co., Inflatable alien, International UFO Museum and Research Center, Kings Treasure House, McDonald's, New Mexico Military Institute, Once Again Cosignment, Purified Water Windmill, Radio tower at 6102 West 2nd Street, Roswell Antiques Mall, Roswell Landing, Starchild, Sunwest Centre, Welcome to Roswell, Zone II Alien Headquarters. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Розуэлл — город, центр округа Чавес, Нью-Мексико, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни ось Main Street, ряд низких коммерческих фасадов и более высокие корпуса в глубине. Точки съёмки и участки улицы различаются.",
+    "realStory": "Main Street — одна из главных улиц Розуэлла. Реальная фотография показывает торговую застройку улицы и дорожные указатели US 285.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Roswell",
     "realSource": "https://commons.wikimedia.org/wiki/File:Roswell_NM_Main_Street.jpg",
     "realAuthor": "Phil Campbell",
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "realCaption": "Main Street in Roswell, New Mexico, USA",
-    "findInGame": "Найди Roswell на карте мира (дополнение New Mexico). Для ориентира используй дороги US 70, US 70 Truck, US 285, US 285 Truck, US 380.",
+    "findInGame": "В New Mexico найди Roswell; следуй через центр по US 285 и ищи International UFO Museum and Research Center.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Roswell",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:RoswellMainStreet.jpg",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Одна городская магистраль в игре и реальности; не тот же участок или ракурс.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        48,
+        100,
+        0
+      ],
+      "real": [
+        47,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0673",
@@ -37681,7 +37863,7 @@ const places = [
   },
   {
     "id": "ig-c0737",
-    "title": "Yakima",
+    "title": "Якима — городской силуэт",
     "game": "American Truck Simulator",
     "city": "Якима",
     "country": "США",
@@ -37695,19 +37877,18 @@ const places = [
     "pic": "ig-c0737-wiki-game",
     "gallery": "",
     "realPic": "ref-real-7d6dd6a673a992",
-    "photoMode": "Отдельно",
-    "desc": "Yakima — локация дорожной сети American Truck Simulator в дополнении Washington. Через игровую карту города проходят маршруты I-82, US 12, US 97. В описании игровой локации отмечены ориентиры: A. E. Larson Building, El Asadero Restaurant and Bar, First Baptist Church, Hilton Garden Inn Yakima Downtown, Hotel Maison Yakima, Memorial to the fallen of Company E, Miner's Drive-In Restaurant, Red Apple Motel, St. Michael's Episcopal Mission, The Tower, Wells Fargo Bank.",
+    "photoMode": "Шторка",
+    "desc": "В Washington DLC город Якима представлен с компактным деловым центром, прямоугольными многоэтажными зданиями за невысокими кварталами и деревьями.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q499203",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: A. E. Larson Building, El Asadero Restaurant and Bar, First Baptist Church, Hilton Garden Inn Yakima Downtown, Hotel Maison Yakima, Memorial to the fallen of Company E, Miner's Drive-In Restaurant, Red Apple Motel, St. Michael's Episcopal Mission, The Tower, Wells Fargo Bank. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Якима, Washington — город, центр округа Якима, Вашингтон, США. Местоположение: Якима, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни отдельные высотные объёмы над низкими кварталами; реальная фотография снята значительно выше. Совпадение конкретных фасадов не заявлено.",
+    "realStory": "Якима находится в центральной части штата Вашингтон, в одноимённой долине. Реальная панорама показывает деловой центр и окружающую городскую сетку.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Yakima",
-    "findInGame": "Найди Yakima на карте мира (дополнение Washington). Для ориентира используй дороги I-82, US 12, US 97.",
+    "findInGame": "В Washington найди Yakima на маршрутах I-82 и US 97; исследуй городские дороги.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Yakima",
     "realSource": "https://commons.wikimedia.org/wiki/File:Yakima,_Washington_skyline.jpg",
     "realAuthor": "Quintin Soloviev",
@@ -37717,7 +37898,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ajmats_yakimaskyline.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Городской силуэт в разных точках обзора.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        53,
+        47,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        48,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0738",
@@ -41321,7 +41517,7 @@ const places = [
   },
   {
     "id": "ig-c0828",
-    "title": "Durrës",
+    "title": "Дуррес — прибрежная городская территория",
     "game": "Euro Truck Simulator 2",
     "city": "Дуррес",
     "country": "Албания",
@@ -41335,21 +41531,20 @@ const places = [
     "pic": "ig-c0828-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d0b8f5038491a9",
-    "photoMode": "Отдельно",
-    "desc": "Durrës — локация дорожной сети Euro Truck Simulator 2 в дополнении West Balkans. Через игровую карту города проходят маршруты SH2, SH4. В описании игровой локации отмечены ориентиры: Albanian College, Amara Hotel, Church of the Apostle Paul and St. Asti, Cosmo Beach Hotel, Dajlanit Bridge, Ferry Terminal, Fly Tower, \"Frequency of Light\", Highrise building, Hotel Sol Tropikal, Hub Hotel, National Bank, Plepa Bus Station, Rajfi Residence, Rotondo Mall, Veliera, Venetian Tower, Ventus Harbor Hotel.",
+    "photoMode": "Шторка",
+    "desc": "В West Balkans DLC Дуррес показан как прибрежный порт: над дорожной сетью видны гавань, краны и плотные жилые кварталы вдоль моря.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q83285",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Durres_view_1.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Mylemium1060",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Durr%C3%ABs",
-    "findInGame": "Найди Durrës на карте мира (дополнение West Balkans). Для ориентира используй дороги SH2, SH4.",
-    "lookFor": "Проверь в игре следующие ориентиры: Albanian College, Amara Hotel, Church of the Apostle Paul and St. Asti, Cosmo Beach Hotel, Dajlanit Bridge, Ferry Terminal, Fly Tower, \"Frequency of Light\", Highrise building, Hotel Sol Tropikal, Hub Hotel, National Bank, Plepa Bus Station, Rajfi Residence, Rotondo Mall, Veliera, Venetian Tower, Ventus Harbor Hotel. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Дуррес — город в Албании, административный центр одноимённой области. Местоположение: Дуррес, Албания.",
+    "findInGame": "Открой West Balkans, найди Durrës на SH2 или SH4; ориентир — порт и паромная переправа.",
+    "lookFor": "Сравни береговую линию и плотность домов у моря; игровая дорога проходит со стороны порта, а реальный вид направлен на город с воды.",
+    "realStory": "Дуррес — крупный портовый город Албании на Адриатике. Реальное фото снято со стороны воды и показывает многоэтажную прибрежную застройку.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Durr%C3%ABs",
     "realSource": "https://commons.wikimedia.org/wiki/File:Durr%C3%ABs_Albania_2.jpg",
     "realAuthor": "a.dombrowski",
@@ -41357,7 +41552,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "realCaption": "Durrës, Albania",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзор прибрежной городской территории; ракурсы с разных сторон.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        55,
+        43,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0829",
@@ -42856,7 +43066,7 @@ const places = [
   },
   {
     "id": "ig-c0867",
-    "title": "Húsavík",
+    "title": "Хусавик — прибрежная городская территория",
     "game": "Euro Truck Simulator 2",
     "city": "Хусавик",
     "country": "Исландия",
@@ -42870,21 +43080,20 @@ const places = [
     "pic": "ig-c0867-wiki-game",
     "gallery": "",
     "realPic": "ref-real-eea57cc793b5dc",
-    "photoMode": "Отдельно",
-    "desc": "Húsavík — локация дорожной сети Euro Truck Simulator 2 в дополнении Iceland. Через игровую карту города проходят маршруты Route 85. В описании игровой локации отмечены ориентиры: Húsavík Church, Húsavík Swimming Pool, PCC BakkiSilicon Factory.",
+    "photoMode": "Шторка",
+    "desc": "В дополнении Iceland к ETS2 Хусавик представлен невысокой застройкой, дорогой и зелёными открытыми пространствами на фоне холмов и воды.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q219417",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Husavik_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/H%C3%BAsav%C3%ADk",
-    "findInGame": "Найди Húsavík на карте мира (дополнение Iceland). Для ориентира используй дороги Route 85.",
-    "lookFor": "Проверь в игре следующие ориентиры: Húsavík Church, Húsavík Swimming Pool, PCC BakkiSilicon Factory. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Хусавик — город и порт в Исландии, административный центр одноимённой общины. Местоположение: Хусавик, Исландия.",
+    "findInGame": "В Iceland найди Húsavík на Route 85; в районе города представлена кремниевая промышленность.",
+    "lookFor": "Сравни низкую застройку и природный рельеф у воды. На игровом обзорном кадре не подтверждено совпадение с конкретным участком гавани.",
+    "realStory": "Хусавик — небольшой город на северном побережье Исландии у залива Скьяульванди. Реальная фотография показывает гавань, дома и церковь на фоне склона.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/H%C3%BAsav%C3%ADk",
     "realSource": "https://commons.wikimedia.org/wiki/File:Husavik_Iceland_2005_1.JPG",
     "realAuthor": "Chris 73",
@@ -42892,7 +43101,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Húsavík city, from the sea",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Контекстное сравнение прибрежного города, а не идентичной гавани.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        46,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        52,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0868",
@@ -49421,7 +49645,7 @@ const places = [
   },
   {
     "id": "ig-c1032",
-    "title": "Setúbal",
+    "title": "Сетубал — портовая территория",
     "game": "Euro Truck Simulator 2",
     "city": "Сетубал",
     "country": "Португалия",
@@ -49435,21 +49659,20 @@ const places = [
     "pic": "ig-c1032-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d65b3949a1d1d7",
-    "photoMode": "Отдельно",
-    "desc": "Setúbal — локация дорожной сети Euro Truck Simulator 2 в дополнении Iberia. Через игровую карту города проходят маршруты A2, A12, A33, IP1. ",
+    "photoMode": "Шторка",
+    "desc": "В Iberia DLC Сетубал представлен как промышленный порт с прибрежной дорогой, складскими сооружениями и погрузочными кранами.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q173699",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Setubal_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Set%C3%BAbal",
-    "findInGame": "Найди Setúbal на карте мира (дополнение Iberia). Для ориентира используй дороги A2, A12, A33, IP1.",
-    "lookFor": "Сверь конфигурацию дорожной развязки и указатели A2, A12, A33, IP1. Игровой масштаб уменьшен; точный ракурс пары ещё не подтверждён.",
-    "realStory": "Сетубал — город-порт в Португалии, административный центр одноимённого округа. Местоположение: Сетубал, Португалия.",
+    "findInGame": "В Iberia найди Setúbal; подъезд по A12 и A33. Посмотри промышленные предприятия возле порта.",
+    "lookFor": "Сравни связь города с водой, портовую инфраструктуру и открытую линию берега. Игровое фото из промышленной зоны, реальное — обзорное с возвышенности.",
+    "realStory": "Сетубал — португальский портовый город в устье реки Саду. Реальный снимок с форта Сан-Филипе показывает гавань и городскую набережную.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Set%C3%BAbal",
     "realSource": "https://commons.wikimedia.org/wiki/File:Fuerte_de_San_Felipe,_Set%C3%BAbal,_Portugal,_2012-05-11,_DD_13.JPG",
     "realAuthor": "Diego Delso",
@@ -49457,7 +49680,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "View of Setubal from the Fort of Saint Philip, Portugal",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Обзор портового города с разных направлений; не идентичный участок причала.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        58,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1033",
@@ -50492,7 +50730,7 @@ const places = [
   },
   {
     "id": "ig-c1058",
-    "title": "Tarragona",
+    "title": "Таррагона — портовая территория",
     "game": "Euro Truck Simulator 2",
     "city": "Таррагона",
     "country": "Испания",
@@ -50506,29 +50744,43 @@ const places = [
     "pic": "ig-c1058-wiki-game",
     "gallery": "",
     "realPic": "ref-real-4a3fc50b68ce68",
-    "photoMode": "Отдельно",
-    "desc": "Tarragona — локация дорожной сети Euro Truck Simulator 2 в дополнении Iberia. Через игровую карту города проходят маршруты AP-7, A-27, T-11. ",
+    "photoMode": "Шторка",
+    "desc": "В Iberia DLC Таррагона показана промышленным портом: на кадре видны портовые краны, резервуары и автомагистраль вдоль воды.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q15088",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Tarragona_port.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Tarragona",
-    "findInGame": "Найди Tarragona на карте мира (дополнение Iberia). Для ориентира используй дороги AP-7, A-27, T-11.",
-    "lookFor": "Сверь конфигурацию дорожной развязки и указатели AP-7, A-27, T-11. Игровой масштаб уменьшен; точный ракурс пары ещё не подтверждён.",
-    "realStory": "Таррагона — город в Испании. Местоположение: Таррагона, Испания.",
+    "findInGame": "В Iberia найди Tarragona через AP-7, A-27 или T-11; подъедь к грузовому порту.",
+    "lookFor": "Сравни расположение гавани относительно городской линии берега. Игровой кадр акцентирует промышленную часть, а реальная фотография — историческую застройку и порт вдали.",
+    "realStory": "Таррагона — средиземноморский город Каталонии. На фотографии, сделанной у римской стены, виден городской пейзаж с гаванью на заднем плане.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Tarragona",
     "realSource": "https://commons.wikimedia.org/wiki/File:E5320-Vista-de-Tarragona.jpg",
     "realAuthor": "User:Vmenkov",
     "licenseName": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "realCaption": "A view of Tarragona, with the harbor in  the backgorund, from near the Roman wall",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Контекстное сравнение портового города; разные участки побережья.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        55,
+        48,
+        100,
+        0
+      ],
+      "real": [
+        55,
+        45,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1059",
@@ -78091,7 +78343,7 @@ const places = [
   },
   {
     "id": "ig-c1712",
-    "title": "Museum of Technology",
+    "title": "Музей технологий",
     "game": "Fallout 3",
     "city": "Вашингтон",
     "country": "США",
@@ -78105,16 +78357,15 @@ const places = [
     "pic": "ig-c1712-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1a81129ec68087",
-    "photoMode": "Отдельно",
-    "desc": "«Museum of Technology» — локация Fallout 3, сопоставленная с местом «Smithsonian National Air and Space Museum» (Вашингтон). Игровой материал найден на странице «Museum of Technology»; конкретный ракурс требует сверки.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 3 Музей технологий находится в районе Национальной аллеи Вашингтона. В игре его фасад выполнен в монументальном довоенном стиле, а интерьеры посвящены науке и космосу.",
     "url": "https://store.steampowered.com/app/22370/",
     "infoSource": "https://en.wikipedia.org/wiki/National_Air_and_Space_Museum",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
-    "realStory": "Smithsonian National Air and Space Museum · Вашингтон, США. Географическая привязка сверена по статье «National Air and Space Museum». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "realStory": "Смитсоновский Национальный музей авиации и космонавтики расположен на Национальной аллее. Его современный фасад заметно отличается от художественной архитектуры игрового музея.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-3/museum-of-technology/",
     "realSource": "https://commons.wikimedia.org/wiki/File:National_Air_and_Space_Museum_(55256212753).jpg",
     "realAuthor": "ajay_suresh",
@@ -78124,10 +78375,25 @@ const places = [
     "gameSource": "https://fallout.fandom.com/wiki/File:Museum_of_Technology.jpg",
     "gameArticle": "https://fallout.fandom.com/wiki/Museum_of_Technology",
     "credit": "Fallout 3 · игровой материал, fallout.fandom.com · загрузил Jspoelstra",
-    "findInGame": "В Fallout 3 ищи локацию «Museum of Technology». Точный маршрут и условия доступа ещё уточняются.",
-    "lookFor": "Сопоставь архитектуру, окружение и видимые ориентиры. Совпадение конкретного объекта ещё не проверено.",
+    "findInGame": "В Fallout 3 открой район The Mall; музей связан с заданием Galaxy News Radio.",
+    "lookFor": "Сравни назначение здания и масштаб общественного фасада. Игровая архитектура переосмыслена: это сопоставление прототипа, а не точная копия здания.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Связь основана на функциональном и географическом прототипе; фасады не идентичны.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        46,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        52,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1713",
@@ -83910,7 +84176,7 @@ const places = [
   },
   {
     "id": "ig-c1873",
-    "title": "Big Meadows Gas Well",
+    "title": "Газовая скважина Big Meadows",
     "game": "Fallout 76",
     "city": "Shenandoah National Park",
     "country": "США",
@@ -83924,29 +84190,43 @@ const places = [
     "pic": "ig-c1873-wiki-game",
     "gallery": "",
     "realPic": "ref-real-af5c9abe232434",
-    "photoMode": "Отдельно",
-    "desc": "«Big Meadows Gas Well» в Fallout 76 сопоставляется с местом «Big Meadows» (Shenandoah National Park). Игровой кадр найден на отдельной странице локации.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 76 в регионе Skyline Valley на месте Big Meadows создана художественная индустриальная зона с буровой вышкой, металлическими постройками и открытым пространством.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://www.wikidata.org/wiki/Q4906002",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:FO76SV_Big_Meadows_Gas_Well.png",
     "credit": "Fallout 76 · игровой кадр, fallout.fandom.com · загрузил FDSMDP",
     "gameArticle": "https://fallout.fandom.com/wiki/Big_Meadows_gas_well",
-    "findInGame": "В Fallout 76 ориентируйся на название «Big Meadows gas well»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Big Meadows — парк. Местоположение: Shenandoah National Park, США.",
+    "findInGame": "В Fallout 76 открой Skyline Valley и найди Big Meadows Gas Well на карте близ Rapidan Camp.",
+    "realStory": "Big Meadows — естественная луговая территория в национальном парке Шенандоа, Вирджиния, у дороги Skyline Drive. На фотографии показан летний ландшафт без игровой промышленной инфраструктуры.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/big-meadows/",
     "realSource": "https://commons.wikimedia.org/wiki/File:Bigmeadow.jpg",
     "realAuthor": "Wallygva at English Wikipedia",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "View of Big Meadows during Summer. Photo by W. Grotophorst",
-    "lookFor": "Найди общий ракурс для «Big Meadows». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "lookFor": "Сравни открытый ландшафт, линию леса и отсутствие буровой установки на реальном фото. Это свободная художественная интерпретация природного места.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Географический прототип, а не реально существующая газовая скважина; игровой объект вымышлен.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        48,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        54,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1874",
@@ -84100,7 +84380,7 @@ const places = [
   },
   {
     "id": "ig-c1877",
-    "title": "Hawksbill Weather Station",
+    "title": "Метеостанция Hawksbill",
     "game": "Fallout 76",
     "city": "Shenandoah National Park",
     "country": "США",
@@ -84114,21 +84394,20 @@ const places = [
     "pic": "ig-c1877-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1e3e1975298b9b",
-    "photoMode": "Отдельно",
-    "desc": "«Hawksbill Weather Station» в Fallout 76 сопоставляется с местом «Hawksbill Mountain» (Shenandoah National Park). Игровой кадр найден на отдельной странице локации. По названию файла, на игровом кадре показана станция.",
+    "photoMode": "Шторка",
+    "desc": "В Fallout 76 станция Hawksbill в Skyline Valley построена как футуристический комплекс с круглым верхним корпусом и антеннами, расположенный среди скал.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://www.wikidata.org/wiki/Q5685253",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P3",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:FO76SV_Loc_Hawksbill_weather_station.jpg",
     "credit": "Fallout 76 · игровой кадр, fallout.fandom.com · загрузил One.pretorius",
     "gameArticle": "https://fallout.fandom.com/wiki/Hawksbill_weather_station",
-    "findInGame": "В Fallout 76 ориентируйся на название «Hawksbill weather station»; подробный путь и условия доступа ещё сверяются.",
-    "lookFor": "Сравни профиль рельефа и направление тропы. Для большой территории найди конкретную видовую точку.",
-    "realStory": "Hawksbill Mountain — гора. Местоположение: Shenandoah National Park, США.",
+    "findInGame": "В Fallout 76 выбери Skyline Valley и найди Hawksbill Weather Station на карте региона.",
+    "lookFor": "Сопоставь общий лесистый горный рельеф и игровой скальный ландшафт. Футуристическая станция — художественный объект, а не подтверждённое сооружение на реальной горе.",
+    "realStory": "Hawksbill Mountain — гора в национальном парке Шенандоа. Реальная фотография показывает лесистые вершины со смотровой площадки Crescent Rock Overlook на Skyline Drive.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/hawksbill-weather-station/",
     "realSource": "https://commons.wikimedia.org/wiki/File:2016-10-25_11_00_46_View_southwest_from_the_Crescent_Rock_Overlook_along_Shenandoah_National_Park%27s_Skyline_Drive_in_Page_County,_Virginia.jpg",
     "realAuthor": "Famartin",
@@ -84136,7 +84415,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "View southwest from the Crescent Rock Overlook along Shenandoah National Park's Skyline Drive in Page County, Virginia",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Географический прототип; станция и её архитектура вымышлены.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        46,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        47,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1878",
