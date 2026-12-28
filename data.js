@@ -25798,7 +25798,7 @@ const places = [
   },
   {
     "id": "ig-c0459",
-    "title": "Aberdeen",
+    "title": "Абердин — центральные кварталы",
     "game": "American Truck Simulator",
     "city": "Абердин",
     "country": "США",
@@ -25812,21 +25812,20 @@ const places = [
     "pic": "ig-c0459-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6dcde0380c7835",
-    "photoMode": "Отдельно",
-    "desc": "Aberdeen — локация дорожной сети American Truck Simulator в дополнении South Dakota. Через игровую карту города проходят маршруты US 12, US 281. В описании игровой локации отмечены ориентиры: Brown County Courthouse.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: широкая улица и низкие кварталы.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q236713",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Aberdeen_SD_Panorama_2.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Maverick89",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Aberdeen_%28South_Dakota%29",
     "findInGame": "Найди Aberdeen на карте мира (дополнение South Dakota). Для ориентира используй дороги US 12, US 281.",
-    "lookFor": "Проверь в игре следующие ориентиры: Brown County Courthouse. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Абердин — город в штате Южная Дакота, США.",
+    "lookFor": "Сравни перспектива улицы и сочетание торговых и общественных зданий.",
+    "realStory": "Исторические торговые здания, вдали суд округа Браун.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Aberdeen_(South_Dakota)",
     "realSource": "https://commons.wikimedia.org/wiki/File:AberdeenSD.JPG",
     "realAuthor": "No machine-readable author provided. Löwenzahn1~commonswiki assumed (based on copyright claims).",
@@ -25834,7 +25833,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Bild von Aberdeen, South Dakota\n\nhttp://en.wikipedia.org/wiki/Image:DSCF0643.JPG\n04:17, 22 Februar 2006\nH2O2\n-\nThe NRHP-listed Brown County Courthouse is at middle down the road. At left is the NRHP-listed First United Methodist Church.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0460",
@@ -26444,7 +26458,7 @@ const places = [
   },
   {
     "id": "ig-c0473",
-    "title": "Barstow",
+    "title": "Барстоу — город в пустыне Мохаве",
     "game": "American Truck Simulator",
     "city": "Барстоу",
     "country": "США",
@@ -26458,21 +26472,20 @@ const places = [
     "pic": "ig-c0473-wiki-game",
     "gallery": "",
     "realPic": "ref-real-32dc4be4e66b9f",
-    "photoMode": "Отдельно",
-    "desc": "Barstow — локация дорожной сети American Truck Simulator. Через игровую карту города проходят маршруты I-15, I-40, CA 58. В описании игровой локации отмечены ориентиры: Barstow Station, Mercado Mall, Route 66 signs.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: east Main Street среди низкой застройки и пустынных холмов.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q499174",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Barstow_1.53_E_Main.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Barstow",
     "findInGame": "Найди Barstow на карте мира. Для ориентира используй дороги I-15, I-40, CA 58.",
-    "lookFor": "Проверь в игре следующие ориентиры: Barstow Station, Mercado Mall, Route 66 signs. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Барстоу, California — город. Местоположение: Барстоу, США.",
+    "lookFor": "Сравни сухие склоны на горизонте.",
+    "realStory": "Город в пустыне Мохаве на пересечении крупных трасс; фото от Desert Discovery Center.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Barstow",
     "realSource": "https://commons.wikimedia.org/wiki/File:City_View_of_Barstow,_California_from_Barstow_Road_(2013-12-08).jpg",
     "realAuthor": "Amin Eshaiker",
@@ -26480,7 +26493,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "City view of Barstow, California as seen from  the Desert Discovery Center on 831 Barstow Road, Barstow, California, view looking northwest.This photograph was taken with an HTC 7 Pro mobile camera and edited (brightness, contrast, roate, sharpness, saturation) using PicMonkey.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0474",
@@ -26888,7 +26916,7 @@ const places = [
   },
   {
     "id": "ig-c0482",
-    "title": "Bozeman",
+    "title": "Боземан — городская территория",
     "game": "American Truck Simulator",
     "city": "Боземан",
     "country": "США",
@@ -26902,15 +26930,14 @@ const places = [
     "pic": "ig-c0482-wiki-game",
     "gallery": "",
     "realPic": "ref-real-90344d7de7e382",
-    "photoMode": "Отдельно",
-    "desc": "Bozeman — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты I-90, I-90 Bus., US 191, MT 85. В описании игровой локации отмечены ориентиры: 855 South 29th Avenue, Bozeman Public Library, First Interstate Bank, Gallatin County Courthouse, Gallatin History Museum, Holy Rosary Catholic Church, Hotel Baxter, \"M\" hillside letter, Montana State University sign, The LARK Bozeman, Town Pump, Welcome to Bozeman sign, Wells Fargo Bank, Wilson Residences, Wilson School.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: дорожный коридор 7th Street среди торговых кварталов.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Bozeman%2C_Montana",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Bozeman_7th_St.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Bozeman",
@@ -26920,11 +26947,26 @@ const places = [
     "licenseName": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "findInGame": "Найди Bozeman на карте мира (дополнение Montana). Для ориентира используй дороги I-90, I-90 Bus., US 191, MT 85.",
-    "lookFor": "Проверь в игре следующие ориентиры: 855 South 29th Avenue, Bozeman Public Library, First Interstate Bank, Gallatin County Courthouse, Gallatin History Museum, Holy Rosary Catholic Church, Hotel Baxter, \"M\" hillside letter, Montana State University sign, The LARK Bozeman, Town Pump, Welcome to Bozeman sign, Wells Fargo Bank, Wilson Residences, Wilson School. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Боземан, Montana — город. Местоположение: Боземан, США.",
+    "lookFor": "Сравни ширина дороги, озеленение и высота домов.",
+    "realStory": "Город в горной части Монтаны; на снимке улица с кирпичной коммерческой застройкой.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Bozeman",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0483",
@@ -27205,7 +27247,7 @@ const places = [
   },
   {
     "id": "ig-c0489",
-    "title": "Butte",
+    "title": "Бьютт — город в горной долине",
     "game": "American Truck Simulator",
     "city": "Бьютт",
     "country": "США",
@@ -27219,21 +27261,20 @@ const places = [
     "pic": "ig-c0489-wiki-game",
     "gallery": "",
     "realPic": "ref-real-5fd03758bdd324",
-    "photoMode": "Отдельно",
-    "desc": "Butte — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты I-15, I-15 Bus., I-90, I-90 Bus., I-115. В описании игровой локации отмечены ориентиры: 220 South Montana Street, Berkeley Pit, Big \"M\", Butte Energy Building / NorthWestern Energy Building, Butte-Silver Bow Courthouse, Butte Unity Truth Center, Butte Water Company Building, Butte Weigh Station, First Church of Christ, Scientist, Flying J Town Pump Travel Center, Granite Mountain Speculator Mine Memorial, Hennessy Building, Hotel Finlen, Leonard Hotel, Lexington Mine Headframe, Montana View Methodist Episcopal Church, Our Lady of the Rockies, Pilot Town Pump Travel Center, St. Lawrence O'Toole Church, St. Mark's Lutheran Church, The Original Mine, The Steward Mine, Travona Mine Headframe, Welcome to Butte sign.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: montana Street на фоне холмистого горизонта.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q467664",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Butte_Montana_St.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Butte",
     "findInGame": "Найди Butte на карте мира (дополнение Montana). Для ориентира используй дороги I-15, I-15 Bus., I-90, I-90 Bus., I-115.",
-    "lookFor": "Проверь в игре следующие ориентиры: 220 South Montana Street, Berkeley Pit, Big \"M\", Butte Energy Building / NorthWestern Energy Building, Butte-Silver Bow Courthouse, Butte Unity Truth Center, Butte Water Company Building, Butte Weigh Station, First Church of Christ, Scientist, Flying J Town Pump Travel Center, Granite Mountain Speculator Mine Memorial, Hennessy Building, Hotel Finlen, Leonard Hotel, Lexington Mine Headframe, Montana View Methodist Episcopal Church, Our Lady of the Rockies, Pilot Town Pump Travel Center, St. Lawrence O'Toole Church, St. Mark's Lutheran Church, The Original Mine, The Steward Mine, Travona Mine Headframe, Welcome to Butte sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Бьютт, Montana — город. Местоположение: Бьютт, США.",
+    "lookFor": "Сравни силуэт города и окружающие холмы.",
+    "realStory": "Город с горнодобывающим прошлым; фото с территории Montana Tech.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Butte",
     "realSource": "https://commons.wikimedia.org/wiki/File:Butte-Panorama_01.jpg",
     "realAuthor": "Montanabw",
@@ -27241,7 +27282,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Panorama view of Butte, Montana as seen from the campus of Montana Tech",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0490",
@@ -27413,7 +27469,7 @@ const places = [
   },
   {
     "id": "ig-c0494",
-    "title": "Casper",
+    "title": "Каспер — город у подножия гор",
     "game": "American Truck Simulator",
     "city": "Каспер",
     "country": "США",
@@ -27427,21 +27483,20 @@ const places = [
     "pic": "ig-c0494-wiki-game",
     "gallery": "",
     "realPic": "ref-real-702c92a987b182",
-    "photoMode": "Отдельно",
-    "desc": "Casper — локация дорожной сети American Truck Simulator в дополнении Wyoming. Через игровую карту города проходят маршруты I-25, I-25 Bus., US 20, US 20 Bus., US 26, US 26 Bus., US 87, US 87 Bus., WYO 220, WYO 258. В описании игровой локации отмечены ориентиры: Cable Tool Drilling Rig, Casper Business Center, Center Street Underpass, Central Wyoming Counseling Center, CY Right of Way, Dick Cheney Federal Building, First & Center Building, First Interstate Bank Building, Flying J Travel Center, Homesteader Plaza, Interstate 25 Overpass, Mills Eagle, Natrona Country Courthouse, Water towers, Welcome to Casper WyoCity sign, Wells Fargo Bank.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: западный Yellowstone Highway подходит к городу через открытый склон.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q223177",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Casper_W_Yellowstone_Hwy.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Casper",
     "findInGame": "Найди Casper на карте мира (дополнение Wyoming). Для ориентира используй дороги I-25, I-25 Bus., US 20, US 20 Bus., US 26, US 26 Bus., US 87, US 87 Bus., WYO 220, WYO 258.",
-    "lookFor": "Проверь в игре следующие ориентиры: Cable Tool Drilling Rig, Casper Business Center, Center Street Underpass, Central Wyoming Counseling Center, CY Right of Way, Dick Cheney Federal Building, First & Center Building, First Interstate Bank Building, Flying J Travel Center, Homesteader Plaza, Interstate 25 Overpass, Mills Eagle, Natrona Country Courthouse, Water towers, Welcome to Casper WyoCity sign, Wells Fargo Bank. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Каспер — город, центр округа Натрона, Вайоминг, США.",
+    "lookFor": "Сравни переход открытого ландшафта к застройке.",
+    "realStory": "Город в долине Северного Платта; снимок показывает реку и горный фон.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Casper",
     "realSource": "https://commons.wikimedia.org/wiki/File:Casperskyline.jpg",
     "realAuthor": "Adbay\n\nOriginal uploader was Adbay at en.wikipedia",
@@ -27449,7 +27504,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Improved skyline image of Casper Wyoming",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0495",
@@ -27526,7 +27596,7 @@ const places = [
   },
   {
     "id": "ig-c0497",
-    "title": "Chadron",
+    "title": "Шадрон — городские улицы",
     "game": "American Truck Simulator",
     "city": "Шадрон",
     "country": "США",
@@ -27540,29 +27610,43 @@ const places = [
     "pic": "ig-c0497-wiki-game",
     "gallery": "",
     "realPic": "ref-real-9fc5c3f281232f",
-    "photoMode": "Отдельно",
-    "desc": "Chadron — локация дорожной сети American Truck Simulator в дополнении Nebraska. Через игровую карту города проходят маршруты US 20, US 385. В описании игровой локации отмечены ориентиры: 231/241 E 3rd Street, Chadron Volunteer Fire Department, St. Patrick's Catholic Church, U.S. Post Office, Welcome to Chadron signs.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: uS 20 через невысокий центр.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q955662",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:NE_US_20_Chadron.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Chadron",
     "findInGame": "Найди Chadron на карте мира (дополнение Nebraska). Для ориентира используй дороги US 20, US 385.",
-    "lookFor": "Проверь в игре следующие ориентиры: 231/241 E 3rd Street, Chadron Volunteer Fire Department, St. Patrick's Catholic Church, U.S. Post Office, Welcome to Chadron signs. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Шадрон — город, центр округа Дос, Небраска, США.",
+    "lookFor": "Сравни масштаб улиц и коммерческих зданий.",
+    "realStory": "Исторические кирпичные фасады торгового квартала Main Street.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Chadron",
     "realSource": "https://commons.wikimedia.org/wiki/File:Chadron,_Nebraska_200-odd_Main.jpg",
     "realAuthor": "Ammodramus",
     "licenseName": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "realCaption": "West (odd-numbered) side of 200 block of Main Street in Chadron, Nebraska.  The block is part of the Chadron Commercial Historic District, which is listed in theNational Register of Historic Places.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0498",
@@ -27835,7 +27919,7 @@ const places = [
   },
   {
     "id": "ig-c0504",
-    "title": "Cody",
+    "title": "Коди — город среди гор Вайоминга",
     "game": "American Truck Simulator",
     "city": "Коди",
     "country": "США",
@@ -27849,21 +27933,20 @@ const places = [
     "pic": "ig-c0504-wiki-game",
     "gallery": "",
     "realPic": "ref-real-553602b72c09d6",
-    "photoMode": "Отдельно",
-    "desc": "Cody — локация дорожной сети American Truck Simulator в дополнении Wyoming ({{Update|ATS|1.45}}). Через игровую карту города проходят маршруты US 14, US 16, US 20, WYO 120. В описании игровой локации отмечены ориентиры: Best Western Premier Ivy Inn & Suites, Big Horn Federal Savings Bank, Buffalo Bill Center of the West, Buffalo Bill's Irma Hotel & Restaurant, Pinnacle Bank, Ponderosa Campground, Sheridan Building, Spike Vannoy Field, Stampede Park, West Park Hospital, Wyoming Veterans Memorial Park, Yellowstone Gift Shop.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: широкая дорога среди сухого открытого ландшафта.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q916603",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Cody_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Cody",
-    "findInGame": "Найди Cody на карте мира (дополнение Wyoming ({{Update|ATS|1.45}})). Для ориентира используй дороги US 14, US 16, US 20, WYO 120.",
-    "lookFor": "Проверь в игре следующие ориентиры: Best Western Premier Ivy Inn & Suites, Big Horn Federal Savings Bank, Buffalo Bill Center of the West, Buffalo Bill's Irma Hotel & Restaurant, Pinnacle Bank, Ponderosa Campground, Sheridan Building, Spike Vannoy Field, Stampede Park, West Park Hospital, Wyoming Veterans Memorial Park, Yellowstone Gift Shop. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Коди — город, центр округа Парк, Вайоминг, США.",
+    "findInGame": "Найди Cody на карте мира (дополнение Wyoming). Для ориентира используй дороги US 14, US 16, US 20, WYO 120.",
+    "lookFor": "Сравни открытость долины и линию гор.",
+    "realStory": "Центр округа Парк на пути к Йеллоустону; фото показывает горный пояс вокруг долины.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Cody",
     "realSource": "https://commons.wikimedia.org/wiki/File:Cody,_Wyoming.jpg",
     "realAuthor": "Xerim",
@@ -27871,7 +27954,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Cody, Wyoming",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0505",
@@ -27955,7 +28053,7 @@ const places = [
   },
   {
     "id": "ig-c0507",
-    "title": "Colorado Springs",
+    "title": "Колорадо-Спрингс — город у Скалистых гор",
     "game": "American Truck Simulator",
     "city": "Колорадо-Спрингс",
     "country": "США",
@@ -27969,15 +28067,14 @@ const places = [
     "pic": "ig-c0507-wiki-game",
     "gallery": "",
     "realPic": "ref-real-1729edd0f0c949",
-    "photoMode": "Отдельно",
-    "desc": "Colorado Springs — локация дорожной сети American Truck Simulator в дополнении Colorado. Через игровую карту города проходят маршруты I-25, US 24, CO 21. В описании игровой локации отмечены ориентиры: Alamo Corporate Center, America the Beautiful Park, Audubon Medical Campus, Colorado Square, Cripple Creek & Victor Gold Mine, Donald G. Stratton Bridge, FirstBank Building, Garden of the Gods, Hilton Garden Inn Colorado Springs Downtown, Martin Drake Power Plant, Pikes Peak Center for the Performing Arts, Plaza of the Rockies, St. Mary's Cathedral, The Airplane Restaurant, The Antlers, A Wyndham Hotel, UMB Bank Building, U.S. Olympic Committee mural, Wells Fargo Tower.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: подъезд среди кварталов и зелёных участков.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q49258",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Colorado_Springs_view_1.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Colorado_Springs",
@@ -27987,11 +28084,26 @@ const places = [
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "findInGame": "Найди Colorado Springs на карте мира (дополнение Colorado). Для ориентира используй дороги I-25, US 24, CO 21.",
-    "lookFor": "Проверь в игре следующие ориентиры: Alamo Corporate Center, America the Beautiful Park, Audubon Medical Campus, Colorado Square, Cripple Creek & Victor Gold Mine, Donald G. Stratton Bridge, FirstBank Building, Garden of the Gods, Hilton Garden Inn Colorado Springs Downtown, Martin Drake Power Plant, Pikes Peak Center for the Performing Arts, Plaza of the Rockies, St. Mary's Cathedral, The Airplane Restaurant, The Antlers, A Wyndham Hotel, UMB Bank Building, U.S. Olympic Committee mural, Wells Fargo Tower. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Колорадо-Спрингс — город, центр округа Эль-Пасо, Колорадо, США.",
+    "lookFor": "Сравни высоту застройки, зелень и горный фон.",
+    "realStory": "Город у восточного подножия Скалистых гор; плотный центр на фоне склонов.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Colorado_Springs",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0508",
@@ -28946,7 +29058,7 @@ const places = [
   },
   {
     "id": "ig-c0531",
-    "title": "Emporia",
+    "title": "Эмпория — городской дорожный коридор",
     "game": "American Truck Simulator",
     "city": "Эмпория",
     "country": "США",
@@ -28960,21 +29072,20 @@ const places = [
     "pic": "ig-c0531-wiki-game",
     "gallery": "",
     "realPic": "ref-real-26600a468bff81",
-    "photoMode": "Отдельно",
-    "desc": "Emporia — локация дорожной сети American Truck Simulator в дополнении Kansas. Через игровую карту города проходят маршруты I-35, I-335, US 50. В описании игровой локации отмечены ориентиры: Clint Bowyer Community Building, Emporia Proud sign, Emporia RV Park & Campground, Emporia Water Tower, Emporia Welcome sign, Lyon County State Bank, Prairie Passage Stone Sculpture Garden.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: широкая дорога с небольшими коммерческими зданиями.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q1583523",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Emporia_view_1.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Mylemium1060",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Emporia",
     "findInGame": "Найди Emporia на карте мира (дополнение Kansas). Для ориентира используй дороги I-35, I-335, US 50.",
-    "lookFor": "Проверь в игре следующие ориентиры: Clint Bowyer Community Building, Emporia Proud sign, Emporia RV Park & Campground, Emporia Water Tower, Emporia Welcome sign, Lyon County State Bank, Prairie Passage Stone Sculpture Garden. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Эмпория — город, центр округа Лайон, Канзас, США.",
+    "lookFor": "Сравни размеры зданий и организация улиц.",
+    "realStory": "Центр округа Лайон; фото делового района с магазинами и парковкой.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Emporia",
     "realSource": "https://commons.wikimedia.org/wiki/File:Downtown_Emporia,_KS.JPG",
     "realAuthor": "Ethan James Scherrer",
@@ -28982,7 +29093,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Downtown Emporia, KS",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0532",
@@ -29026,7 +29152,7 @@ const places = [
   },
   {
     "id": "ig-c0533",
-    "title": "Eugene",
+    "title": "Юджин — долина Уилламетт",
     "game": "American Truck Simulator",
     "city": "Юджин",
     "country": "США",
@@ -29040,21 +29166,20 @@ const places = [
     "pic": "ig-c0533-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bebcb27dd43206",
-    "photoMode": "Отдельно",
-    "desc": "Eugene — локация дорожной сети American Truck Simulator в дополнении Oregon. Через игровую карту города проходят маршруты I-5, I-105, OR 99, OR 126, OR 569. В описании игровой локации отмечены ориентиры: Candlewood Suites Eugene Springfield, Flame, I-5 Gateway Pedestrian Bridge, Kalapuya Sculpture, Oregon Community Credit Union, The Ten Coburg.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: мост и зелёный речной коридор.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q171224",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:AjmeugeneskylineriverORE.jpg",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Eugene",
     "findInGame": "Найди Eugene на карте мира (дополнение Oregon). Для ориентира используй дороги I-5, I-105, OR 99, OR 126, OR 569.",
-    "lookFor": "Проверь в игре следующие ориентиры: Candlewood Suites Eugene Springfield, Flame, I-5 Gateway Pedestrian Bridge, Kalapuya Sculpture, Oregon Community Credit Union, The Ten Coburg. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Юджин — город, центр округа Лейн, Орегон, США.",
+    "lookFor": "Сравни характер зелёной долины.",
+    "realStory": "Панорама города с холма Skinner Butte, лесистый горизонт.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Eugene",
     "realSource": "https://commons.wikimedia.org/wiki/File:Eugene_panorama.jpg",
     "realAuthor": "Ljmajer",
@@ -29062,7 +29187,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Panorama of Eugene, Lane County, Oregon, USA. Taken from Skinner Butte, with Spencer Butte on the horizon.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0534",
@@ -29106,7 +29246,7 @@ const places = [
   },
   {
     "id": "ig-c0535",
-    "title": "Evanston",
+    "title": "Эванстон — подъезд по I-80",
     "game": "American Truck Simulator",
     "city": "Эванстон",
     "country": "США",
@@ -29120,21 +29260,20 @@ const places = [
     "pic": "ig-c0535-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2bafd39a9040a4",
-    "photoMode": "Отдельно",
-    "desc": "Evanston — локация дорожной сети American Truck Simulator в дополнении Wyoming. Через игровую карту города проходят маршруты I-80, I-80 BL, US 189, US 189 Bus., WYO 89, WYO 150. В описании игровой локации отмечены ориентиры: Bear Paw Trailhead sign, Bear River State Park sign, Davis Middle School, Don Pedro's Family Mexican Restaurant, Flying J Travel Center, Hampton Inn Evanston, Historic Depot Square, Old Town Hall, Pilot Travel Center, Tumblin Tumbleweeds, Uinta County Fairgrounds, Uinta County Museum, Welcome to Evanston sign, Wells Fargo Tower, Wyoming Buffalo.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: дорога у города между открытыми склонами.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q871241",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Evanston_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Evanston",
     "findInGame": "Найди Evanston на карте мира (дополнение Wyoming). Для ориентира используй дороги I-80, I-80 BL, US 189, US 189 Bus., WYO 89, WYO 150.",
-    "lookFor": "Проверь в игре следующие ориентиры: Bear Paw Trailhead sign, Bear River State Park sign, Davis Middle School, Don Pedro's Family Mexican Restaurant, Flying J Travel Center, Hampton Inn Evanston, Historic Depot Square, Old Town Hall, Pilot Travel Center, Tumblin Tumbleweeds, Uinta County Fairgrounds, Uinta County Museum, Welcome to Evanston sign, Wells Fargo Tower, Wyoming Buffalo. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Эванстон — город, центр округа Уинта, Вайоминг, США.",
+    "lookFor": "Сравни переход от открытого ландшафта к домам.",
+    "realStory": "Панорама Эванстона с трассой I-80 и кварталами на фоне холмов.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Evanston",
     "realSource": "https://commons.wikimedia.org/wiki/File:Evanstonpan.jpg",
     "realAuthor": "Milonica",
@@ -29142,7 +29281,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "A panorama looking north into Evanston. Downtown is in the center of the picture, above Interstate 80. This picture was taken originally on 35mm film and scanned. The lines in the image (from stitching the pictures together) have been blurred out.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0536",
@@ -29764,7 +29918,7 @@ const places = [
   },
   {
     "id": "ig-c0550",
-    "title": "Gillette",
+    "title": "Джиллетт — город на открытой равнине",
     "game": "American Truck Simulator",
     "city": "Джиллетт",
     "country": "США",
@@ -29778,29 +29932,43 @@ const places = [
     "pic": "ig-c0550-wiki-game",
     "gallery": "",
     "realPic": "ref-real-75d860dce34980",
-    "photoMode": "Отдельно",
-    "desc": "Gillette — локация дорожной сети American Truck Simulator в дополнении Wyoming. Через игровую карту города проходят маршруты I-90, I-90 BL, US 14, US 16, WYO 50, WYO 51, WYO 59. В описании игровой локации отмечены ориентиры: American Radio & Hi-Fi, Campbell Country Fire Department, Campbell Country Industrial, Campbell Country Rockpile Museum, First Interstate Bank Building, Flying J Travel Center, Frontier Auto Museum, Gillette Port of Entry, Jose Contemplating the Mystery of the Universe, Lasting Legacy Park, Looking Over the Remuda, Stocktrail Elementary School, Welcome to Gillette signs.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: дорога к низкой застройке через просторный ландшафт.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q919040",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Gillette_US_14_US_16_WYO_59_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Gillette",
     "findInGame": "Найди Gillette на карте мира (дополнение Wyoming). Для ориентира используй дороги I-90, I-90 BL, US 14, US 16, WYO 50, WYO 51, WYO 59.",
-    "lookFor": "Проверь в игре следующие ориентиры: American Radio & Hi-Fi, Campbell Country Fire Department, Campbell Country Industrial, Campbell Country Rockpile Museum, First Interstate Bank Building, Flying J Travel Center, Frontier Auto Museum, Gillette Port of Entry, Jose Contemplating the Mystery of the Universe, Lasting Legacy Park, Looking Over the Remuda, Stocktrail Elementary School, Welcome to Gillette signs. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Джиллетт, Wyoming — город. Местоположение: Джиллетт, США.",
+    "lookFor": "Сравни пологие склоны и расстояния между кварталами.",
+    "realStory": "Фото с Overlook Park показывает рассеянные дома среди холмов.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Gillette",
     "realSource": "https://commons.wikimedia.org/wiki/File:Gillette,_Wyoming_seen_from_Overlook_Park.jpg",
     "realAuthor": "Mr. Satterly",
     "licenseName": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "realCaption": "Gillette, Wyoming seen from Overlook Park.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0551",
@@ -29938,7 +30106,7 @@ const places = [
   },
   {
     "id": "ig-c0554",
-    "title": "Grand Coulee",
+    "title": "Гранд-Кули — город среди скал",
     "game": "American Truck Simulator",
     "city": "Гранд Кули",
     "country": "США",
@@ -29952,21 +30120,20 @@ const places = [
     "pic": "ig-c0554-wiki-game",
     "gallery": "",
     "realPic": "ref-real-758458fee8439f",
-    "photoMode": "Отдельно",
-    "desc": "Grand Coulee — локация дорожной сети American Truck Simulator в дополнении Washington. В описании игровой локации отмечены ориентиры: Grand Coulee Bridge, Grand Coulee Dam, Grand Coulee Dam Visitor Center.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: застройка у крутых каменистых склонов.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q1508192",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ajmatscouleedam_town.jpg",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Grand_Coulee",
     "findInGame": "Найди Grand Coulee на карте мира (дополнение Washington). Сверь название на карте и выбери городской участок дороги.",
-    "lookFor": "Проверь в игре следующие ориентиры: Grand Coulee Bridge, Grand Coulee Dam, Grand Coulee Dam Visitor Center. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Гранд Кули, Washington — город. Местоположение: Гранд Кули, США.",
+    "lookFor": "Сравни склоны за домами и компактность застройки.",
+    "realStory": "Улица небольшого города в засушливой части штата Вашингтон.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Grand_Coulee",
     "realSource": "https://commons.wikimedia.org/wiki/File:Grand_Coulee,_WA_%E2%80%94_Main_Street.jpg",
     "realAuthor": "Steven Pavlov",
@@ -29974,7 +30141,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Grand Coulee, Washington",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0555",
@@ -30126,7 +30308,7 @@ const places = [
   },
   {
     "id": "ig-c0558",
-    "title": "Great Falls",
+    "title": "Грейт-Фолс — подъезд к городу",
     "game": "American Truck Simulator",
     "city": "Грейт-Фолс",
     "country": "США",
@@ -30140,21 +30322,20 @@ const places = [
     "pic": "ig-c0558-wiki-game",
     "gallery": "",
     "realPic": "ref-real-10006cccd0c7db",
-    "photoMode": "Отдельно",
-    "desc": "Great Falls — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты I-15, I-15 Bus., US 87, US 87 Byp., US 89, MT 3, MT 200. В описании игровой локации отмечены ориентиры: Black Eagle Dam, Cascade Country Sheriff's Office & Adult Detention Center, Chicago, Milwaukee, and St. Paul Passenger Depot, First Presbyterian Church, Gore Hill Water Tower, Great Falls International Airport, Horizon Credit Union, Malmstrom Air Force Base & Montana Air National Guard, Montana Air National Guard Headquarters, Montana Flour Mills, Montana Veterans Memorial, Our Savior's Lutheran Church, Paris Gibson Square Museum of Art, Pilot Town Pump Travel Center, Ninth Street Bridge, Welcome to Great Falls signs.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: широкая дорога с зелёными полосами.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q466190",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Great_Falls_10th_Ave.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Great_Falls",
     "findInGame": "Найди Great Falls на карте мира (дополнение Montana). Для ориентира используй дороги I-15, I-15 Bus., US 87, US 87 Byp., US 89, MT 3, MT 200.",
-    "lookFor": "Проверь в игре следующие ориентиры: Black Eagle Dam, Cascade Country Sheriff's Office & Adult Detention Center, Chicago, Milwaukee, and St. Paul Passenger Depot, First Presbyterian Church, Gore Hill Water Tower, Great Falls International Airport, Horizon Credit Union, Malmstrom Air Force Base & Montana Air National Guard, Montana Air National Guard Headquarters, Montana Flour Mills, Montana Veterans Memorial, Our Savior's Lutheran Church, Paris Gibson Square Museum of Art, Pilot Town Pump Travel Center, Ninth Street Bridge, Welcome to Great Falls signs. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Грейт-Фолс — город, центр округа Каскейд, Монтана, США.",
+    "lookFor": "Сравни устройство подъезда и городской горизонт.",
+    "realStory": "Реальный город виден с I-15, внизу — подъездная трасса.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Great_Falls",
     "realSource": "https://commons.wikimedia.org/wiki/File:Panorama_Great_Falls.JPG",
     "realAuthor": "Montanabw",
@@ -30162,7 +30343,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Overview of Great Falls, Montana as seen from Interstate 15",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0559",
@@ -30347,7 +30543,7 @@ const places = [
   },
   {
     "id": "ig-c0563",
-    "title": "Helena",
+    "title": "Хелена — столица Монтаны",
     "game": "American Truck Simulator",
     "city": "Хелена",
     "country": "США",
@@ -30361,29 +30557,43 @@ const places = [
     "pic": "ig-c0563-wiki-game",
     "gallery": "",
     "realPic": "ref-real-ffcd14f33ec641",
-    "photoMode": "Отдельно",
-    "desc": "Helena — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты I-15, I-15 Bus., US 12, US 287. В описании игровой локации отмечены ориентиры: AAA Helena Branch, Bank of the Rockies, First Community Bank, Helena Regional Airport, Monroe's High Country Travel Plaza, Montana Department of Transportation, Montana State Capitol, Welcome to Helena sign.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: 11th Avenue ведёт к невысоким кварталам.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q38733",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Helena_11th_Ave.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Helena",
     "findInGame": "Найди Helena на карте мира (дополнение Montana). Для ориентира используй дороги I-15, I-15 Bus., US 12, US 287.",
-    "lookFor": "Проверь в игре следующие ориентиры: AAA Helena Branch, Bank of the Rockies, First Community Bank, Helena Regional Airport, Monroe's High Country Travel Plaza, Montana Department of Transportation, Montana State Capitol, Welcome to Helena sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Хелена — столица штата Монтана, США.",
+    "lookFor": "Сравни масштаб кварталов и природное окружение.",
+    "realStory": "Столица Монтаны; панорама 2006 года охватывает долину и дальние горы.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Helena",
     "realSource": "https://commons.wikimedia.org/wiki/File:Helena_Montana_2006.jpg",
     "realAuthor": "RTC at English Wikipedia",
     "licenseName": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "realCaption": "Photo of Helena, Montana with similar view to that in the 1870 photo, to show changes since then to 2006.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0564",
@@ -31121,7 +31331,7 @@ const places = [
   },
   {
     "id": "ig-c0582",
-    "title": "Kalispell",
+    "title": "Калиспелл — долина Флатхед",
     "game": "American Truck Simulator",
     "city": "Калиспелл",
     "country": "США",
@@ -31135,21 +31345,20 @@ const places = [
     "pic": "ig-c0582-wiki-game",
     "gallery": "",
     "realPic": "ref-real-f2b225d0f1e115",
-    "photoMode": "Отдельно",
-    "desc": "Kalispell — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты US 2, US 93, US 93 Alt.. В описании игровой локации отмечены ориентиры: Bethlehem Lutheran Church, First Interstate Bank, First Presbyterian Church, Flathead County Courthouse, Flathead County Justice Center, Flathead County Veterans Memorial, Glacier Bank, Glacier Park International Airport, Historic Downtown sign, Pilot Town Pump Travel Center, Powder Horn Trading Co., St. Richard's Catholic Church, Town Pump Travel Center.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: торговые зоны и зелёные обочины вдоль городской дороги.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q853175",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Kalispell_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Kalispell",
-    "findInGame": "Найди Kalispell на карте мира (дополнение Montana). Для ориентира используй дороги US 2, US 93, US 93 Alt..",
-    "lookFor": "Проверь в игре следующие ориентиры: Bethlehem Lutheran Church, First Interstate Bank, First Presbyterian Church, Flathead County Courthouse, Flathead County Justice Center, Flathead County Veterans Memorial, Glacier Bank, Glacier Park International Airport, Historic Downtown sign, Pilot Town Pump Travel Center, Powder Horn Trading Co., St. Richard's Catholic Church, Town Pump Travel Center. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Калиспелл, Montana — реальное место в регионе Калиспелл, США. Источник содержит географическую привязку объекта.",
+    "findInGame": "Найди Kalispell на карте мира (дополнение Montana). Для ориентира используй дороги US 2, US 93, US 93 Alt.",
+    "lookFor": "Сравни низкую застройку и горный горизонт.",
+    "realStory": "Фото из Lone Pine State Park показывает долину Флатхед и дальние горы парка Глейшер.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Kalispell",
     "realSource": "https://commons.wikimedia.org/wiki/File:Kalispell_MT_looking_toward_Glacier_National_Park_from_Lone_Pine_State_Park_January_27_2010.JPG",
     "realAuthor": "User: Dan Petesch",
@@ -31157,7 +31366,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Kalispell, Montana taken from Lone Pine State Park looking NE across the Flathead Valley to the peaks inside Glacier National Park",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0583",
@@ -31288,7 +31512,7 @@ const places = [
   },
   {
     "id": "ig-c0586",
-    "title": "Ketchum",
+    "title": "Кетчум — горный курорт",
     "game": "American Truck Simulator",
     "city": "Кетчум",
     "country": "США",
@@ -31302,21 +31526,20 @@ const places = [
     "pic": "ig-c0586-wiki-game",
     "gallery": "",
     "realPic": "ref-real-8dc1e43d5b562a",
-    "photoMode": "Отдельно",
-    "desc": "Ketchum — локация дорожной сети American Truck Simulator в дополнении Idaho. В описании игровой локации отмечены ориентиры: El Niño, Ketchum Substation, Lift Tower Lodge, Silver Creek Outfitters, St. Thomas Episcopal Church, Sun Valley Resort, Sun Valley Visitor Center, Welcome to Ketchum sign.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: перекрёсток у горного склона.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q1519069",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ketchum_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Ketchum",
     "findInGame": "Найди Ketchum на карте мира (дополнение Idaho). Сверь название на карте и выбери городской участок дороги.",
-    "lookFor": "Проверь в игре следующие ориентиры: El Niño, Ketchum Substation, Lift Tower Lodge, Silver Creek Outfitters, St. Thomas Episcopal Church, Sun Valley Resort, Sun Valley Visitor Center, Welcome to Ketchum sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Кетчум, Idaho — город. Местоположение: Кетчум, США.",
+    "lookFor": "Сравни близость крутых склонов к городской улице.",
+    "realStory": "Снимок с Sun Valley Road в сторону горнолыжного района Bald Mountain.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Ketchum",
     "realSource": "https://commons.wikimedia.org/wiki/File:Bald-Mountain-Sun-Valley-Rd.jpg",
     "realAuthor": "Stephen Marks - (WT-en) StephenM at English Wikivoyage",
@@ -31324,7 +31547,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Sun Valley's Bald Mountain ski area as seen from Sun Valley Road in Ketchum, Idaho. Photo by Stephen Marks 09/2007",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0587",
@@ -31422,7 +31660,7 @@ const places = [
   },
   {
     "id": "ig-c0589",
-    "title": "Klamath Falls",
+    "title": "Кламат-Фолс — город в горной котловине",
     "game": "American Truck Simulator",
     "city": "Кламат Фолс",
     "country": "США",
@@ -31436,15 +31674,14 @@ const places = [
     "pic": "ig-c0589-wiki-game",
     "gallery": "",
     "realPic": "ref-real-4a44c0e53773a2",
-    "photoMode": "Отдельно",
-    "desc": "Klamath Falls — локация дорожной сети American Truck Simulator в дополнении Oregon. Через игровую карту города проходят маршруты US 97, US 97 Bus., OR 39, OR 140. В описании игровой локации отмечены ориентиры: Klamath Surgery Center, Pelican Cinema, Welcome to Klamath Falls sign.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: развязки и мосты среди открытой долины.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Klamath_Falls%2C_Oregon",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:AjmklamathfallsbridgesOR.jpg",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Klamath_Falls",
@@ -31454,11 +31691,26 @@ const places = [
     "licenseName": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "findInGame": "Найди Klamath Falls на карте мира (дополнение Oregon). Для ориентира используй дороги US 97, US 97 Bus., OR 39, OR 140.",
-    "lookFor": "Проверь в игре следующие ориентиры: Klamath Surgery Center, Pelican Cinema, Welcome to Klamath Falls sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Кламат Фолс, Oregon — город. Местоположение: Кламат Фолс, США.",
+    "lookFor": "Сравни рельеф и открытые участки.",
+    "realStory": "Панорамный вид города с окружающими водоёмами и горным фоном.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Klamath_Falls",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0590",
@@ -31770,7 +32022,7 @@ const places = [
   },
   {
     "id": "ig-c0597",
-    "title": "Las Cruces",
+    "title": "Лас-Крусес — город у Органских гор",
     "game": "American Truck Simulator",
     "city": "Лас-Крусес",
     "country": "США",
@@ -31784,21 +32036,20 @@ const places = [
     "pic": "ig-c0597-wiki-game",
     "gallery": "",
     "realPic": "ref-real-aa6b46f96e6516",
-    "photoMode": "Отдельно",
-    "desc": "Las Cruces — локация дорожной сети American Truck Simulator в дополнении New Mexico. Через игровую карту города проходят маршруты I-10, I-25, US 70, US 85, US 180, NM 292. В описании игровой локации отмечены ориентиры: Agua Fria, City of Las Cruces City Hall, Emmanuel Lutheran Church, La Entrada, Las Cruces Scenic Overlook Rest Area, Recycled Roadrunner Sculpture, Third Judicial District Court, Thomas Branigan Memorial Library.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: невысокая застройка среди широких дорог.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q33264",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ats_lascruces_ajmdowntown.jpg",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Las_Cruces",
     "findInGame": "Найди Las Cruces на карте мира (дополнение New Mexico). Для ориентира используй дороги I-10, I-25, US 70, US 85, US 180, NM 292.",
-    "lookFor": "Проверь в игре следующие ориентиры: Agua Fria, City of Las Cruces City Hall, Emmanuel Lutheran Church, La Entrada, Las Cruces Scenic Overlook Rest Area, Recycled Roadrunner Sculpture, Third Judicial District Court, Thomas Branigan Memorial Library. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Лас-Крусес — город, центр округа Донья-Ана, Нью-Мексико, США.",
+    "lookFor": "Сравни сухой ландшафт и городской горизонт.",
+    "realStory": "Город у массива Organ Mountains в южной части Нью-Мексико.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Las_Cruces",
     "realSource": "https://commons.wikimedia.org/wiki/File:City_of_Las_Cruces.jpg",
     "realAuthor": "Jpawela",
@@ -31806,7 +32057,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "View of Las Cruces, NM with the Organ Mountains National Monument.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0598",
@@ -32652,7 +32918,7 @@ const places = [
   },
   {
     "id": "ig-c0617",
-    "title": "Medford",
+    "title": "Медфорд — город в долине Рог",
     "game": "American Truck Simulator",
     "city": "Медфорд",
     "country": "США",
@@ -32666,21 +32932,20 @@ const places = [
     "pic": "ig-c0617-wiki-game",
     "gallery": "",
     "realPic": "ref-real-3258b17d5eb8f4",
-    "photoMode": "Отдельно",
-    "desc": "Medford — локация дорожной сети American Truck Simulator в дополнении Oregon. Через игровую карту города проходят маршруты I-5, OR 62, OR 99, OR 140. В описании игровой локации отмечены ориентиры: Black Rock Coffee Bar, Rogue Valley Family Fun Center, Veterans Memorial Park, Witham Truck Stop.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: торговые кварталы и широкая дорожная сеть.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q836663",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:AjmdowntownmedfordORE.jpg",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Medford",
     "findInGame": "Найди Medford на карте мира (дополнение Oregon). Для ориентира используй дороги I-5, OR 62, OR 99, OR 140.",
-    "lookFor": "Проверь в игре следующие ориентиры: Black Rock Coffee Bar, Rogue Valley Family Fun Center, Veterans Memorial Park, Witham Truck Stop. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Медфорд — город, центр округа Джексон, Орегон, США.",
+    "lookFor": "Сравни городской масштаб и пологие склоны.",
+    "realStory": "Фото с Roxy Ann Peak показывает Медфорд и долину к западу от вершины.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Medford",
     "realSource": "https://commons.wikimedia.org/wiki/File:Medford_from_Roxy_Ann.jpg",
     "realAuthor": "ZabMilenko at English Wikipedia",
@@ -32688,11 +32953,26 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Medford, Oregon, from Roxy Ann Peak, facing west",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0618",
-    "title": "Miles City",
+    "title": "Майлс-Сити — городские улицы",
     "game": "American Truck Simulator",
     "city": "Майлс-Сити",
     "country": "США",
@@ -32706,21 +32986,20 @@ const places = [
     "pic": "ig-c0618-wiki-game",
     "gallery": "",
     "realPic": "ref-real-adee2988c765ab",
-    "photoMode": "Отдельно",
-    "desc": "Miles City — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты I-94, I-94 Bus., US 12, MT 59. В описании игровой локации отмечены ориентиры: First Presbyterian Church, Fort Keogh Livestock and Range Research Laboratory sign, Miles City Water Tank, Miles City Water Tower, Pilot Town Pump Travel Center, Pine Hills Correctional Facility, Range Riders Museum sign, Steele Grit, Stevenson & Sons Funeral Home, Stockman Bank (Haynes Ave), Stockman Bank (Main St), Veterans Memorial.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: прямая улица с деревьями и небольшими домами.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q960167",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Miles_City_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Miles_City",
     "findInGame": "Найди Miles City на карте мира (дополнение Montana). Для ориентира используй дороги I-94, I-94 Bus., US 12, MT 59.",
-    "lookFor": "Проверь в игре следующие ориентиры: First Presbyterian Church, Fort Keogh Livestock and Range Research Laboratory sign, Miles City Water Tank, Miles City Water Tower, Pilot Town Pump Travel Center, Pine Hills Correctional Facility, Range Riders Museum sign, Steele Grit, Stevenson & Sons Funeral Home, Stockman Bank (Haynes Ave), Stockman Bank (Main St), Veterans Memorial. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Майлс-Сити — город, центр округа Кастер, Монтана, США.",
+    "lookFor": "Сравни дорожный профиль и невысокую застройку.",
+    "realStory": "Центральная улица реального города и водонапорные сооружения.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Miles_City",
     "realSource": "https://commons.wikimedia.org/wiki/File:Miles_city_2008.jpg",
     "realAuthor": "Larry D. Moore",
@@ -32728,11 +33007,26 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "realCaption": "Downtown Miles City, Montana, United States.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0619",
-    "title": "Missoula",
+    "title": "Мизула — город среди гор",
     "game": "American Truck Simulator",
     "city": "Мизула",
     "country": "США",
@@ -32746,15 +33040,14 @@ const places = [
     "pic": "ig-c0619-wiki-game",
     "gallery": "",
     "realPic": "ref-real-4bc824a993c1af",
-    "photoMode": "Отдельно",
-    "desc": "Missoula — локация дорожной сети American Truck Simulator в дополнении Montana. Через игровую карту города проходят маршруты I-90, I-90 Bus., US 12, US 93, S-474. В описании игровой локации отмечены ориентиры: 111 / 113 West Broadway, Data & Trade Building, Federal Building, U.S. Post Office and Courthouse, Garlington Building, Missoula County Courthouse, Missoula \"M\", Montana Lil's Casino, Reserve Street Pedestrian Bridge, Russell Smith Federal Courthouse, Stockman Bank Downtown Missoula, TA Travel Center, We Are But One Thread, Wheat Montana.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: дорога у подножия гор перед въездом в город.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Missoula%2C_Montana",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Missoula_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Missoula",
@@ -32764,11 +33057,26 @@ const places = [
     "licenseName": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "findInGame": "Найди Missoula на карте мира (дополнение Montana). Для ориентира используй дороги I-90, I-90 Bus., US 12, US 93, S-474.",
-    "lookFor": "Проверь в игре следующие ориентиры: 111 / 113 West Broadway, Data & Trade Building, Federal Building, U.S. Post Office and Courthouse, Garlington Building, Missoula County Courthouse, Missoula \"M\", Montana Lil's Casino, Reserve Street Pedestrian Bridge, Russell Smith Federal Courthouse, Stockman Bank Downtown Missoula, TA Travel Center, We Are But One Thread, Wheat Montana. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Мизула, Montana — город. Местоположение: Мизула, США.",
+    "lookFor": "Сравни границу застройки и горные гряды.",
+    "realStory": "Город занимает долину западной Монтаны; кварталы видны с высоты.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Missoula",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0620",
@@ -33089,7 +33397,7 @@ const places = [
   },
   {
     "id": "ig-c0627",
-    "title": "Montrose",
+    "title": "Монтроз — городская дорожная сеть",
     "game": "American Truck Simulator",
     "city": "Монтроз",
     "country": "США",
@@ -33103,21 +33411,20 @@ const places = [
     "pic": "ig-c0627-wiki-game",
     "gallery": "",
     "realPic": "ref-real-d3fb8cff705bb6",
-    "photoMode": "Отдельно",
-    "desc": "Montrose — локация дорожной сети American Truck Simulator в дополнении Colorado. Через игровую карту города проходят маршруты US 50, US 550. В описании игровой локации отмечены ориентиры: Bad Decision, Cedar Creek, Christ's Church of the Valley, Jimmers BBQ, La Estancia Motel, Montrose County Courthouse, Montrose Daily Press, Montrose Regional Airport, Montrose Regional Library, Montrose Travel Plaza.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: townsend Avenue вдоль открытых участков.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q994436",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Montrose_Townsend_Ave_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Montrose",
     "findInGame": "Найди Montrose на карте мира (дополнение Colorado). Для ориентира используй дороги US 50, US 550.",
-    "lookFor": "Проверь в игре следующие ориентиры: Bad Decision, Cedar Creek, Christ's Church of the Valley, Jimmers BBQ, La Estancia Motel, Montrose County Courthouse, Montrose Daily Press, Montrose Regional Airport, Montrose Regional Library, Montrose Travel Plaza. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Монтроз, Colorado — город. Местоположение: Монтроз, США.",
+    "lookFor": "Сравни масштаб улиц и характер зданий.",
+    "realStory": "Реальная Main Street с исторической коммерческой застройкой.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Montrose",
     "realSource": "https://commons.wikimedia.org/wiki/File:MontroseMain-1.jpg",
     "realAuthor": "Felipecbg at English Wikipedia",
@@ -33125,7 +33432,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
     "realCaption": "Main Street - Montrose, Colorado\nAuthor: Felipe Galoppini",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0628",
@@ -33304,7 +33626,7 @@ const places = [
   },
   {
     "id": "ig-c0632",
-    "title": "Nogales",
+    "title": "Ногалес — приграничный город",
     "game": "American Truck Simulator",
     "city": "Ногалес",
     "country": "США",
@@ -33318,21 +33640,20 @@ const places = [
     "pic": "ig-c0632-wiki-game",
     "gallery": "",
     "realPic": "ref-real-155fe143244858",
-    "photoMode": "Отдельно",
-    "desc": "Nogales — локация дорожной сети American Truck Simulator в дополнении Arizona. В описании игровой локации отмечены ориентиры: Pimeria Alta History Museum, Nogales-Grand Avenue Port of Entry.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: компактная застройка среди сухих холмов.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q79783",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Nogales_city_centre.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Nogales",
     "findInGame": "Найди Nogales на карте мира (дополнение Arizona). Сверь название на карте и выбери городской участок дороги.",
-    "lookFor": "Проверь в игре следующие ориентиры: Pimeria Alta History Museum, Nogales-Grand Avenue Port of Entry. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Ногалес — город, центр округа Санта-Крус, Аризона, США.",
+    "lookFor": "Сравни застройку на склонах; конкретный участок границы в игровом кадре не подтверждён.",
+    "realStory": "Вид со стороны Аризоны на два города по обе стороны границы.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Nogales",
     "realSource": "https://commons.wikimedia.org/wiki/File:Nogales.jpg",
     "realAuthor": "Salvador Vitanza",
@@ -33340,7 +33661,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
     "realCaption": "View of Nogales, Arizona/Sonora — from Arizona. \n\nThe fence dividing Arizona and Mexico is visible in center of photo.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0633",
@@ -34344,7 +34680,7 @@ const places = [
   },
   {
     "id": "ig-c0656",
-    "title": "Port Angeles",
+    "title": "Порт-Анджелес — прибрежная городская территория",
     "game": "American Truck Simulator",
     "city": "Порт-Анджелес",
     "country": "США",
@@ -34358,29 +34694,43 @@ const places = [
     "pic": "ig-c0656-wiki-game",
     "gallery": "",
     "realPic": "ref-real-e434b1e3f3f485",
-    "photoMode": "Отдельно",
-    "desc": "Port Angeles — локация дорожной сети American Truck Simulator в дополнении Washington. В описании игровой локации отмечены ориентиры: Clallam County Courthouse, Conrad Dyar Memorial Fountain, Gateway Transit Center, Jefferson Elementary School, Masonic Temple, McKinley Paper Company, Port Angeles Port Log Yard, Port Angeles Wharf, Sluicing the Hogback, U.S. Coast Guard Air Station Port Angeles.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: дорога через город на фоне гор.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q852584",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Port_Angeles_view.png",
     "credit": "American Truck Simulator · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Port_Angeles",
     "findInGame": "Найди Port Angeles на карте мира (дополнение Washington). Сверь название на карте и выбери городской участок дороги.",
-    "lookFor": "Проверь в игре следующие ориентиры: Clallam County Courthouse, Conrad Dyar Memorial Fountain, Gateway Transit Center, Jefferson Elementary School, Masonic Temple, McKinley Paper Company, Port Angeles Port Log Yard, Port Angeles Wharf, Sluicing the Hogback, U.S. Coast Guard Air Station Port Angeles. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Порт-Анджелес — город в штате Вашингтон (США).",
+    "lookFor": "Сравни силуэт гор и масштаб кварталов; сухопутный и морской ракурсы.",
+    "realStory": "Фото с парома: набережная, город и горы Олимпик.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Port_Angeles",
     "realSource": "https://commons.wikimedia.org/wiki/File:Portangeles_washington.jpg",
     "realAuthor": "own work",
     "licenseName": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "realCaption": "port angeles, washington, usa. as seen from the ferry",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0657",
@@ -34746,7 +35096,7 @@ const places = [
   },
   {
     "id": "ig-c0665",
-    "title": "Rawlins",
+    "title": "Роулинс — городские перекрёстки",
     "game": "American Truck Simulator",
     "city": "Роулинс",
     "country": "США",
@@ -34760,17 +35110,16 @@ const places = [
     "pic": "ig-c0665-wiki-game",
     "gallery": "",
     "realPic": "ref-real-849ccd4fab910f",
-    "photoMode": "Отдельно",
-    "desc": "Rawlins — локация дорожной сети American Truck Simulator в дополнении Wyoming. Через игровую карту города проходят маршруты I-80, I-80 BL, US 30, US 30 Bus., US 287, US 287 Byp., WYO 789. В описании игровой локации отмечены ориентиры: A & B Surplus, Carbon County Courthouse, Carbon County Higher Education Center, Consumers Gasoline Co., Flying J Travel Center, R hillside letter, Rawlins Municipal Airport, Sinclair Refinery, St. Joseph's Catholic Church, Stinker Travel Plaza, Strand Theatre, The Keg Spirits & Saloon, Victory Baptist Church, Welcome to Rawlins Wyoming sign, Wyoming Frontier Prison Museum.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: east Cedar Street в открытой части города.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q958137",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: A & B Surplus, Carbon County Courthouse, Carbon County Higher Education Center, Consumers Gasoline Co., Flying J Travel Center, R hillside letter, Rawlins Municipal Airport, Sinclair Refinery, St. Joseph's Catholic Church, Stinker Travel Plaza, Strand Theatre, The Keg Spirits & Saloon, Victory Baptist Church, Welcome to Rawlins Wyoming sign, Wyoming Frontier Prison Museum. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Роулинс, Wyoming — город, центр округа Карбон, Вайоминг, США. Местоположение: Роулинс, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни устройство перекрёстка и сухой ландшафт.",
+    "realStory": "Перекрёсток с низкой коммерческой застройкой и светофорами.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Rawlins",
     "findInGame": "Найди Rawlins на карте мира (дополнение Wyoming). Для ориентира используй дороги I-80, I-80 BL, US 30, US 30 Bus., US 287, US 287 Byp., WYO 789.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Rawlins",
@@ -34782,7 +35131,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Rawlins_E_Cedar_St.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0666",
@@ -34826,7 +35190,7 @@ const places = [
   },
   {
     "id": "ig-c0667",
-    "title": "Reno",
+    "title": "Рино — городской силуэт",
     "game": "American Truck Simulator",
     "city": "Рено",
     "country": "США",
@@ -34840,29 +35204,43 @@ const places = [
     "pic": "ig-c0667-wiki-game",
     "gallery": "",
     "realPic": "ref-real-6f4f61b13e01ff",
-    "photoMode": "Отдельно",
-    "desc": "Reno — локация дорожной сети American Truck Simulator. Через игровую карту города проходят маршруты I-80, I-580, US 395. В описании игровой локации отмечены ориентиры: 4th Street Station, Circus Circus Reno, Eldorado Resort Casino, Harrah's Reno, Lincoln Lounge, Louis' Basque Corner, National Bowling Stadium, Nugget Casino Resort, Park Center Tower, Reno Ballroom, Reno Events Center, Reno Station, Silver Legacy Resort & Casino, The Montage Reno, Walgreens (750 North Virginia Street), Whitney Peak Hotel.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: широкая дорога направлена к зданиям центра.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://en.wikipedia.org/wiki/Reno%2C_Nevada",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "realCaption": "Reno, Nevada · фотография из Wikimedia Commons.",
     "realAuthor": "Trevor Bexon",
     "realSource": "https://commons.wikimedia.org/wiki/File:Reno,_Nevada_(16931715632).jpg",
     "licenseName": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "lookFor": "Проверь в игре следующие ориентиры: 4th Street Station, Circus Circus Reno, Eldorado Resort Casino, Harrah's Reno, Lincoln Lounge, Louis' Basque Corner, National Bowling Stadium, Nugget Casino Resort, Park Center Tower, Reno Ballroom, Reno Events Center, Reno Station, Silver Legacy Resort & Casino, The Montage Reno, Walgreens (750 North Virginia Street), Whitney Peak Hotel. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Рено, Nevada — город. Местоположение: Рено, США.",
+    "lookFor": "Сравни высокие здания центра и окружающий ландшафт.",
+    "realStory": "Город в долине реки Траки у восточных предгорий Сьерра-Невады.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Reno",
     "findInGame": "Найди Reno на карте мира. Для ориентира используй дороги I-80, I-580, US 395.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Reno",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Reno_West.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0668",
@@ -36054,7 +36432,7 @@ const places = [
   },
   {
     "id": "ig-c0695",
-    "title": "Sioux City",
+    "title": "Су-Сити — городской силуэт",
     "game": "American Truck Simulator",
     "city": "Су-Сити",
     "country": "США",
@@ -36068,29 +36446,43 @@ const places = [
     "pic": "ig-c0695-wiki-game",
     "gallery": "",
     "realPic": "ref-real-01c0a2c2cbec97",
-    "photoMode": "Отдельно",
-    "desc": "Sioux City — локация дорожной сети American Truck Simulator в дополнении Iowa. Через игровую карту города проходят маршруты I-29, I-129, US 20, US 75, US 75 Bus., US 77. В описании игровой локации отмечены ориентиры: Anderson Dance Pavilion, Hard Rock Hotel & Casino Sioux City, Ho-Chunk Centre, MidAmerican Energy Building, Sergeant Floyd Monument, Sioux City Art Center, Sioux City City Hall, Siouxland Veterans Memorial Bridge, Tyson Events Center, Wilson Trailer Company, Woodbury County Courthouse.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: транспортная развязка перед деловым центром.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q489255",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: Anderson Dance Pavilion, Hard Rock Hotel & Casino Sioux City, Ho-Chunk Centre, MidAmerican Energy Building, Sergeant Floyd Monument, Sioux City Art Center, Sioux City City Hall, Siouxland Veterans Memorial Bridge, Tyson Events Center, Wilson Trailer Company, Woodbury County Courthouse. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Су-Сити, Iowa — город в округах Вудбери (центр округа) и Плимут, Айова, США. Местоположение: Су-Сити, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни профиль центральной застройки.",
+    "realStory": "Вид со стороны Wesley Parkway, в том числе суд округа Вудбери.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Sioux_City",
     "findInGame": "Найди Sioux City на карте мира (дополнение Iowa). Для ориентира используй дороги I-29, I-129, US 20, US 75, US 75 Bus., US 77.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Sioux_City",
     "realSource": "https://commons.wikimedia.org/wiki/File:Woodbury_County_Courthouse_setting_from_WNW_1.JPG",
     "realAuthor": "Ammodramus",
     "licenseName": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "realCaption": "Downtown Sioux City, Iowa: seen from the west-northwest, across Wesley Parkway.  The building with the tall flagpole in the center of the photo is the Woodbury County Courthouse.",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Sioux_City_downtown_view.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0696",
@@ -36388,7 +36780,7 @@ const places = [
   },
   {
     "id": "ig-c0703",
-    "title": "St. George",
+    "title": "Сент-Джордж — город в красной пустыне",
     "game": "American Truck Simulator",
     "city": "Сент-Джордж",
     "country": "США",
@@ -36402,17 +36794,16 @@ const places = [
     "pic": "ig-c0703-wiki-game",
     "gallery": "",
     "realPic": "ref-real-98ae2d909bf9c5",
-    "photoMode": "Отдельно",
-    "desc": "St. George — локация дорожной сети American Truck Simulator в дополнении Utah. Через игровую карту города проходят маршруты I-15, I-15 Bus., UT-9, UT-34. В описании игровой локации отмечены ориентиры: Church of Jesus Christ of Latter-day Saints, Dixie \"D\", Dixie High School, Dixie Sugarloaf, Fifth District Courthouse, Fort Pierce Industrial Park sign, Mainstreet Plaza, Pioneer Courthouse, Southern Parkway Overpass, St. George Tabernacle, St. George Utah Temple, State Bank of Southern Utah.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: улица среди сухих красноватых холмов.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q52472",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: Church of Jesus Christ of Latter-day Saints, Dixie \"D\", Dixie High School, Dixie Sugarloaf, Fifth District Courthouse, Fort Pierce Industrial Park sign, Mainstreet Plaza, Pioneer Courthouse, Southern Parkway Overpass, St. George Tabernacle, St. George Utah Temple, State Bank of Southern Utah. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Сент-Джордж, Utah — город в Юте. Местоположение: Сент-Джордж, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни цвет грунта и открытый рельеф.",
+    "realStory": "Фото с востока показывает долину и красный песчаник.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/St._George",
     "findInGame": "Найди St. George на карте мира (дополнение Utah). Для ориентира используй дороги I-15, I-15 Bus., UT-9, UT-34.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/St._George",
@@ -36424,7 +36815,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:St._George_view_1.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0704",
@@ -36899,7 +37305,7 @@ const places = [
   },
   {
     "id": "ig-c0714",
-    "title": "Topeka",
+    "title": "Топика — городской силуэт",
     "game": "American Truck Simulator",
     "city": "Топика",
     "country": "США",
@@ -36913,17 +37319,16 @@ const places = [
     "pic": "ig-c0714-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0d471b49d91433",
-    "photoMode": "Отдельно",
-    "desc": "Topeka — локация дорожной сети American Truck Simulator в дополнении Kansas. Через игровую карту города проходят маршруты I-70, I-335, I-470, US 40, US 75, K-4. В описании игровой локации отмечены ориентиры: AT&T Building, Frank Carlson Federal Building and U.S. Courthouse, Kansas State Capitol, Madison Street Apartments, Ramada by Wyndham Topeka Downtown Hotel & Convention Center, Santa Fe Plaza, Thacher Building, Topeka Water Towers, Townsite Tower, Welcome to Topeka sign.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: дорожный коридор рядом с крупными зданиями центра.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q41057",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: AT&T Building, Frank Carlson Federal Building and U.S. Courthouse, Kansas State Capitol, Madison Street Apartments, Ramada by Wyndham Topeka Downtown Hotel & Convention Center, Santa Fe Plaza, Thacher Building, Topeka Water Towers, Townsite Tower, Welcome to Topeka sign. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Топика, Kansas — город в США, административный центр штата Канзас и округа Шони. Местоположение: Топика, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни высоту доминант и зелёные полосы между районами.",
+    "realStory": "Столица Канзаса; панорама над зелёными кварталами.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Topeka",
     "findInGame": "Найди Topeka на карте мира (дополнение Kansas). Для ориентира используй дороги I-70, I-335, I-470, US 40, US 75, K-4.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Topeka",
@@ -36935,11 +37340,26 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Topeka_view_1.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0715",
-    "title": "Truckee",
+    "title": "Траки — горный дорожный город",
     "game": "American Truck Simulator",
     "city": "Траки",
     "country": "США",
@@ -36953,19 +37373,18 @@ const places = [
     "pic": "ig-c0715-wiki-game",
     "gallery": "",
     "realPic": "ref-real-bdd7afc75106af",
-    "photoMode": "Отдельно",
-    "desc": "Truckee — локация дорожной сети American Truck Simulator. Через игровую карту города проходят маршруты I-80, CA 89, Minor road. В описании игровой локации отмечены ориентиры: 10191 Donner Pass Road, Donner Lake, Donner Summit Bridge, Gene Upshaw Memorial Tahoe Forest Cancer Center (Tahoe Forest Hospital), Kruger House, Rocking Stone Tower, Sierra Tavern Inn, Tahoe Forest Medical Offices (Tahoe Forest Hospital), The Truckee Hotel, The Rusty Ramblers, Truckee Community Recreation Center, Truckee Fire Protection District Station 91, Truckee Railroad Museum, Truckee Station, Veterans Hall, Victory Highway Eagle Monument.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: улица среди лесистых склонов и небольших зданий.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q506402",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: 10191 Donner Pass Road, Donner Lake, Donner Summit Bridge, Gene Upshaw Memorial Tahoe Forest Cancer Center (Tahoe Forest Hospital), Kruger House, Rocking Stone Tower, Sierra Tavern Inn, Tahoe Forest Medical Offices (Tahoe Forest Hospital), The Truckee Hotel, The Rusty Ramblers, Truckee Community Recreation Center, Truckee Fire Protection District Station 91, Truckee Railroad Museum, Truckee Station, Veterans Hall, Victory Highway Eagle Monument. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Траки, California · Траки, США. Географическая привязка сверена по статье «Траки». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни невысокие фасады и лесистый горный фон.",
+    "realStory": "Donner Pass Road в центре реального Траки, северная Калифорния.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Truckee",
-    "findInGame": "Найди Truckee на карте мира. Для ориентира используй дороги I-80, CA 89, Minor road.",
+    "findInGame": "Найди Truckee на карте мира. Для ориентира используй дороги I-80, CA 89.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Truckee",
     "realSource": "https://commons.wikimedia.org/wiki/File:Truckee.jpg",
     "realAuthor": "Finetooth",
@@ -36975,7 +37394,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Truckee_view.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0716",
@@ -37281,7 +37715,7 @@ const places = [
   },
   {
     "id": "ig-c0723",
-    "title": "Van Horn",
+    "title": "Ван-Хорн — дорожный город",
     "game": "American Truck Simulator",
     "city": "Ван-Хорн",
     "country": "США",
@@ -37295,17 +37729,16 @@ const places = [
     "pic": "ig-c0723-wiki-game",
     "gallery": "",
     "realPic": "ref-real-ddbbf47965a854",
-    "photoMode": "Отдельно",
-    "desc": "Van Horn — локация дорожной сети American Truck Simulator в дополнении Texas. Через игровую карту города проходят маршруты I-10, Bus I-10-D, US 90, TX 54. В описании игровой локации отмечены ориентиры: Clark Hotel Museum, Greetings from Van Horn Texas, Hotel El Capitan, Mountain View RV Park, Pilot Travel Center, V, Van Horn Bank, Van Horn City Hall, Van Horn Water Tower.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: улица мимо одноэтажных зданий у открытых склонов.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q976246",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: Clark Hotel Museum, Greetings from Van Horn Texas, Hotel El Capitan, Mountain View RV Park, Pilot Travel Center, V, Van Horn Bank, Van Horn City Hall, Van Horn Water Tower. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Ван-Хорн, Texas · Ван-Хорн, США. Географическая привязка сверена по статье «Ван-Хорн». Подробное описание пока требует редактирования.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни прямой дорожный коридор и редкую застройку.",
+    "realStory": "На фото 2004 года главная дорога городка с придорожными вывесками.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Van_Horn",
     "findInGame": "Найди Van Horn на карте мира (дополнение Texas). Для ориентира используй дороги I-10, Bus I-10-D, US 90, TX 54.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Van_Horn",
@@ -37317,7 +37750,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Van_Horn_view.png",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0724",
@@ -37590,7 +38038,7 @@ const places = [
   },
   {
     "id": "ig-c0730",
-    "title": "Wenatchee",
+    "title": "Уэнатчи — городская территория",
     "game": "American Truck Simulator",
     "city": "Уэнатчи",
     "country": "США",
@@ -37604,17 +38052,16 @@ const places = [
     "pic": "ig-c0730-wiki-game",
     "gallery": "",
     "realPic": "ref-real-8f626275c8686f",
-    "photoMode": "Отдельно",
-    "desc": "Wenatchee — локация дорожной сети American Truck Simulator в дополнении Washington. Через игровую карту города проходят маршруты US 2, US 97, WA 285. В описании игровой локации отмечены ориентиры: Apple Capital Loop Recreation Trail Bridge, Cascadian Apartments, Coast Wenatchee Center Hotel, Convergence, Dusty's In-N-Out, Pybus Public Market, SpringHill Suites Wenatchee, The Windmill Restaurant, Washington State Department of Transportation Building, Wenatchee \"Apple Capital of the World\" Sign, Wenatchee River Aqueduct Bridge, Wenatchee River Bridge, Wenatchee River Railroad Bridge.",
+    "photoMode": "Шторка",
+    "desc": "American Truck Simulator: городской центр среди широких долин и гор.",
     "url": "https://store.steampowered.com/search/?term=American%20Truck%20Simulator",
     "infoSource": "https://www.wikidata.org/wiki/Q958596",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
-    "lookFor": "Проверь в игре следующие ориентиры: Apple Capital Loop Recreation Trail Bridge, Cascadian Apartments, Coast Wenatchee Center Hotel, Convergence, Dusty's In-N-Out, Pybus Public Market, SpringHill Suites Wenatchee, The Windmill Restaurant, Washington State Department of Transportation Building, Wenatchee \"Apple Capital of the World\" Sign, Wenatchee River Aqueduct Bridge, Wenatchee River Bridge, Wenatchee River Railroad Bridge. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Уэнатчи, Washington — город в штате Вашингтон, США. Местоположение: Уэнатчи, США.",
+    "editorialStatus": "pair-checked",
+    "lookFor": "Сравни городской профиль и горный горизонт.",
+    "realStory": "Панорама из East Wenatchee с противоположной стороны долины Колумбии.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Wenatchee",
     "findInGame": "Найди Wenatchee на карте мира (дополнение Washington). Для ориентира используй дороги US 2, US 97, WA 285.",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Wenatchee",
@@ -37626,7 +38073,22 @@ const places = [
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ajmats_downtownwenatcheeaerial.jpg",
     "credit": "American Truck Simulator · игровой материал, trucksimulator.wiki.gg",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0731",
@@ -38498,7 +38960,7 @@ const places = [
   },
   {
     "id": "ig-c0753",
-    "title": "Alta",
+    "title": "Алта — город у фьорда",
     "game": "Euro Truck Simulator 2",
     "city": "Алта",
     "country": "Норвегия",
@@ -38512,21 +38974,20 @@ const places = [
     "pic": "ig-c0753-wiki-game",
     "gallery": "",
     "realPic": "ref-real-7b2cec50d3865b",
-    "photoMode": "Отдельно",
-    "desc": "Alta — локация дорожной сети Euro Truck Simulator 2 в дополнении Nordic Horizons. Через игровую карту города проходят маршруты E6. В описании игровой локации отмечены ориентиры: A12, Alta Airport, Alta Bridge, Alta Police Station, AMFI Alta, Elvebakken Church, Handelsparken Alta, Northern Lights Cathedral, Thon Hotel Alta.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: современные северные кварталы.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q3366952",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Alta_center.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Alta",
     "findInGame": "Найди Alta на карте мира (дополнение Nordic Horizons). Для ориентира используй дороги E6.",
-    "lookFor": "Проверь в игре следующие ориентиры: A12, Alta Airport, Alta Bridge, Alta Police Station, AMFI Alta, Elvebakken Church, Handelsparken Alta, Northern Lights Cathedral, Thon Hotel Alta. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Алта — город в фюльке Тромс-ог-Финнмарк, Норвегия.",
+    "lookFor": "Сравни рельеф и северный городской масштаб.",
+    "realStory": "Жилые районы у Алта-фьорда на фоне склонов.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Alta",
     "realSource": "https://commons.wikimedia.org/wiki/File:Bilde-Alta_boligomraade.jpg",
     "realAuthor": "The original uploader was Haavis at Norwegian Wikipedia.",
@@ -38534,7 +38995,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Hentet fra fransk wikipedia, beskrivelse derfra:\nQuartiers résidentiels d'no:Alta, en bordure de l'no:Altafjord. July 2005\nPersonal picture, I set it in public domain.\n\nTatt av: Vberger",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0754",
@@ -39461,7 +39937,7 @@ const places = [
   },
   {
     "id": "ig-c0777",
-    "title": "Bijelo Polje",
+    "title": "Биело-Поле — город в горной долине",
     "game": "Euro Truck Simulator 2",
     "city": "Биело-Поле",
     "country": "Черногория",
@@ -39475,21 +39951,20 @@ const places = [
     "pic": "ig-c0777-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b797658a978ab7",
-    "photoMode": "Отдельно",
-    "desc": "Bijelo Polje — локация дорожной сети Euro Truck Simulator 2 в дополнении West Balkans. Через игровую карту города проходят маршруты M-2. ",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: дорога мимо домов на фоне гор.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q207470",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Bijelo_Polje_view_1.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Mylemium1060",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Bijelo_Polje",
     "findInGame": "Найди Bijelo Polje на карте мира (дополнение West Balkans). Для ориентира используй дороги M-2.",
-    "lookFor": "Сверь конфигурацию дорожной развязки и указатели M-2. Игровой масштаб уменьшен; точный ракурс пары ещё не подтверждён.",
-    "realStory": "Биело-Поле — город в Черногории, административный центр одноименной общины.",
+    "lookFor": "Сравни плотность невысокой застройки и холмы.",
+    "realStory": "Город в долине Лима; на снимке центральная пешеходная улица.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Bijelo_Polje",
     "realSource": "https://commons.wikimedia.org/wiki/File:Bijelo_Polje_(1).jpg",
     "realAuthor": "Mrdak1992",
@@ -39497,7 +39972,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Bijelo Polje, Montenegro",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0778",
@@ -39676,7 +40166,7 @@ const places = [
   },
   {
     "id": "ig-c0782",
-    "title": "Bodø",
+    "title": "Будё — прибрежная городская территория",
     "game": "Euro Truck Simulator 2",
     "city": "Будё",
     "country": "Норвегия",
@@ -39690,21 +40180,20 @@ const places = [
     "pic": "ig-c0782-wiki-game",
     "gallery": "",
     "realPic": "ref-real-54b727310e00f1",
-    "photoMode": "Отдельно",
-    "desc": "Bodø — локация дорожной сети Euro Truck Simulator 2 в дополнении Nordic Horizons. Через игровую карту города проходят маршруты Rv80. В описании игровой локации отмечены ориентиры: Bodø Airport, Bodø Cathedral, Bodø Customs House, Bodø Station, Comfort Hotel Bodø, Jernbaneveien 100, Moloveien 16, NAV Bodø, Norwegian Aviation Museum, Quality Hotel Ramsalt, Radisson Blu Hotel Bodø, Rydmarkgården, Scandic Havet, Sculpture, Soløy Building, Stormen Concert Hall, Stormen Library, Thon Hotel Nordlys.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: современные многоэтажные здания.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q39383",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Bodo_center.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Bod%C3%B8",
     "findInGame": "Найди Bodø на карте мира (дополнение Nordic Horizons). Для ориентира используй дороги Rv80.",
-    "lookFor": "Проверь в игре следующие ориентиры: Bodø Airport, Bodø Cathedral, Bodø Customs House, Bodø Station, Comfort Hotel Bodø, Jernbaneveien 100, Moloveien 16, NAV Bodø, Norwegian Aviation Museum, Quality Hotel Ramsalt, Radisson Blu Hotel Bodø, Rydmarkgården, Scandic Havet, Sculpture, Soløy Building, Stormen Concert Hall, Stormen Library, Thon Hotel Nordlys. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Будё — город в губернии Нурланн (Норвегия).",
+    "lookFor": "Сравни общий профиль города; ракурсы и даты различаются.",
+    "realStory": "Фото 2006 года с острова Lille Hjartøya показывает город со стороны моря.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Bod%C3%B8",
     "realSource": "https://commons.wikimedia.org/wiki/File:Bod%C3%B8_2006.jpg",
     "realAuthor": "Røed 20:41, 24 July 2006 (UTC)",
@@ -39712,7 +40201,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
     "realCaption": "Bodø in july 2006, picture taken from Lille Hjartøya with Nyholmen in the forground",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0783",
@@ -42746,7 +43250,7 @@ const places = [
   },
   {
     "id": "ig-c0859",
-    "title": "Hamar",
+    "title": "Гамар — город у озера Мьёса",
     "game": "Euro Truck Simulator 2",
     "city": "Гамар",
     "country": "Норвегия",
@@ -42760,21 +43264,20 @@ const places = [
     "pic": "ig-c0859-wiki-game",
     "gallery": "",
     "realPic": "ref-real-a5e657e20363c4",
-    "photoMode": "Отдельно",
-    "desc": "Hamar — локация дорожной сети Euro Truck Simulator 2 в дополнении Nordic Horizons. Через игровую карту города проходят маршруты E6, Rv25. В описании игровой локации отмечены ориентиры: OBOS Arena.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: круговые перекрёстки и зелёные участки.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q3738335",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Hamar_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Hamar",
     "findInGame": "Найди Hamar на карте мира (дополнение Nordic Horizons). Для ориентира используй дороги E6, Rv25.",
-    "lookFor": "Проверь в игре следующие ориентиры: OBOS Arena. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Гамар · Гамар, Норвегия. Географическая привязка сверена по статье «Hamar». Подробное описание пока требует редактирования.",
+    "lookFor": "Сравни масштаб застройки и зелёные пространства.",
+    "realStory": "Город на восточном берегу Мьёсы; фотография с воздуха показывает берег и кварталы.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Hamar",
     "realSource": "https://commons.wikimedia.org/wiki/File:Hamar_from_air.jpg",
     "realAuthor": "John Christian Fjellestad",
@@ -42782,7 +43285,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "realCaption": "Hamar from air",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0860",
@@ -46260,7 +46778,7 @@ const places = [
   },
   {
     "id": "ig-c0947",
-    "title": "Mengíbar",
+    "title": "Менхибар — долина Гвадалквивира",
     "game": "Euro Truck Simulator 2",
     "city": "Mengíbar",
     "country": "Испания",
@@ -46274,21 +46792,20 @@ const places = [
     "pic": "ig-c0947-wiki-game",
     "gallery": "",
     "realPic": "ref-real-2faa9db34bc42b",
-    "photoMode": "Отдельно",
-    "desc": "Mengíbar — локация дорожной сети Euro Truck Simulator 2 в дополнении Iberia. Через игровую карту города проходят маршруты A-44. В описании игровой локации отмечены ориентиры: Mengíbar Dam.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: дорога на фоне пологих склонов.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q24013247",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Mengibar_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Pcj",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Meng%C3%ADbar",
     "findInGame": "Найди Mengíbar на карте мира (дополнение Iberia). Для ориентира используй дороги A-44.",
-    "lookFor": "Проверь в игре следующие ориентиры: Mengíbar Dam. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Mengíbar · Mengíbar, Испания. Географическая привязка сверена по статье «Mengíbar». Подробное описание пока требует редактирования.",
+    "lookFor": "Сравни пологий рельеф и плотную застройку на возвышении.",
+    "realStory": "Панорама города и долины Гвадалквивира в провинции Хаэн.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Meng%C3%ADbar",
     "realSource": "https://commons.wikimedia.org/wiki/File:Meng%C3%ADbar,_en_Ja%C3%A9n_(Espa%C3%B1a).jpg",
     "realAuthor": "Veinticuatro de Jahén",
@@ -46296,7 +46813,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Vista de Mengíbar y del río Guadalquivir.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0948",
@@ -47068,7 +47600,7 @@ const places = [
   },
   {
     "id": "ig-c0967",
-    "title": "Nikšić",
+    "title": "Никшич — город в горной котловине",
     "game": "Euro Truck Simulator 2",
     "city": "Никшич",
     "country": "Черногория",
@@ -47082,21 +47614,20 @@ const places = [
     "pic": "ig-c0967-wiki-game",
     "gallery": "",
     "realPic": "ref-real-dd20c6e2f7adf6",
-    "photoMode": "Отдельно",
-    "desc": "Nikšić — локация дорожной сети Euro Truck Simulator 2 в дополнении West Balkans. Через игровую карту города проходят маршруты M-3, M-7. ",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: городская дорога на фоне гор.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q200733",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Niksic_view.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Mylemium1060",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Nik%C5%A1i%C4%87",
     "findInGame": "Найди Nikšić на карте мира (дополнение West Balkans). Для ориентира используй дороги M-3, M-7.",
-    "lookFor": "Сверь конфигурацию дорожной развязки и указатели M-3, M-7. Игровой масштаб уменьшен; точный ракурс пары ещё не подтверждён.",
-    "realStory": "Никшич — город в Черногории, административный центр Никшичского муниципалитета. Местоположение: Никшич, Черногория.",
+    "lookFor": "Сравни силуэт склонов и характер застройки.",
+    "realStory": "Город окружён известняковыми возвышенностями; кварталы видны с высоты.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Nik%C5%A1i%C4%87",
     "realSource": "https://commons.wikimedia.org/wiki/File:Niksic_v.jpg",
     "realAuthor": "ISKRA at English Wikipedia",
@@ -47104,7 +47635,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "realCaption": "Nikšić",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c0968",
@@ -48817,7 +49363,7 @@ const places = [
   },
   {
     "id": "ig-c1012",
-    "title": "Reykjavík",
+    "title": "Рейкьявик — городская территория",
     "game": "Euro Truck Simulator 2",
     "city": "Рейкьявик",
     "country": "Исландия",
@@ -48831,21 +49377,20 @@ const places = [
     "pic": "ig-c1012-wiki-game",
     "gallery": "",
     "realPic": "ref-real-b916a52253d225",
-    "photoMode": "Отдельно",
-    "desc": "Reykjavík — локация дорожной сети Euro Truck Simulator 2 в дополнении Iceland. Через игровую карту города проходят маршруты Route 1, Route 41, Route 49. В описании игровой локации отмечены ориентиры: Central Bank of Iceland, Dugguvogur 52, Hallgrímskirkja, Harpa Concert Hall and Conference Centre, Ingólfur Arnarson Statue, Reykjavík Maritime Museum, Saga Museum, The Sun Voyager, Turbine, Vatnsstígur 16-22.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: современные кварталы и широкий открытый горизонт.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q1764",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Reykjavik_center.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Reykjav%C3%ADk",
     "findInGame": "Найди Reykjavík на карте мира (дополнение Iceland). Для ориентира используй дороги Route 1, Route 41, Route 49.",
-    "lookFor": "Проверь в игре следующие ориентиры: Central Bank of Iceland, Dugguvogur 52, Hallgrímskirkja, Harpa Concert Hall and Conference Centre, Ingólfur Arnarson Statue, Reykjavík Maritime Museum, Saga Museum, The Sun Voyager, Turbine, Vatnsstígur 16-22. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Рейкьявик — столица Исландии, крупнейший город, экономический и культурный центр страны. Местоположение: Рейкьявик, Исландия.",
+    "lookFor": "Сравни масштаб кварталов и открытый северный ландшафт.",
+    "realStory": "Столица Исландии у моря; город на фоне залива и гор.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Reykjav%C3%ADk",
     "realSource": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_5545_(cropped).JPG",
     "realAuthor": "Hedwig Storch",
@@ -48853,7 +49398,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "realCaption": "Reykjavík",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1013",
@@ -49859,7 +50419,7 @@ const places = [
   },
   {
     "id": "ig-c1037",
-    "title": "Skopje",
+    "title": "Скопье — город в долине Вардара",
     "game": "Euro Truck Simulator 2",
     "city": "Скопье",
     "country": "Северная Македония",
@@ -49873,21 +50433,20 @@ const places = [
     "pic": "ig-c1037-wiki-game",
     "gallery": "",
     "realPic": "ref-real-cb4c4a2b11d1bc",
-    "photoMode": "Отдельно",
-    "desc": "Skopje — локация дорожной сети Euro Truck Simulator 2 в дополнении West Balkans. Через игровую карту города проходят маршруты A1, A2, A4. В описании игровой локации отмечены ориентиры: Avtokomanda Tower, Cevahir Sky City, Clock Tower, Hotel Continental, Mavrovka Shopping Center, Mihailo Apostolski Monument, Millennium Cross, Macedonian Radio and Television Center, National Bank of the Republic of North Macedonia, Skopje East Gate, Skopje International Airport.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: подъезд к городу среди зелени на фоне возвышенностей.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q384",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Skopje_view_1.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Mylemium1060",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Skopje",
     "findInGame": "Найди Skopje на карте мира (дополнение West Balkans). Для ориентира используй дороги A1, A2, A4.",
-    "lookFor": "Проверь в игре следующие ориентиры: Avtokomanda Tower, Cevahir Sky City, Clock Tower, Hotel Continental, Mavrovka Shopping Center, Mihailo Apostolski Monument, Millennium Cross, Macedonian Radio and Television Center, National Bank of the Republic of North Macedonia, Skopje East Gate, Skopje International Airport. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Скопье — столица Республики Северная Македония. Местоположение: Скопье, Северная Македония.",
+    "lookFor": "Сравни горный фон и масштаб города, а не памятник на площади.",
+    "realStory": "Центральная площадь Македонии, вид с Каменного моста.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Skopje",
     "realSource": "https://commons.wikimedia.org/wiki/File:Stone_Bridge_Skopje_4.jpg",
     "realAuthor": "kallerna",
@@ -49895,7 +50454,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "Macedonia Square seen from the Stone Bridge, Skopje.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1038",
@@ -51229,7 +51803,7 @@ const places = [
   },
   {
     "id": "ig-c1071",
-    "title": "Trieste",
+    "title": "Триест — город у Адриатики",
     "game": "Euro Truck Simulator 2",
     "city": "Триест",
     "country": "Италия",
@@ -51243,21 +51817,20 @@ const places = [
     "pic": "ig-c1071-wiki-game",
     "gallery": "",
     "realPic": "ref-real-285f8f3a21eb23",
-    "photoMode": "Отдельно",
-    "desc": "Trieste — локация дорожной сети Euro Truck Simulator 2 в дополнении 1.48.5}}). Через игровую карту города проходят маршруты SS 202, Minor road, to Ancona, Bari, Igoumenitsa, and Patra. В описании игровой локации отмечены ориентиры: Apartment towers on Via Vittorio Locchi, Church of Madonna of the Sea, Pacorini warehouse, Rozzol Melara Complex.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: многополосная дорога на фоне плотной городской застройки.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q546",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Trieste_view_1.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил Mylemium1060",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/Trieste",
-    "findInGame": "Найди Trieste на карте мира (дополнение 1.48.5}})). Для ориентира используй дороги SS 202, Minor road, to Ancona, Bari, Igoumenitsa, and Patra.",
-    "lookFor": "Проверь в игре следующие ориентиры: Apartment towers on Via Vittorio Locchi, Church of Madonna of the Sea, Pacorini warehouse, Rozzol Melara Complex. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Триест — город в Италии, административный центр одноимённой провинции. Местоположение: Триест, Италия.",
+    "findInGame": "Найди Trieste на карте мира. Подъезжай по SS 202; в городе есть паромные связи с Анконой, Бари, Игуменицей и Патрами.",
+    "lookFor": "Сравни характер застройки и склонов у побережья.",
+    "realStory": "Панорама города между Адриатическим морем и Карстовым плато.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/Trieste",
     "realSource": "https://commons.wikimedia.org/wiki/File:Trieste_(28766391880).jpg",
     "realAuthor": "Nick Savchenko from Kiev, Ukraine",
@@ -51265,7 +51838,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "realCaption": "Trieste",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1072",
@@ -52739,7 +53327,7 @@ const places = [
   },
   {
     "id": "ig-c1108",
-    "title": "Ålesund",
+    "title": "Олесун — прибрежная городская территория",
     "game": "Euro Truck Simulator 2",
     "city": "Олесун",
     "country": "Норвегия",
@@ -52753,21 +53341,20 @@ const places = [
     "pic": "ig-c1108-wiki-game",
     "gallery": "",
     "realPic": "ref-real-0012900536d168",
-    "photoMode": "Отдельно",
-    "desc": "Ålesund — локация дорожной сети Euro Truck Simulator 2 в дополнении Nordic Horizons. Через игровую карту города проходят маршруты E39, E136, Ferry to Seyðisfjörður. В описании игровой локации отмечены ориентиры: Ålesund Town Hall, Art Museum KUBE, Art Nouveau Centre, Fjellstua, Lorkenesgata 3, Nedre Strandgate 1, Steinvåg Bridge, Sundgata 12, Workers Culture House.",
+    "photoMode": "Шторка",
+    "desc": "Euro Truck Simulator 2: современная застройка и дороги вдоль воды.",
     "url": "https://store.steampowered.com/search/?term=Euro%20Truck%20Simulator%202",
     "infoSource": "https://www.wikidata.org/wiki/Q42900680",
-    "draft": true,
+    "draft": false,
     "originalShape": "Территория",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Alesund_center_2.png",
     "credit": "Euro Truck Simulator 2 · игровой кадр, trucksimulator.wiki.gg · загрузил BoxoRandom",
     "gameArticle": "https://trucksimulator.wiki.gg/wiki/%C3%85lesund",
     "findInGame": "Найди Ålesund на карте мира (дополнение Nordic Horizons). Для ориентира используй дороги E39, E136, Ferry to Seyðisfjörður.",
-    "lookFor": "Проверь в игре следующие ориентиры: Ålesund Town Hall, Art Museum KUBE, Art Nouveau Centre, Fjellstua, Lorkenesgata 3, Nedre Strandgate 1, Steinvåg Bridge, Sundgata 12, Workers Culture House. Сопоставь их с реальным местом; наличие ориентира на конкретном кадре ещё не подтверждено.",
-    "realStory": "Олесун — город. Местоположение: Олесун, Норвегия.",
+    "lookFor": "Сравни близость воды, склонов и городских кварталов.",
+    "realStory": "Город на островах и полуостровах у гористого побережья, известный архитектурой модерна.",
     "catalogEvidence": "https://trucksimulator.wiki.gg/wiki/%C3%85lesund",
     "realSource": "https://commons.wikimedia.org/wiki/File:%22Alesund_ist_ber%C3%BChmt_f%C3%BCr_seine_Jugendstilarchitektur%22._14.jpg",
     "realAuthor": "Holger Uwe Schmitt",
@@ -52775,7 +53362,22 @@ const places = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "realCaption": "The Art Nouveau town of Alesund.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Сравнение на уровне городской территории: разные точки съёмки, не точное наложение одного объекта.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1109",
@@ -67538,7 +68140,7 @@ const places = [
   },
   {
     "id": "ig-c1441",
-    "title": "Helvetia",
+    "title": "Хельвеция — историческая деревня",
     "game": "Fallout 76",
     "city": "Helvetia",
     "country": "США",
@@ -67551,30 +68153,44 @@ const places = [
     "approx": true,
     "pic": "ig-c1441-wiki-game",
     "gallery": "",
-    "realPic": "ref-real-764a13b7ee3bd7",
-    "photoMode": "Отдельно",
-    "desc": "«Helvetia» в Fallout 76 сопоставляется с местом «Helvetia» (Helvetia). Игровой кадр найден на отдельной странице локации.",
+    "realPic": "ig-c1441-real-helvetia-square",
+    "photoMode": "Шторка",
+    "desc": "Fallout 76: горное поселение с деревянными постройками среди деревьев.",
     "url": "https://store.steampowered.com/app/1151340/",
     "infoSource": "https://www.wikidata.org/wiki/Q3477176",
-    "draft": true,
+    "draft": false,
     "originalShape": "Точка",
-    "reviewHint": "Оба изображения получены; нужно подтвердить соответствие конкретного ориентира.",
     "priority": "P2",
-    "editorialStatus": "candidate-pair",
+    "editorialStatus": "pair-checked",
     "gameSource": "https://fallout.fandom.com/wiki/File:Helvetia-Fallout76.jpg",
     "credit": "Fallout 76 · игровой кадр, fallout.fandom.com · загрузил SierraX",
     "gameArticle": "https://fallout.fandom.com/wiki/Helvetia",
-    "findInGame": "В Fallout 76 ориентируйся на название «Helvetia»; подробный путь и условия доступа ещё сверяются.",
-    "realStory": "Helvetia · Helvetia, США. Географическая привязка сверена по статье «Helvetia». Подробное описание пока требует редактирования.",
+    "findInGame": "Найди Helvetia на карте Appalachia, в регионе The Forest, к югу от Morgantown.",
+    "realStory": "Поселение, основанное швейцарскими и немецкими переселенцами в 1869 году; фото исторической площади.",
     "catalogEvidence": "https://pixelpilgrimage.com/fallout-76/helvetia/",
-    "realSource": "https://commons.wikimedia.org/wiki/File:Helvetia_WV-Shield_Sign.jpg",
-    "realAuthor": "Taber Bain",
+    "realSource": "https://commons.wikimedia.org/wiki/File:The_old_town_square_in_tiny_Helvetia,_once_a_Swiss_colony_in_Randolph_County,_West_Virginia_LCCN2015634431.tif",
+    "realAuthor": "Carol M. Highsmith · Library of Congress",
     "licenseName": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "realCaption": "Sign in Helvetia, West Virginia.",
-    "lookFor": "Найди общий ракурс для «Helvetia». Совмести силуэт с соседним ориентиром и отметь одно заметное отличие.",
+    "realCaption": "Историческая площадь Хельвеции; фотография Carol M. Highsmith, 2015.",
+    "lookFor": "Сравни деревянную архитектуру, лесное окружение и устройство небольшого поселения.",
     "contextPair": true,
-    "pairNote": "Материалы найдены по источникам. Точный ориентир и соответствие ракурсов требуют проверки."
+    "pairNote": "Игровая панорама поселения и реальная историческая площадь. Деревянные дома и лесное окружение; точные здания не совмещаются.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    }
   },
   {
     "id": "ig-c1442",
@@ -106888,6 +107504,112 @@ const places = [
     "realAuthor": "Александр Чебаненко (Candid)",
     "licenseName": "CC BY-SA 2.5",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+  },
+  {
+    "id": "ru-ets2-ivangorod-fortress",
+    "title": "Ивангородская крепость",
+    "game": "Euro Truck Simulator 2",
+    "city": "Ивангород",
+    "country": "Россия",
+    "realName": "Ивангородская крепость",
+    "lat": 59.375,
+    "lng": 28.2075,
+    "type": "Игра",
+    "genre": "Симуляторы",
+    "shape": "point",
+    "approx": true,
+    "pic": "ru-ets2-ivangorod-fortress-game",
+    "gallery": "",
+    "realPic": "ru-ets2-ivangorod-fortress-real",
+    "photoMode": "Шторка",
+    "desc": "В Beyond the Baltic Sea крепость над Нарвой видна с приграничной дороги. В игре сохранены длинная каменная стена и башни с коническими кровлями.",
+    "url": "https://store.steampowered.com/app/925580/",
+    "infoSource": "https://en.wikipedia.org/wiki/Ivangorod_Fortress",
+    "draft": false,
+    "originalShape": "Точка",
+    "editorialStatus": "pair-checked",
+    "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Ivangorod_fortress.png",
+    "gameArticle": "https://trucksimulator.wiki.gg/wiki/Ivangorod",
+    "credit": "ETS2 · Beyond the Baltic Sea · trucksimulator.wiki.gg · Pcj",
+    "findInGame": "В Beyond the Baltic Sea найди Ivangorod на дороге к Нарве и осмотри крепость над рекой.",
+    "lookFor": "Сравни протяжённую стену и форму башен; на фотографии крепость снята с эстонского берега.",
+    "realStory": "Крепость на правом берегу Нарвы основана в 1492 году. На другом берегу расположен Нарвский замок.",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Ivangorod_Fortress_viewed_from_Narva_Hermann_Castle.jpg",
+    "realAuthor": "Ad Meskens",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "realCaption": "Ивангородская крепость. Фото уменьшено и преобразовано в WebP.",
+    "contextPair": true,
+    "pairNote": "Один и тот же ориентир, разные точки наблюдения и масштаб.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "shortGame": "ETS2 · Beyond the Baltic Sea"
+  },
+  {
+    "id": "ru-ets2-sovetsk-bridge",
+    "title": "Мост Королевы Луизы",
+    "game": "Euro Truck Simulator 2",
+    "city": "Советск",
+    "country": "Россия",
+    "realName": "Мост Королевы Луизы",
+    "lat": 55.0836,
+    "lng": 21.9056,
+    "type": "Игра",
+    "genre": "Симуляторы",
+    "shape": "point",
+    "approx": true,
+    "pic": "ru-ets2-sovetsk-bridge-game",
+    "gallery": "",
+    "realPic": "ru-ets2-sovetsk-bridge-real",
+    "photoMode": "Шторка",
+    "desc": "В Beyond the Baltic Sea через Неман проходит мост с узнаваемым порталом и двумя башенками.",
+    "url": "https://store.steampowered.com/app/925580/",
+    "infoSource": "https://en.wikipedia.org/wiki/Queen_Louise_Bridge",
+    "draft": false,
+    "originalShape": "Точка",
+    "editorialStatus": "pair-checked",
+    "gameSource": "https://trucksimulator.wiki.gg/wiki/File:Kaliningrad_queen_louise_bridge.png",
+    "gameArticle": "https://trucksimulator.wiki.gg/wiki/Kaliningrad",
+    "credit": "ETS2 · Beyond the Baltic Sea · trucksimulator.wiki.gg · BoxoRandom",
+    "findInGame": "В Beyond the Baltic Sea осмотри мост на приграничной дороге E77 через Неман в Советске.",
+    "lookFor": "Сопоставь арочный портал, башенки и красные ограждения; игровые и реальные ракурсы разные.",
+    "realStory": "Мост, открытый в 1907 году, связывает Советск с Панемуне (Литва). Назван в честь прусской королевы Луизы.",
+    "realSource": "https://commons.wikimedia.org/wiki/File:Tilsit_Queen_Louise-Bridge.jpg",
+    "realAuthor": "Alex Litus",
+    "licenseName": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "realCaption": "Мост Королевы Луизы. Фото уменьшено и преобразовано в WebP.",
+    "contextPair": true,
+    "pairNote": "Один и тот же ориентир, разные точки наблюдения и масштаб.",
+    "align": {
+      "ratio": 1.6,
+      "game": [
+        50,
+        50,
+        100,
+        0
+      ],
+      "real": [
+        50,
+        50,
+        100,
+        0
+      ]
+    },
+    "shortGame": "ETS2 · Beyond the Baltic Sea"
   }
 ];
 const rounds = [
