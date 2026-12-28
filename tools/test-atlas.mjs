@@ -29,3 +29,32 @@ try{
  await embedded.load(rows[2]);assert.equal(requests,2);assert.equal(rows[2].gallery,'more')
 }finally{rmSync(dir,{recursive:true,force:true})}
 console.log('Atlas: chunks, lazy loading, request deduplication, embedded details, rights classification — OK')
+
+
+// 0.4.3.2: normalization, diversified discovery, visibility and stable names.
+const fixture=[
+ {id:'a',game:'Game A',genre:'Экшн',draft:false},
+ {id:'b',game:'Game A',genre:'Экшен',draft:false},
+ {id:'c',game:'Game B',genre:'Экшн',draft:false},
+ {id:'d',game:'Game C',genre:'RPG',draft:true},
+ {id:'e',game:'Euro Truck Simulator 2',shortGame:'ETS 2',genre:'Симуляторы',draft:false}
+].map(x=>({...x,title:x.id,city:'City',country:'Country'}))
+const core=read('catalog-core.js','utf8')
+const canonical=Function('places','catalogMeta',core+';return {canonicalGenre,collections}')(fixture,{game:[],city:[]})
+assert(fixture.every(p=>p.genre!=='Экшн'))
+assert.equal(canonical.canonicalGenre('Экшн'),'Экшен')
+assert.equal(canonical.canonicalGenre('Экшен'),'Экшен')
+const app=read('app.js','utf8'),start=app.indexOf('let filter='),end=app.indexOf('const map=L.map')
+assert(start>=0&&end>start)
+const atlas=Function('places','sessionStorage','geoEscape',app.slice(start,end)+';let showDrafts=false;return {orderedPlaces,gameOptions,mapPlaces,pick(p,all=false, drafts=false){selected=p;allMapGames=all;showDrafts=drafts},setDrafts(v){showDrafts=v}}')(fixture,{getItem:()=> 'test',setItem(){}},x=>x)
+const ready=fixture.filter(p=>!p.draft),diverse=atlas.orderedPlaces(ready)
+assert.equal(new Set(diverse.slice(0,3).map(p=>p.game)).size,3)
+assert.deepEqual(atlas.orderedPlaces(ready),diverse)
+assert.deepEqual(atlas.orderedPlaces(ready,'new').map(p=>p.id),['e','c','b','a'])
+assert(!atlas.gameOptions().includes('Game C'))
+atlas.setDrafts(true);assert(atlas.gameOptions().includes('Game C (0 + 1 черн.)'))
+atlas.pick(fixture[0]);assert.deepEqual(atlas.mapPlaces().map(p=>p.id),['a','b'])
+atlas.pick(fixture[0],true);assert.equal(atlas.mapPlaces().length,ready.length)
+const icon=Function('L',read('geo.js','utf8')+';return geoIcon')({divIcon:x=>x})(fixture[4])
+assert(icon.html.includes('Euro Truck Simulator 2'));assert(!icon.html.includes('ETS 2'))
+console.log('0.4.3.2: canonical genre, diversified order, draft counts, map scope, canonical pin label — OK')

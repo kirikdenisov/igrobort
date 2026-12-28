@@ -23,8 +23,35 @@ async function restore(file){
 }
 
 let filter='Все',genreFilter='Все жанры',gameFilter='Все игры',term='',only=false,selected=null,items=places.filter(p=>!p.draft),userLoc=null,nearActive=false
-const genresList=['Все жанры','Симуляторы','Экшн','Шутеры','Гонки','RPG',...new Set(places.map(p=>p.genre).filter(g=>!['Симуляторы','Экшн','Шутеры','Гонки','RPG'].includes(g)))]
-const gamesList=['Все игры',...new Set(places.map(p=>p.game))].sort((a,b)=>a=='Все игры'?-1:b=='Все игры'?1:a.localeCompare(b))
+const genresList=['Все жанры',...new Set(['Симуляторы','Экшен','Шутеры','Гонки','RPG',...places.map(p=>p.genre).filter(Boolean)])]
+let sortMode='diverse',allMapGames=false
+let discoverySeed
+try{discoverySeed=sessionStorage.getItem('igrobort.discovery');if(!discoverySeed){discoverySeed=String(Math.random());sessionStorage.setItem('igrobort.discovery',discoverySeed)}}catch{discoverySeed=String(Math.random())}
+const compareName=(a,b)=>a.localeCompare(b,'ru',{numeric:true})
+const sourceIndex=new Map(places.map((p,i)=>[p.id,i]))
+const readyGames=new Map(),allGameCounts=new Map()
+for(const p of places){allGameCounts.set(p.game,(allGameCounts.get(p.game)||0)+1);if(!p.draft)readyGames.set(p.game,(readyGames.get(p.game)||0)+1)}
+function rank(s){let h=2166136261;for(const c of discoverySeed+'|'+s)h=Math.imul(h^c.codePointAt(0),16777619)>>>0;return h}
+function orderedPlaces(rows,mode=sortMode){
+ if(mode==='name')return [...rows].sort((a,b)=>compareName(a.game,b.game)||compareName(a.title,b.title)||compareName(a.id,b.id))
+ if(mode==='new')return [...rows].sort((a,b)=>sourceIndex.get(b.id)-sourceIndex.get(a.id))
+ const groups=new Map()
+ for(const p of rows){if(!groups.has(p.game))groups.set(p.game,[]);groups.get(p.game).push(p)}
+ const buckets=[...groups].sort(([a],[b])=>rank(a)-rank(b)||compareName(a,b)).map(([,rows])=>rows.sort((a,b)=>Number(!!a.draft)-Number(!!b.draft)||rank(a.id)-rank(b.id)||compareName(a.id,b.id)))
+ const out=[]
+ for(let i=0;i<Math.max(0,...buckets.map(b=>b.length));i++)for(const b of buckets)if(b[i])out.push(b[i])
+ return out
+}
+function mapPlaces(){
+ if(!selected)return items
+ return [selected,...places.filter(p=>(showDrafts||!p.draft)&&(allMapGames||p.game===selected.game)&&p.id!==selected.id)]
+}
+function gameOptions(){
+ const counts=showDrafts?allGameCounts:readyGames
+ if(gameFilter!=='Все игры'&&!counts.has(gameFilter))gameFilter='Все игры'
+ const names=[...counts.keys()].sort(compareName)
+ return '<option value="Все игры">Все игры</option>'+names.map(g=>'<option value="'+geoEscape(g)+'"'+(gameFilter===g?' selected':'')+'>'+geoEscape(g)+' ('+(readyGames.get(g)||0)+(showDrafts&&counts.get(g)>(readyGames.get(g)||0)?' + '+(counts.get(g)-(readyGames.get(g)||0))+' черн.':'')+')</option>').join('')
+}
 const map=L.map('map',{zoomAnimation:false,zoomControl:false,zoomSnap:0,minZoom:0,bounceAtZoomLimits:false,maxZoom:17,preferCanvas:true,maxBounds:[[-85.05112878,-180],[85.05112878,180]],maxBoundsViscosity:1,attributionControl:false})
 function worldView(){
  const size=map.getSize()
@@ -121,7 +148,7 @@ function paint(){
  if(activeZone){activeZone.remove();activeZone=null}
  if(hasArea(selected))activeZone=areaLayer(map,selected)
  let groups=[],grid=new Map(),z=map.getZoom(),bounds=map.getBounds().pad(.15)
- for(let p of (selected?[selected]:items)){
+ for(let p of mapPlaces()){
  if(!bounds.contains(p)||p===selected&&routesOf(p).length&&!hasArea(p))continue
  let pt=map.latLngToContainerPoint(p),cx=Math.floor(pt.x/50),cy=Math.floor(pt.y/55),a=null
  for(let x=cx-1;x<=cx+1;x++)for(let y=cy-1;y<=cy+1;y++)for(const g of grid.get(x+','+y)||[])if(Math.abs(g.pt.x-pt.x)<50&&Math.abs(g.pt.y-pt.y)<55&&(!a||g.order<a.order))a=g
@@ -139,10 +166,13 @@ function paint(){
  const p=list[0],n=list.length,tip=list.slice(0,6).map(t=>t.game+' · '+t.title).join(' / ')+(n>6?' … +'+(n-6):'')
  const markerIcon=geoIcon(p,list,labelSide(pt,map.getSize(),occupied))
  const m=L.marker(p,{title:tip,alt:tip,icon:markerIcon,riseOnHover:true}).addTo(pins)
- m.getElement().setAttribute('aria-label',tip)
+ const element=m.getElement()
+ element.setAttribute('aria-label',tip)
+ element.dataset.placeIds=list.map(t=>t.id).join(' ')
+ if(selected&&list.some(t=>t.id===selected.id)){element.classList.add('selected-pin');m.setZIndexOffset(1000)}
  m.bindTooltip(geoEscape(tip),{className:'placeTip',direction:'top',offset:[0,-43]})
  m.on('click',()=>{
-  if(n===1){if(!selected)show(p);else {sheet(true);map.panTo(p,{animate:false});positionPin()};return}
+  if(n===1){if(selected?.id!==p.id)show(p);else {sheet(true);map.panTo(p,{animate:false});positionPin()};return}
   if(z>=15||list.every(x=>x.lat===p.lat&&x.lng===p.lng)){
    L.popup().setLatLng(p).setContent(list.map(t=>`<button data-pick="${t.id}">${geoEscape(t.game+' · '+t.title)}</button>`).join('<br>')).openOn(map)
    document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{map.closePopup();show(list.find(x=>x.id===b.dataset.pick))})
@@ -174,11 +204,14 @@ function match(){
  const query=term.trim().toLowerCase(),scopeIds=scope?new Set(scope.rows.map(p=>p.id)):null,savedIds=new Set(saved)
  items=places.filter(p=>(showDrafts||!p.draft)&&(!scopeIds||scopeIds.has(p.id))&&(!only||savedIds.has(p.id))&&(filter=='Все'||(filter=='Моды'?p.type=='Мод':p.type!='Мод'))&&(genreFilter=='Все жанры'||p.genre==genreFilter)&&(gameFilter=='Все игры'||p.game==gameFilter)&&searchIndex.get(p.id).includes(query))
  if(nearActive&&userLoc)items.sort((a,b)=>map.distance(userLoc,[a.lat,a.lng])-map.distance(userLoc,[b.lat,b.lng]))
+ else items=orderedPlaces(items)
 }
 function results(move){
  match();$('#rnd').disabled=!items.length;$('#total').textContent=items.length;$('#count').textContent=saved.length
  if(!side.classList.contains('up'))$('#mobile').textContent=(only?'Избранное':'Поиск и локации')+' ('+items.length+')'
- const eb=$('#explored');if(eb)eb.textContent='Изучено '+visited.length+'/'+places.length
+ const eb=$('#explored');if(eb)eb.textContent='Изучено '+places.filter(p=>(showDrafts||!p.draft)&&visited.includes(p.id)).length+'/'+places.filter(p=>showDrafts||!p.draft).length
+ const clear=$('#clearFilters');if(clear)clear.disabled=!scope&&!only&&!nearActive&&!term&&filter==='Все'&&genreFilter==='Все жанры'&&gameFilter==='Все игры'&&!showDrafts&&sortMode==='diverse'
+ const sel=$('#gameSel');if(sel){sel.value=gameFilter;sel.classList.toggle('on',gameFilter!=='Все игры')}
  $('.scroll').innerHTML=items.slice(0,listLimit).map(p=>'<div class="row" id="r'+p.id+'"><button style="text-align:left;justify-content:flex-start;gap:14px;flex:1" data-place="'+p.id+'"><img loading="lazy" decoding="async" src="'+mediaSrc(p.pic==='pending-photo'&&p.realPic?p.realPic:p.pic,true)+'" alt=""><span class="txt">'+kind(p)+'<strong>'+geoEscape(p.game)+'</strong>'+loc(p)+'<small>'+geoEscape(p.title)+'</small></span></button>'+bookmark(p)+'</div>').join('')||'<div class="empty">'+(only&&!saved.length?'Здесь появятся локации, которые вы отметите закладкой.':'Ничего не найдено. Попробуйте другое название или снимите фильтр.')+'<p><button id="reset">Все локации</button></p></div>'
  if(items.length>listLimit){const b=document.createElement('button');b.id='morePlaces';b.textContent='Показать ещё ('+(items.length-listLimit)+')';$('.scroll').append(b)}
  for(let p of items.slice(0,listLimit)){let r=$('#r'+p.id);r.onmouseenter=()=>$('.m'+p.id)?.classList.add('chosen');r.onmouseleave=()=>$('.m'+p.id)?.classList.remove('chosen')}
@@ -193,10 +226,13 @@ function results(move){
 }
 function list(move=false){
  listLimit=48
- selected=null;trainLayers.clearLayers();stationMarks=[];lineIndex=0;stopIndex=-1
- panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1><span class="explored-badge" id="explored"></span>'+(only?'<button id="reset">Все места</button>':'')+'</div><div class="quick-actions"><button class="qbtn" id="rnd">'+icon('dice',16)+'Случайное место</button><button class="qbtn '+(nearActive?'on':'')+'" id="near">'+icon('near',16)+(nearActive?'Рядом: вкл':'Рядом со мной')+'</button></div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра, жанр или мод"></label><div class="filter-row"><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div><select id="gameSel" class="game-select '+(gameFilter!='Все игры'?'on':'')+'" aria-label="Игра">'+gamesList.map(g=>'<option value="'+geoEscape(g)+'"'+(gameFilter==g?' selected':'')+'>'+geoEscape(g)+'</option>').join('')+'</select></div><div class="genres">'+genresList.map(g=>'<button data-genre="'+g+'" class="'+(genreFilter==g?'on':'')+'">'+g+'</button>').join('')+'</div></div><div class="scroll"></div>'
- if(CONFIG.legal.editorPublic) $('.padded').insertAdjacentHTML('beforeend','<div class="reviewBar"><label><input id="showDrafts" type="checkbox" '+(showDrafts?'checked':'')+'> Показать черновики</label><a href="review.html">Каталог проверки →</a><a href="Editor.html">Редактор</a></div>')
- if($('#showDrafts')) $('#showDrafts').onchange=e=>{showDrafts=e.target.checked;listLimit=48;results(false)}
+ selected=null;allMapGames=false;trainLayers.clearLayers();stationMarks=[];lineIndex=0;stopIndex=-1
+ panel.innerHTML='<div class="padded"><div class="line"><h1>'+(only?'Избранное':'Локации')+' <b class="badge" id="total"></b></h1><span class="explored-badge" id="explored"></span>'+(only?'<button id="reset">Все места</button>':'')+'</div><div class="quick-actions"><button class="qbtn" id="rnd">'+icon('dice',16)+'Случайное место</button><button class="qbtn '+(nearActive?'on':'')+'" id="near">'+icon('near',16)+(nearActive?'Рядом: вкл':'Рядом со мной')+'</button></div><label class="search">'+icon('search')+'<input type="search" aria-label="Поиск" placeholder="Город, игра, жанр или мод"></label><div class="filter-row"><div class="tabs">'+['Все','Игры','Моды'].map(t=>'<button data-type="'+t+'" class="'+(filter==t?'on':'')+'">'+t+'</button>').join('')+'</div><select id="gameSel" class="game-select '+(gameFilter!='Все игры'?'on':'')+'" aria-label="Игра">'+gameOptions()+'</select></div><div class="genres">'+genresList.map(g=>'<button data-genre="'+g+'" class="'+(genreFilter==g?'on':'')+'">'+g+'</button>').join('')+'</div><div class="list-tools"><label for="sortSel">Сортировка</label><select id="sortSel" aria-label="Сортировка"><option value="diverse">Разные игры</option><option value="name">По алфавиту</option><option value="new" title="По порядку добавления записей в каталог">Недавно добавленные</option></select><button id="clearFilters" type="button">Сбросить</button></div></div><div class="scroll"></div>'
+ if(CONFIG.legal.editorPublic) $('.padded').insertAdjacentHTML('beforeend','<div class="reviewBar"><label><input id="showDrafts" type="checkbox" '+(showDrafts?'checked':'')+'> Показать черновики</label><a href="Editor.html">Редактор</a></div>')
+ if($('#showDrafts')) $('#showDrafts').onchange=e=>{showDrafts=e.target.checked;$('#gameSel').innerHTML=gameOptions();listLimit=48;results(false)}
+ $('#sortSel').value=sortMode
+ $('#sortSel').onchange=e=>{sortMode=e.target.value;nearActive=false;userLoc=null;list(false)}
+ $('#clearFilters').onclick=()=>{showDrafts=false;sortMode='diverse';atlasPage(false)}
  if(scope){
   $('.padded').insertAdjacentHTML('afterbegin','<button id="unscope" class="scope">'+geoEscape(scope.name)+' ×</button>')
   $('#unscope').onclick=()=>atlasPage(false)
@@ -215,19 +251,17 @@ function list(move=false){
 let beforeCard
 function backToList(){
  setRoute(listPath(),true)
- const place=selected
+ const place=selected,snapshot=beforeCard
  list(false)
- listLimit=beforeCard.limit||48;results(false)
- $('.scroll').scrollTop=beforeCard.scroll;panel.scrollTop=beforeCard.outer
- sheet(false)
- const {center,zoom,local}=beforeCard
- if(local && zoom>=10 && (hasArea(place)||zoom<12)){
-   map.setView(center,zoom,{animate:false})
- }else{
-   const nearby=items.filter(t=>t.city===place.city&&t.country===place.country&&map.distance(t,place)<30000)
-   const size=map.getSize()
-   map.fitBounds([place,...nearby],{padding:[Math.min(62,size.x/5),Math.min(90,size.y/4)],maxZoom:11.65,animate:false})
- }
+ if(snapshot){
+  listLimit=snapshot.limit||48;results(false)
+  sheet(!!snapshot.sheet)
+  $('.scroll').scrollTop=snapshot.scroll||0;panel.scrollTop=snapshot.outer||0
+  if(snapshot.fromList){map.setView(snapshot.center,snapshot.zoom,{animate:false})}
+  else if(place){const nearby=items.filter(t=>t.city===place.city&&t.country===place.country&&map.distance(t,place)<30000)
+   const size=map.getSize();map.fitBounds([place,...nearby],{padding:[Math.min(62,size.x/5),Math.min(90,size.y/4)],maxZoom:11.65,animate:false})}
+ }else sheet(false)
+ beforeCard=null
  paint()
 }
 function positionPin(fitRoute=false){
@@ -247,19 +281,29 @@ function positionPin(fitRoute=false){
 function show(p,restore=false,params=new URLSearchParams()){
  lineIndex=0;stopIndex=-1;trainLayers.clearLayers()
  if(!restore)track('location_open',{id:p.id})
- setRoute('place/'+p.id)
+ const switching=!!selected
+ setRoute('place/'+p.id,switching)
  if(!visited.includes(p.id)){visited.push(p.id);persist()}
- beforeCard={limit:listLimit,center:map.getCenter(),zoom:map.getZoom(),local:map.getBounds().pad(-.08).contains(p),outer:panel.scrollTop,scroll:$('.scroll')?.scrollTop||0}
+ if(!switching)beforeCard={limit:listLimit,center:map.getCenter(),zoom:map.getZoom(),fromList:!routing,sheet:side.classList.contains('up'),outer:panel.scrollTop,scroll:$('.scroll')?.scrollTop||0}
  selected=p;sheet(true);panel.scrollTop=0
  const mediaHtml='<a id="fullPage" class="open41" href="'+pageLink(p.id)+'">Подробнее о локации <span>→</span></a><div id="photos" aria-live="polite">Загрузка фотографий…</div>'
- const e=geoEscape
+ const e=geoEscape,addon=p.shortGame?.includes(' · ')?p.shortGame.split(' · ').slice(1).join(' · '):''
  panel.innerHTML=`<div class="detail"><div class="line"><button class="back" id="back">К списку</button><button class="share" id="sharePlace">Поделиться</button>${bookmark(p)}</div>
+ <div class="map-scope"><span id="mapScopeLabel"></span><button type="button" id="toggleMapGames"></button></div>
  <h1 class="pinTitle"><a class="open41" href="${pageLink(p.id)}">${e(p.title)} →</a></h1>
- <div class="pinSub"><a href="${catalogHref(groupFor(p,'game'))}">${e(p.game)}</a> · <a href="${catalogHref(groupFor(p,'city'))}">${e(p.city)}</a><br>${p.type==='Прототип'?'Прототип':'В реальности'} · ${e(p.realName||p.title)}</div>
+ <div class="pinSub"><a href="${catalogHref(groupFor(p,'game'))}">${e(p.game)}</a>${addon?' · '+e(addon):''} · <a href="${catalogHref(groupFor(p,'city'))}">${e(p.city)}</a><br>${p.type==='Прототип'?'Прототип':'В реальности'} · ${e(p.realName||p.title)}</div>
  ${p.draft?'<p class="draftNotice">Черновик · '+e(p.reviewHint||'Требуется проверка')+'. Координаты ориентировочные; форма: '+e(p.originalShape||'Точка')+'.</p>':''}${routePanel(p)}${mediaHtml}${areaInfo(p)}${kind(p)}<p id="placeDescription">${e(p.desc)}</p>
  <a class="outside" target="_blank" rel="noopener" href="${e(p.url)}">${p.type==='Мод'&&!p.draft?'Открыть страницу мода':p.draft?'Источник из каталога':externalTitle(p.url)} →</a>
  <p class="muted">Метка · ${p.lat.toFixed(5)}, ${p.lng.toFixed(5)}</p>
  <a class="muted" target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lng}#map=14/${p.lat}/${p.lng}">Посмотреть в OpenStreetMap</a><button id="geo"></button></div>`
+ const toggleMap=$('#toggleMapGames')
+ function syncMapScope(){
+  $('#mapScopeLabel').textContent='На карте: '+(allMapGames?'все игры':p.game)
+  toggleMap.textContent=allMapGames?'Только эта игра':'Все игры'
+  toggleMap.setAttribute('aria-pressed',String(allMapGames))
+ }
+ syncMapScope()
+ toggleMap.onclick=()=>{allMapGames=!allMapGames;syncMapScope();paint()}
  const photoBox=$('#photos')
  function loadDetails(){
   IgrobortDetails.load(p).then(()=>{
@@ -277,7 +321,7 @@ function show(p,restore=false,params=new URLSearchParams()){
  for(const link of document.querySelectorAll('.open41'))link.addEventListener('click',()=>{
   try{
    const {lat,lng}=map.getCenter()
-   const state={line:lineIndex,stop:stopIndex,scope:listPath(),id:p.id,lat,lng,zoom:map.getZoom(),term,filter,gameFilter,genreFilter,only,scroll:$('.detail').scrollTop,at:Date.now()}
+   const state={line:lineIndex,stop:stopIndex,scope:listPath(),id:p.id,lat,lng,zoom:map.getZoom(),term,filter,gameFilter,genreFilter,only,showDrafts,sortMode,allMapGames,beforeCard,scroll:$('.detail').scrollTop,at:Date.now()}
    sessionStorage.setItem('igrobort.map',JSON.stringify(state))
   }catch{}
  })
@@ -380,7 +424,7 @@ function setRoute(path,replace=false){
  url.hash=path
  if(url.href===location.href)return
  const from=location.hash.slice(1)
- const state=path.startsWith('place/')&&(from===''||from==='favorites'||from===listPath())?{returnTo:from}:null
+ const state=path.startsWith('place/')?(replace&&history.state?.returnTo!==undefined?{returnTo:history.state.returnTo}:(from===''||from==='favorites'||from===listPath())?{returnTo:from}:null):null
  try{history[replace?'replaceState':'pushState'](state,'',url.href)}
  catch{location.hash=path}
 }
@@ -400,7 +444,7 @@ function route(){
   const p=places.find(t=>basePath==='place/'+t.id)
   if(p){
    if(p.draft)showDrafts=true
-   if(!G.hidden||!items.includes(p))atlasPage(false)
+   if(!G.hidden||(!selected&&!items.includes(p)))atlasPage(false)
    return show(p,false,new URLSearchParams(query))
   }
   const i=rounds.findIndex(r=>path==='quiz/'+r[4])
@@ -419,7 +463,7 @@ function refreshAtlas(){
  if(selected&&G.hidden){
   const b=$('.detail .save')
   if(b)b.outerHTML=bookmark(selected)
- }else if(G.hidden)results(false)
+ }else if(G.hidden){const sc=$('.scroll'),y=sc?.scrollTop||0,outer=panel.scrollTop;results(false);if(sc)sc.scrollTop=y;panel.scrollTop=outer}
 }
 window.addEventListener('pageshow',e=>{if(e.persisted)refreshAtlas()})
 window.addEventListener('storage',e=>{if(e.key===storeKey)refreshAtlas()})
@@ -428,12 +472,16 @@ try{
  if(!location.hash.includes("?")&&selected&&s?.id===selected.id&&Date.now()-s.at<3600000){
   sessionStorage.removeItem('igrobort.map')
   const target=selected
-  scope=[...collections.city,...collections.game].find(g=>g.kind+'/'+g.id===s.scope&&g.rows.includes(target))||null
+  scope=[...collections.city,...collections.game].find(g=>g.kind+'/'+g.id===s.scope)||null
   ;({term,filter,gameFilter,genreFilter,only}=s)
+  genreFilter=canonicalGenre(genreFilter);showDrafts=!!s.showDrafts||!!target.draft
+  sortMode=['diverse','name','new'].includes(s.sortMode)?s.sortMode:'diverse'
   list(false)
-  if(!items.includes(target)){term='';filter='Все';gameFilter='Все игры';genreFilter='Все жанры';only=false;list(false)}
   show(target,true,new URLSearchParams({line:s.line||0,stop:s.stop??-1}))
+  if(s.beforeCard&&Number.isFinite(s.beforeCard.zoom)&&Number.isFinite(s.beforeCard.center?.lat)&&Number.isFinite(s.beforeCard.center?.lng))beforeCard=s.beforeCard
+  if(s.allMapGames&&!allMapGames)$('#toggleMapGames').click()
   map.setView([s.lat,s.lng],s.zoom,{animate:false})
   $('.detail').scrollTop=s.scroll
  }
 }catch{}
+

@@ -1,5 +1,8 @@
 (()=>{
- const {kind,id}=document.body.dataset,city=kind==='city',all=collections[kind]
+ const {kind,id}=document.body.dataset,city=kind==='city'
+ const includeDrafts=CONFIG.legal.editorPublic&&new URLSearchParams(location.search).get('drafts')==='1'
+ const all=(includeDrafts?collections:catalogGroups(places.filter(p=>!p.draft),catalogMeta))[kind]
+ function draftLink(){if(!CONFIG.legal.editorPublic)return '';const url=new URL(location.href);if(includeDrafts)url.searchParams.delete('drafts');else url.searchParams.set('drafts','1');return '<a class="muted" href="'+esc(url.pathname+url.search+url.hash)+'">'+(includeDrafts?'Скрыть черновики':'Показать черновики')+'</a>'}
  const label=city?'Города':'Игры',index=city?'cities.html':'games.html'
  const nav=$('nav a[href="'+index+'"]')
  nav.setAttribute('aria-current','page')
@@ -16,7 +19,7 @@
   <div class="catTools"><input id="query" type="search" aria-label="Поиск" placeholder="${city?'Город, страна или игра':'Игра, город или разработчик'}">
   <select id="category" aria-label="${city?'Страна':'Жанр'}"><option value="">${city?'Все страны':'Все жанры'}</option>${options.map(v=>`<option>${esc(v)}</option>`).join('')}</select>
   <select id="order" aria-label="Сортировка"><option value="popular">Больше локаций</option><option value="name">По алфавиту</option>${city?'':'<option value="year">По году выпуска</option>'}</select>
-  <button id="mods" aria-pressed="false">С модами</button></div><div id="cards" class="tileGrid"></div>`
+  <button id="mods" aria-pressed="false">С модами</button></div>${draftLink()}<div id="cards" class="tileGrid"></div>`
   const searchIndex=new Map(all.map(g=>[g,[g.name,g.subtitle,g.info.developer,g.text,...g.rows.flatMap(t=>[t.city,t.country,t.game,t.title,routeText(t),t.realName,t.originalName,t.shortGame,t.aliases,t.desc])].join(' ').toLowerCase()]))
   let limit=48
   function render(){
@@ -36,7 +39,7 @@
  }
  if(!id)return directory()
  const g=all.find(g=>g.id===(id==='?'?new URLSearchParams(location.search).get('id'):id))
- if(!g){content.innerHTML=`<h1>Подборка не найдена</h1><a href="${index}">← ${label}</a>`;return}
+ if(!g){const known=collections[kind].find(t=>t.id===(id==='?'?new URLSearchParams(location.search).get('id'):id));if(known&&!includeDrafts){content.innerHTML='<h1>'+esc(known.name)+'</h1><p>Пока нет готовых карточек.</p>'+draftLink()+' <a href="'+index+'">← '+label+'</a>';return}content.innerHTML=`<h1>Подборка не найдена</h1><a href="${index}">← ${label}</a>`;return}
  track(kind+'_open',{id:g.id})
  document.title=g.name+(city?' в играх':' — карта мест')+' · Игроборт'
  let groupLimit=48
@@ -49,7 +52,7 @@
  <div class="catHero"><img src="${mediaSrc(g.cover)}" decoding="async" alt=""><div>
  <div class="tagline">${esc([region(g)+g.subtitle,info.developer,info.year?info.year+(g.id==='beamng'?' · ранний доступ':''):''].filter(Boolean).join('  ·  '))}</div>
  <h1>${esc(g.name)}</h1><p>${esc(g.text)}</p>
- <strong>${stats(g)}</strong>
+ <strong>${stats(g)}</strong> ${draftLink()}
  <div class="actionRow"><a class="primary" href="index.html#${kind}/${g.id}">${icon('atlas')} Открыть в атласе</a><button id="shareGroup">Поделиться</button>${external(info.url,externalTitle(info.url))}</div>
  </div></div>
  ${credit?`<small class="photoLabel">Фото · ${external(credit.realSource,credit.realAuthor||'Источник')} ${external(licenseHref(credit.licenseUrl),credit.licenseName||'Лицензия')}</small>`:''}
@@ -86,3 +89,4 @@
  }
  map.fitBounds([...rows,...paths41],{padding:[46,60],maxZoom:12})
 })()
+

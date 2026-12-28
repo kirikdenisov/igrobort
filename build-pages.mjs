@@ -68,7 +68,7 @@ for(const kind of ['city','game']){
   const list=g===null, file=list?(kind==='city'?'cities':'games')+'.html':kind+(g?'-'+g.id:'')+'.html'
   const title=list?label:g?g.name+(kind==='city'?' в играх':' — карта мест'):label
   const desc=g?g.text:label+' в Игроборте. Сравни игровые локации с фотографиями реальных мест на карте.'
-  const body=list?groups.map(x=>'<p><a href="'+kind+'-'+x.id+'.html">'+esc(x.name)+'</a></p>').join(''):g?g.rows.map(t=>'<p><a href="place-'+t.id+'.html">'+esc(t.game+' • '+t.title)+'</a></p>').join(''):''
+  const body=list?groups.filter(x=>x.rows.some(t=>!t.draft)).map(x=>'<p><a href="'+kind+'-'+x.id+'.html">'+esc(x.name)+'</a></p>').join(''):g?g.rows.filter(t=>!t.draft).map(t=>'<p><a href="place-'+t.id+'.html">'+esc(t.game+' • '+t.title)+'</a></p>').join(''):''
   if(list||g?.rows?.some(p=>!p.draft))sections.push(file)
   const meta=g||list?(g&&!g.rows.some(p=>!p.draft)?'<meta name="robots" content="noindex">':'')+'<link rel="canonical" href="'+base+file+'"><meta name="description" content="'+esc(desc)+'"><meta property="og:url" content="'+base+file+'"><meta property="og:title" content="'+esc(title)+' · Игроборт"><meta property="og:description" content="'+esc(desc)+'"><meta property="og:image" content="'+base+'assets/media/full/'+esc((g||groups[0]).cover)+'.webp">':'<meta name="robots" content="noindex">'
   write(file,'<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(title)+' · Игроборт</title>'+meta+styles+'</head><body class="reader" data-kind="'+kind+'" data-id="'+(list?'':g?g.id:'?')+'">'+head+'<div id="reader" role="main"><h1>'+esc(title)+'</h1><p>'+esc(desc)+'</p>'+body+'</div>'+legalFooter(CONFIG,true)+home.slice(home.indexOf('<script src=leaflet')).replace(list?'<script src=leaflet.js></script><script src=world.js></script>':'__never__','').replace('<script src="app.js','<script src="reader.js?v='+version+'"></script><script src="catalog.js'))
@@ -77,4 +77,5 @@ for(const kind of ['city','game']){
 
 if(new URL(base).pathname==='/')write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+['',...legalFiles,...sections,...places.filter(p=>!p.draft).map(p=>'place-'+p.id+'.html')].map(path=>'<url><loc>'+base+path+'</loc></url>').join('\n')+'\n</urlset>')
+
 

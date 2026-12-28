@@ -62,6 +62,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 <section class="editor-summary"><h2>Настройки сайта и юридические сведения</h2><p>Имя владельца, email, адрес и настройки публичного запуска находятся в config.js. Меняются только через авторизованный аккаунт GitHub.</p><a href="https://github.com/kirikdenisov/igrobort/edit/main/config.js" target="_blank" rel="noopener noreferrer">Редактировать настройки на GitHub ↗</a></section>
 <section id="start">
 <h2>Выберите действие</h2>
+<p><a id="reviewCatalogLink" href="review.html">Каталог проверки →</a> — черновики и исходные записи для редакционной работы.</p>
 <div class="editor-menu">
 <button type="button" data-action="add">Добавить локацию<small>Создать новый пин</small></button>
 <button type="button" data-action="edit">Редактировать локацию<small>Найти и изменить существующий пин</small></button>
@@ -83,7 +84,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 </section>
 <section id="undoBox" hidden aria-live="polite"></section>
 <footer><button type="button" id="publishData" disabled>Сохранить на GitHub</button> <button type="button" id="saveData" class="editor-secondary" disabled>Скачать data.js (резервная копия)</button><span id="note" role="status">Нет несохранённых изменений</span> <a id="latestCommit" hidden target="_blank" rel="noopener noreferrer">Коммит</a> <a id="actionsLink" href="https://github.com/kirikdenisov/igrobort/actions" hidden target="_blank" rel="noopener noreferrer">Статус сборки</a></footer>
-<script src="editor-state.js?v=0.4.3.1"></script><script src="media.js?v=0.4.3.1"></script><script src="editor-media.js?v=0.4.3.1-online-1"></script><script src="editor-github.js?v=0.4.3.1-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.3.1"></script><script src="draw.js?v=0.4.3.1"></script><script src="align.js"></script><script src="data.js?v=0.4.3.1"></script><script src="catalog-core.js?v=0.4.3.1"></script><script src="review-data.js?v=0.4.3.1"></script><script>
+<script src="editor-state.js?v=0.4.3.2"></script><script src="media.js?v=0.4.3.2"></script><script src="editor-media.js?v=0.4.3.2-online-1"></script><script src="editor-github.js?v=0.4.3.2-online-1"></script><script src="leaflet.js"></script><script src="geo.js?v=0.4.3.2"></script><script src="draw.js?v=0.4.3.2"></script><script src="align.js"></script><script src="data.js?v=0.4.3.2"></script><script src="catalog-core.js?v=0.4.3.2"></script><script src="review-data.js?v=0.4.3.2"></script><script>
 const el=id=>document.getElementById(id), K=el('kind'),P=el('pick'),F=el('f'),N=el('note'),lists=[places,rounds,catalogMeta.game,catalogMeta.city]
 function syncMeta(){
  const now=catalogGroups(places,catalogMeta)
@@ -157,7 +158,7 @@ function enter(next){
 }
 function createNew(){
  if(!leaveForm())return
- const row=mode?['Новая викторина','','289650-2',Array.from({length:5},()=>['','','','','']),makeId('quiz'),'choice']:{id:makeId('place'),shape:'point',photoMode:'Отдельно',title:'Новое место',type:'Игра',genre:'Экшн',pic:'',gallery:'',realPic:'',credit:''}
+ const row=mode?['Новая викторина','','289650-2',Array.from({length:5},()=>['','','','','']),makeId('quiz'),'choice']:{id:makeId('place'),shape:'point',photoMode:'Отдельно',title:'Новое место',type:'Игра',genre:'Экшен',pic:'',gallery:'',realPic:'',credit:''}
  index=lists[mode].length;lists[mode].push(row);isNew=true;snapshot=null
  draw();mark()
 }
@@ -284,10 +285,10 @@ function draw(){
  for(let [k,t] of Object.entries({title:'Название в игре',city:'Город',country:'Страна',game:'Игра'}))field(t,a,k,req)
  field('Оригинальное название и регион в игре',a,'originalName')
  field('Название в реальности',a,'realName',req)
- field('Короткое название игры на пине',a,'shortGame')
+ field('Дополнение / альтернативное название (для поиска)',a,'shortGame')
  field('Как найти в игре',a,'findInGame',{tag:'textarea'})
  field('Тип',a,'type',{...req,tag:'select',choices:['Игра','Мод','Прототип']})
- field('Жанр',a,'genre',{...req,tag:'select',choices:['Симуляторы','Экшн','Шутеры','Гонки','RPG','Другое']})
+ field('Жанр',a,'genre',{...req,tag:'select',choices:['Симуляторы','Экшен','Шутеры','Гонки','RPG','Приключения','Другое']})
  const lat=field('Широта',a,'lat',{...req,num:85});const lng=field('Долгота',a,'lng',{...req,num:180})
  drawArea(a,lat,lng)
  field('Другие названия для поиска',a,'aliases')
@@ -428,7 +429,8 @@ if(candidateId){
  if(existing>=0){
   enter('edit');index=existing;P.value=String(index);snapshot=structuredClone(places[index]);isNew=false;draw()
  }else if(candidate){
-  enter('add');places[index]=structuredClone(candidate.place);isNew=true;draw();mark()
+  enter('add');places[index]=structuredClone(candidate.place);places[index].genre=canonicalGenre(places[index].genre);isNew=true;draw();mark()
  }
 }
 </script></html>
+

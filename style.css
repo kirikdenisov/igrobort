@@ -170,3 +170,13 @@ main,#games{height:calc(100dvh - 74px);position:relative;overflow:hidden}#map{po
 
 
 #morePlaces{margin:12px auto;display:block;padding:12px 20px}
+
+
+/* 0.4.3.2 — atlas filters and map scope */
+.list-tools{display:flex;gap:7px;align-items:center;margin-top:8px;font-size:12px;color:#baccdf}
+.list-tools label{flex:none}.list-tools select{flex:1;min-width:0;background:#121b2c;color:#e4e9fa;border:1px solid #485472;border-radius:8px;padding:7px}
+.list-tools button{border:1px solid #485472;border-radius:8px;padding:7px 9px;color:#c7b9ff;white-space:nowrap}
+.list-tools button:disabled{opacity:.42;cursor:default}
+.map-scope{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:9px 0;padding:7px 9px;border:1px solid #435173;border-radius:10px;background:#1a253e;font-size:12px;color:#d1dbf2}
+.map-scope span{min-width:0;overflow-wrap:anywhere}.map-scope button{flex:none;padding:6px 9px;border:1px solid #7264ba;border-radius:7px;color:#dfd7ff;font-size:12px}
+.map-scope button[aria-pressed=true]{background:#4b35a9}

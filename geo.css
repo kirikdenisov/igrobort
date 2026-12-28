@@ -54,3 +54,8 @@ body .spot{font:700 13px Manrope,Arial,sans-serif;color:white;text-align:center;
 
 
 .msubtransit-kalininskaya .dot41{background:#ffcd1c;color:#201b13;border-color:#fff3ca}
+
+
+.selected-pin .dot41{background:#734bf2;border-color:#fff;box-shadow:0 0 0 5px #f7bd4d,0 4px 14px #000b}
+.selected-pin .caption41{border-color:#f7bd4d}
+.selected-pin.compact .caption41{display:block}

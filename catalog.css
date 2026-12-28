@@ -59,3 +59,7 @@ header nav a:hover,.reader header nav a[aria-current]{color:white;border-color:v
 .importDetails dl{display:grid;grid-template-columns:minmax(120px,1fr) 3fr;gap:8px 14px;overflow-wrap:anywhere}
 .importDetails dt{color:#aab8d2}.importDetails dd{margin:0}.importDetails a{color:#a99bff}
 @media(max-width:600px){.importDetails dl{grid-template-columns:1fr}.importDetails dd{margin-bottom:10px}}
+
+
+.related-all{display:flex;justify-content:center;align-items:center;min-height:44px;margin:12px 0 20px;padding:10px 16px;border:1px solid #7864ce;border-radius:12px;color:#dfd7ff;text-align:center;background:#201b41;font-weight:650}
+.related-all:hover{background:#34296b}

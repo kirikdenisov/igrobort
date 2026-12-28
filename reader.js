@@ -19,14 +19,14 @@ function tiles(rows,from){
  }).join('')+'</div>'
 }
 function related(){
- const others=places.filter(t=>t.id!==p.id).sort((a,b)=>distance(a,p)-distance(b,p))
- const near=others.filter(t=>distance(p,t)<=100).slice(0,3)
- const sameGame=others.filter(t=>t.game===p.game).slice(0,3)
+ const others=places.filter(t=>t.id!==p.id&&!t.draft).sort((a,b)=>distance(a,p)-distance(b,p)||a.id.localeCompare(b.id))
+ const near=others.filter(t=>distance(p,t)<=100)
+ const gameRows=others.filter(t=>t.game===p.game),sameGame=gameRows.slice(0,3)
  const sameCity=others.filter(t=>t.city===p.city&&t.country===p.country&&t.game!==p.game).slice(0,3)
- const nearby=near.filter(t=>!sameCity.includes(t)&&!sameGame.includes(t))
+ const nearby=near.filter(t=>!sameCity.includes(t)&&!sameGame.includes(t)).slice(0,3)
  const extra=others.filter(t=>t.genre===p.genre&&!nearby.includes(t)&&!sameGame.includes(t)&&!sameCity.includes(t)).slice(0,3)
- return (sameGame.length?'<h2>Ещё в '+esc(p.game)+'</h2>'+tiles(sameGame,p):'')+
- (sameCity.length?'<h2>Другие игры · '+esc(p.city)+'</h2>'+tiles(sameCity,p):'')+
+ return (sameGame.length?'<h2>Ещё в '+esc(p.game)+'</h2>'+tiles(sameGame,p)+'<a class="related-all" id="allGamePlaces" href="'+catalogHref(groupFor(p,'game'))+'">Все места из '+esc(p.game)+' ('+(gameRows.length+Number(!p.draft))+') →</a>':'')+
+ (sameCity.length?'<h2>Этот город в других играх · '+esc(p.city)+'</h2>'+tiles(sameCity,p):'')+
  (nearby.length?'<h2>Места рядом</h2>'+tiles(nearby,p):'')+
  (!nearby.length&&!sameCity.length&&!sameGame.length&&extra.length?'<h2>Ещё в атласе · '+esc(p.genre)+'</h2>'+tiles(extra):'')
 
@@ -49,10 +49,11 @@ function page(){
  if(!visited.includes(p.id)){visited.push(p.id);persist()}
  document.title=p.title+' в '+p.game+' · Игроборт'
  const external=/^https:\/\//.test(p.url)?`<a class="outside" target="_blank" rel="noopener noreferrer" href="${esc(p.url)}">${p.draft?'Источник из каталога':p.type==='Мод'?'Страница мода':externalTitle(p.url)}</a>`:''
+ const addon=p.shortGame?.includes(' · ')?p.shortGame.split(' · ').slice(1).join(' · '):''
  const osm='https://www.openstreetmap.org/?mlat='+p.lat+'&mlon='+p.lng+'#map=16/'+p.lat+'/'+p.lng
  content.innerHTML=`
  <div class="trail"><a href="${mapLink(p)}">← К карте</a><span>/</span>${esc(p.country)}<span>/</span><a href="${catalogHref(groupFor(p,"city"))}">${esc(p.city)} →</a></div>
- <div class="readerTitle"><div><div class="tagline"><a href="${catalogHref(groupFor(p,"game"))}">${esc(p.game)} →</a> <em>·</em> ${esc(p.type)} <em>·</em> ${esc(p.genre)}</div><h1>${esc(p.title)}</h1><div class="realLine">${p.originalName?esc(p.originalName)+'<br>':''}${p.type==='Прототип'?'Реальный прототип':'В реальности'} · <b>${esc(p.realName||p.title)}</b>, ${esc(p.country)}</div></div>
+ <div class="readerTitle"><div><div class="tagline"><a href="${catalogHref(groupFor(p,"game"))}">${esc(p.game)} →</a>${addon?' · '+esc(addon):''} <em>·</em> ${esc(p.type)} <em>·</em> ${esc(p.genre)}</div><h1>${esc(p.title)}</h1><div class="realLine">${p.originalName?esc(p.originalName)+'<br>':''}${p.type==='Прототип'?'Реальный прототип':'В реальности'} · <b>${esc(p.realName||p.title)}</b>, ${esc(p.country)}</div></div>
  <div class="actionRow"><button id="remember"></button><button id="send">Поделиться</button></div></div>
  ${p.draft?'<p class="draftNotice">На проверке · '+esc(p.reviewHint||'Требуется проверка')+'. Координаты ориентировочные. Исходная форма: '+esc(p.originalShape||'Точка')+'.</p>':''}
  <div class="feature"><section id="photos"></section>
@@ -123,3 +124,4 @@ window.addEventListener('storage',e=>{if(e.key===storeKey)updateReader()})
 
 
 }
+

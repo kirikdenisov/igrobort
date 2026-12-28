@@ -1,5 +1,5 @@
 const CONFIG = {
- version: '0.4.3.1',
+ version: '0.4.3.2',
  // Canonical base URL, always HTTPS and ending in /. Change once on migration.
  siteUrl: 'https://kirikdenisov.github.io/igrobort/',
  legal: {
@@ -26,3 +26,4 @@ const CONFIG = {
   demand: {'санкт-петербург':'spb','спб':'spb','питер':'spb','екатеринбург':'ekaterinburg','владивосток':'vladivostok','киев':'kyiv','казань':'kazan','cyberpunk 2077':'cyberpunk','forza horizon':'forza'}
  }
 }
+

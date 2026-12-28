@@ -1,3 +1,6 @@
+// Canonical names at the data boundary, including older imported records.
+function canonicalGenre(genre){return /^экш(?:е)?н$/i.test(String(genre||'').trim())?'Экшен':genre}
+for(const p of places)p.genre=canonicalGenre(p.genre)
 // A group is defined by a game name or a city + country, never by its position in data.js.
 function stableGroupId(kind,key){
  let h=2166136261;for(const c of key.normalize('NFC'))h=Math.imul(h^c.codePointAt(0),16777619)>>>0;return 'auto-'+kind+'-'+h.toString(36)
@@ -34,3 +37,4 @@ function catalogHref(g){
 function groupFor(t,kind){return groupIndex[kind].get(t.id)}
 const collections=catalogGroups(places,catalogMeta)
 const groupIndex=Object.fromEntries(Object.entries(collections).map(([k,gs])=>[k,new Map(gs.flatMap(g=>g.rows.map(p=>[p.id,g])))]))
+
